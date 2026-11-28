@@ -1,0 +1,31 @@
+Algorithm
+1. Start the program.
+2. Get the consumer's name.
+3. Get the number of electricity units consumed.
+4. Check the number of units consumed:
+   - If units are less than or equal to 100, calculate the bill at ₹2 per unit.
+   - If units are greater than 100 and less than or equal to 200:
+     - Calculate the first 100 units at ₹2 per unit.
+     - Calculate the remaining units at ₹3 per unit.
+   - If units are greater than 200:
+     - Calculate the first 100 units at ₹2 per unit.
+     - Calculate the next 100 units at ₹3 per unit.
+     - Calculate the remaining units at ₹5 per unit.
+5. Display the consumer's name.
+6. Display the total units consumed.
+7. Display the total EB bill amount.
+8. Stop the program.
+
+
+Example calculation
+Consumer: Arun
+
+Units consumed: 250 units
+Calculation	Amount
+First 100 × ₹2	₹200
+Next 100 × ₹3	₹300
+Remaining 50 × ₹5	₹250
+
+
+Total EB Bill
+₹750

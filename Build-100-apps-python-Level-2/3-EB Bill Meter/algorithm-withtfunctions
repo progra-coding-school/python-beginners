@@ -1,0 +1,31 @@
+EB Bill Calculator – Program 3
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function get_consumer_details():
+- Get the consumer's name.
+- Get the number of electricity units consumed.
+- Return the name and units.
+Step 3: Define a function calculate_bill(units):
+- Check whether units are less than or equal to 100.
+  - Calculate the bill at ₹2 per unit.
+- Otherwise, check whether units are less than or equal to 200.
+  - Calculate the first 100 units at ₹2 per unit.
+  - Calculate the remaining units at ₹3 per unit.
+- Otherwise:
+  - Calculate the first 100 units at ₹2 per unit.
+  - Calculate the next 100 units at ₹3 per unit.
+  - Calculate the remaining units at ₹5 per unit.
+- Return the total bill amount.
+Step 4: Define a function display_bill(name, units, bill):
+- Display the consumer's name.
+- Display the electricity units consumed.
+- Display the total EB bill amount.
+Step 5: Call get_consumer_details() to get the consumer details.
+
+Step 6: Pass the units to calculate_bill() and get the calculated bill amount.
+
+Step 7: Call display_bill() to display the final bill.
+
+Step 8: Stop the program.
