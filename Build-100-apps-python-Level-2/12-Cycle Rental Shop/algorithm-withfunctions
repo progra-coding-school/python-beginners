@@ -1,0 +1,74 @@
+Cycle Rental Shop – Program 12
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the deposit amount ₹200 in a constant called DEPOSIT.
+
+Step 3: Define a function display_menu():
+- Display the cycle menu (1. Kids ₹10/hr, 2. Normal ₹20/hr, 3. Gear ₹40/hr).
+
+Step 4: Define a function get_rental_details():
+- Get the customer's name.
+- Get the cycle number.
+- Get the hours booked.
+- Get the hours actually used.
+- Return the name, choice, hours booked and hours used.
+
+Step 5: Define a function get_cycle_details(choice):
+- Check whether choice is 1: cycle is "Kids Cycle" and rate is ₹10.
+- Otherwise, check whether choice is 2: cycle is "Normal Cycle" and rate is ₹20.
+- Otherwise, check whether choice is 3: cycle is "Gear Cycle" and rate is ₹40.
+- Otherwise: cycle is "Invalid Choice" and rate is ₹0.
+- Return the cycle type and rate.
+
+Step 6: Define a function calculate_rent(rate, hours_booked):
+- Calculate the rent (rate × hours booked).
+- Return the rent.
+
+Step 7: Define a function calculate_late_fine(rate, hours_booked, hours_used):
+- Check whether hours used is greater than hours booked.
+  - Late hours = hours used − hours booked.
+- Otherwise:
+  - Late hours = 0.
+- Calculate the late fine (late hours × rate × 2).
+- Return the late hours and late fine.
+
+Step 8: Define a function calculate_refund(late_hours, late_fine):
+- Check whether late hours is 0.
+  - Refund is DEPOSIT, extra to pay is 0, status is "Returned on time. Full deposit refunded!"
+- Otherwise, check whether late fine is less than or equal to DEPOSIT.
+  - Refund is (DEPOSIT − late fine), extra to pay is 0, status is "Late return. Fine cut from deposit."
+- Otherwise:
+  - Refund is 0, extra to pay is (late fine − DEPOSIT), status is "Late return. Fine is more than deposit!"
+- Return the refund, extra to pay and status.
+
+Step 9: Define a function display_receipt(name, cycle, hours_booked, hours_used,
+ rent, late_hours, late_fine, refund, extra_to_pay, total_cost, status):
+- Display the customer's name and cycle type.
+- Display the hours booked and hours used.
+- Display the rent and deposit.
+- Display the late hours and late fine.
+- Display the deposit refund and extra to pay.
+- Display the total cost of the ride.
+- Display the status.
+
+Step 10: Call display_menu() to show the cycle menu.
+
+Step 11: Call get_rental_details() to get the rental details.
+
+Step 12: Pass the choice to get_cycle_details() and get the cycle type and rate.
+
+Step 13: Pass the rate and hours booked to calculate_rent() and get the rent.
+
+Step 14: Pass the rate, hours booked and hours used to calculate_late_fine()
+ and get the late hours and late fine.
+
+Step 15: Pass the late hours and late fine to calculate_refund() and get the
+ refund, extra to pay and status.
+
+Step 16: Calculate the total cost of the ride (rent + late fine).
+
+Step 17: Call display_receipt() to display the cycle rental receipt.
+
+Step 18: Stop the program.

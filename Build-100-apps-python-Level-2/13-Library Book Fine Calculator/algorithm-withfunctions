@@ -1,0 +1,64 @@
+Library Book Fine Calculator – Program 13
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the library rules in constants: LOAN_DAYS = 14 and MAX_FINE = 100.
+
+Step 3: Define a function get_book_details():
+- Get the student's name.
+- Get the book title.
+- Get the number of days the book was kept.
+- Return the name, book title and days kept.
+
+Step 4: Define a function calculate_late_days(days_kept):
+- Check whether days kept is greater than LOAN_DAYS.
+  - Late days = days kept − LOAN_DAYS.
+- Otherwise:
+  - Late days = 0.
+- Return the late days.
+
+Step 5: Define a function calculate_fine(late_days):
+- Check whether late days is less than or equal to 7.
+  - Fine = late days × 2.
+- Otherwise:
+  - Fine = (7 × 2) + ((late days − 7) × 5).
+- Return the fine.
+
+Step 6: Define a function apply_max_fine(fine):
+- Check whether fine is greater than MAX_FINE.
+  - Fine to pay = MAX_FINE.
+- Otherwise:
+  - Fine to pay = fine.
+- Return the fine to pay.
+
+Step 7: Define a function get_status(late_days, fine):
+- Check whether late days is 0.
+  - Status is "Returned on time. Thank you!"
+- Otherwise, check whether fine is greater than MAX_FINE.
+  - Status is "Maximum fine reached! Please return books on time."
+- Otherwise:
+  - Status is "Late return. Please pay the fine."
+- Return the status.
+
+Step 8: Define a function display_receipt(name, book, days_kept, late_days,
+ fine, fine_to_pay, status):
+- Display the student's name and book title.
+- Display the days kept and late days.
+- Display the fine calculated.
+- Display the fine to pay.
+- Display the status.
+
+Step 9: Call get_book_details() to get the name, book title and days kept.
+
+Step 10: Pass the days kept to calculate_late_days() and get the late days.
+
+Step 11: Pass the late days to calculate_fine() and get the fine.
+
+Step 12: Pass the fine to apply_max_fine() and get the fine to pay.
+
+Step 13: Pass the late days and fine to get_status() and get the status.
+
+Step 14: Call display_receipt() to display the library fine receipt.
+
+Step 15: Stop the program.

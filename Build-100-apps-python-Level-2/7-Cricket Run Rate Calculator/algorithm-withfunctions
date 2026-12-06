@@ -1,0 +1,57 @@
+Cricket Run Rate Calculator – Program 7
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function get_match_details():
+- Get the batting team's name.
+- Get the target score.
+- Get the total overs in the match.
+- Get the runs scored so far.
+- Get the overs completed so far.
+- Return the team, target, total overs, runs and overs completed.
+
+Step 3: Define a function calculate_current_run_rate(runs, overs_completed):
+- Calculate the current run rate (runs ÷ overs completed).
+- Round it to 2 decimal places.
+- Return the current run rate.
+
+Step 4: Define a function calculate_runs_and_overs_left(target, runs, total_overs, overs_completed):
+- Calculate the runs needed (target − runs).
+- Calculate the overs left (total overs − overs completed).
+- Return the runs needed and overs left.
+
+Step 5: Define a function get_match_status(runs_needed, overs_left, current_run_rate):
+- Check whether runs needed is less than or equal to 0.
+  - Required run rate is 0 and status is "Won the Match!".
+- Otherwise, check whether overs left is equal to 0.
+  - Required run rate is 0 and status is "Lost the Match".
+- Otherwise:
+  - Calculate the required run rate (runs needed ÷ overs left), rounded to 2 decimal places.
+  - If current run rate is greater than or equal to required run rate, status is "On Track".
+  - Otherwise, status is "Need to Speed Up!".
+- Return the required run rate and status.
+
+Step 6: Define a function display_scorecard(team, target, runs, overs_completed,
+ current_run_rate, runs_needed, overs_left, required_run_rate, status):
+- Display the team name and target.
+- Display the score and overs completed.
+- Display the current run rate.
+- Display the runs needed and overs left.
+- Display the required run rate.
+- Display the match status.
+
+Step 7: Call get_match_details() to get the match details.
+
+Step 8: Pass the runs and overs completed to calculate_current_run_rate()
+ and get the current run rate.
+
+Step 9: Pass the target, runs, total overs and overs completed to
+ calculate_runs_and_overs_left() and get the runs needed and overs left.
+
+Step 10: Pass the runs needed, overs left and current run rate to
+ get_match_status() and get the required run rate and status.
+
+Step 11: Call display_scorecard() to display the live scorecard.
+
+Step 12: Stop the program.

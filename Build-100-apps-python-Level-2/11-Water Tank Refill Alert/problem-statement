@@ -1,0 +1,40 @@
+Problem Statement: Water Tank Refill Alert 💧
+
+1. Diya's house has a big water tank on the terrace. A motor pumps water from
+ the sump into the tank.
+
+2. Every morning there is confusion at home:
+ "Is there enough water for bathing?" "Should we switch ON the motor?"
+ "How long will the tank take to fill?" Sometimes the tank overflows because
+ everyone forgets to switch OFF the motor!
+
+3. Create a Python program that asks for the house owner's name, the tank
+ capacity (in litres), the water currently in the tank (in litres) and the
+ motor speed (litres pumped per minute).
+
+4. Calculate the percentage of water in the tank
+ (current water ÷ capacity × 100), rounded to 1 decimal place.
+
+5. Calculate the water needed to fill the tank (capacity − current water).
+ If the tank is already full, the water needed is 0.
+
+6. Calculate the time to fill the tank:
+   - Total minutes = water needed ÷ motor speed (rounded to a whole number).
+   - Convert the total minutes into hours and minutes
+     (hours = minutes // 60, remaining minutes = minutes % 60).
+
+7. Decide the tank status:
+   - 90% or more: "Tank Full! Switch OFF the motor."
+   - 50% or more: "Enough water for today."
+   - 20% or more: "Water Low. Switch ON the motor soon."
+   - Below 20%:   "Danger! Tank almost empty. Switch ON the motor NOW!"
+
+8. Display the owner's name, tank capacity, current water, percentage full,
+ water needed, time to fill (hours and minutes) and tank status as a
+ Water Tank Report.
+
+Your challenge: Build your own Smart Water Tank Alert using Python! 🚀
+
+Think about it:
+- Why is it important to save water and not let the tank overflow?
+- 85 minutes = ___ hour(s) and ___ minute(s). How did you work it out?

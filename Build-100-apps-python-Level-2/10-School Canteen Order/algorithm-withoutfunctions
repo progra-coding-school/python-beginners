@@ -1,0 +1,59 @@
+Algorithm: School Canteen Order (Without Functions)
+
+1. Start the program.
+2. Display the canteen menu (1. Idli ₹20, 2. Dosa ₹35, 3. Samosa ₹16, 4. Lemon Juice ₹15).
+3. Get the student's name.
+4. Get the menu item number.
+5. Get the quantity.
+6. Get the money given.
+7. Check the menu item number to find the item and price:
+   - If choice is 1, item is "Idli" and price is ₹20.
+   - Otherwise, if choice is 2, item is "Dosa" and price is ₹35.
+   - Otherwise, if choice is 3, item is "Samosa" and price is ₹16.
+   - Otherwise, if choice is 4, item is "Lemon Juice" and price is ₹15.
+   - Otherwise, item is "Invalid Choice" and price is ₹0.
+8. Calculate the total bill (price × quantity) (Using multiplication operator).
+9. Check the order:
+   - If price is 0:
+     - Change is the full money given.
+     - Status is "Invalid Choice. Money returned."
+   - Otherwise, if money given is greater than or equal to the total bill:
+     - Change is (money given − total bill).
+     - Status is "Order Placed! Enjoy your food!"
+   - Otherwise:
+     - Change is the full money given.
+     - Status is "Not enough money! Need Rs. (total bill − money given) more."
+10. Break the change into notes and coins:
+    - ₹10 notes = change // 10 (Using floor division operator).
+    - Balance = change % 10 (Using modulus operator).
+    - ₹5 coins = balance // 5.
+    - ₹1 coins = balance % 5.
+11. Display the student's name.
+12. Display the item and quantity.
+13. Display the total bill and money given.
+14. Display the change.
+15. Display the number of ₹10 notes, ₹5 coins and ₹1 coins.
+16. Display the order status.
+17. Stop the program.
+
+
+Example calculation
+Student: Diya
+Choice: 3 (Samosa, ₹16)
+Quantity: 2
+Money given: ₹100
+
+Calculation	Value
+Total bill = 16 × 2	₹32
+Change = 100 − 32	₹68
+
+Change breakdown	Value
+₹10 notes = 68 // 10	6
+Balance = 68 % 10	8
+₹5 coins = 8 // 5	1
+₹1 coins = 8 % 5	3
+
+Check: (6 × 10) + (1 × 5) + (3 × 1) = 60 + 5 + 3 = ₹68 ✔
+
+Order Status
+Order Placed! Enjoy your food!

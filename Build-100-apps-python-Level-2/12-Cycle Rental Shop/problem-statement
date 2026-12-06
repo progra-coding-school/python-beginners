@@ -1,0 +1,44 @@
+Problem Statement: Cycle Rental Shop 🚲
+
+1. It's the summer holidays! Aarav and his friends want to ride cycles around
+ the beach road. They go to Raju Anna's Cycle Rental Shop.
+
+2. Raju Anna's rules are simple:
+   - Choose a cycle and tell him how many hours you need (hours booked).
+   - Pay the rent for those hours, plus a ₹200 deposit.
+   - If you come back late, a fine is cut from your deposit.
+   - The rest of the deposit is returned to you.
+
+3. Create a Python program that first shows the cycle menu:
+   1. Kids Cycle      ₹10 per hour
+   2. Normal Cycle    ₹20 per hour
+   3. Gear Cycle      ₹40 per hour
+
+4. Ask for the customer's name, the cycle number (1 to 3), the hours booked
+ and the hours actually used. If the cycle number is not 1 to 3, it is an
+ "Invalid Choice".
+
+5. Calculate the rent (rate per hour × hours booked).
+
+6. Calculate the late return fine:
+   - Late hours = hours used − hours booked (if not late, late hours = 0).
+   - Late fine = late hours × (rate per hour × 2). Late hours cost DOUBLE!
+
+7. Check the deposit (₹200):
+   - Not late: "Returned on time. Full deposit refunded!"
+   - Late, and fine is ₹200 or less: "Late return. Fine cut from deposit."
+     Refund = deposit − fine.
+   - Late, and fine is more than ₹200: "Late return. Fine is more than
+     deposit!" Refund = 0, and the customer must pay (fine − deposit) extra.
+
+8. Calculate the total cost of the ride (rent + late fine).
+
+9. Display the customer's name, cycle type, hours booked, hours used, rent,
+ deposit, late hours, late fine, deposit refund, extra to pay, total cost of
+ the ride and status as a Cycle Rental Receipt.
+
+Your challenge: Build your own Cycle Rental Counter using Python! 🚀
+
+Think about it:
+- Why does the shop ask for a deposit before giving the cycle?
+- Why do we write DEPOSIT in CAPITAL letters in our program?

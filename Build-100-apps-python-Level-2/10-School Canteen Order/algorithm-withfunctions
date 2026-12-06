@@ -1,0 +1,68 @@
+School Canteen Order – Program 10
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function display_menu():
+- Display the canteen menu (1. Idli ₹20, 2. Dosa ₹35, 3. Samosa ₹16, 4. Lemon Juice ₹15).
+- This function does not take any input and does not return anything.
+
+Step 3: Define a function get_order_details():
+- Get the student's name.
+- Get the menu item number.
+- Get the quantity.
+- Get the money given.
+- Return the name, choice, quantity and money.
+
+Step 4: Define a function get_item_details(choice):
+- Check whether choice is 1: item is "Idli" and price is ₹20.
+- Otherwise, check whether choice is 2: item is "Dosa" and price is ₹35.
+- Otherwise, check whether choice is 3: item is "Samosa" and price is ₹16.
+- Otherwise, check whether choice is 4: item is "Lemon Juice" and price is ₹15.
+- Otherwise: item is "Invalid Choice" and price is ₹0.
+- Return the item and price.
+
+Step 5: Define a function calculate_total(price, quantity):
+- Calculate the total bill (price × quantity).
+- Return the total bill.
+
+Step 6: Define a function check_order(price, total, money):
+- Check whether price is 0.
+  - Change is the full money and status is "Invalid Choice. Money returned."
+- Otherwise, check whether money is greater than or equal to total.
+  - Change is (money − total) and status is "Order Placed! Enjoy your food!"
+- Otherwise:
+  - Change is the full money and status is "Not enough money! Need Rs. (total − money) more."
+- Return the change and status.
+
+Step 7: Define a function get_change_breakdown(change):
+- ₹10 notes = change // 10.
+- Balance = change % 10.
+- ₹5 coins = balance // 5.
+- ₹1 coins = balance % 5.
+- Return the number of ₹10 notes, ₹5 coins and ₹1 coins.
+
+Step 8: Define a function display_receipt(name, item, quantity, total, money,
+ change, tens, fives, ones, status):
+- Display the student's name.
+- Display the item and quantity.
+- Display the total bill and money given.
+- Display the change.
+- Display the number of ₹10 notes, ₹5 coins and ₹1 coins.
+- Display the order status.
+
+Step 9: Call display_menu() to show the menu.
+
+Step 10: Call get_order_details() to get the order details.
+
+Step 11: Pass the choice to get_item_details() and get the item and price.
+
+Step 12: Pass the price and quantity to calculate_total() and get the total bill.
+
+Step 13: Pass the price, total and money to check_order() and get the change and status.
+
+Step 14: Pass the change to get_change_breakdown() and get the notes and coins.
+
+Step 15: Call display_receipt() to display the canteen receipt.
+
+Step 16: Stop the program.

@@ -1,0 +1,56 @@
+Algorithm: Train Ticket Booking (Without Functions)
+
+1. Start the program.
+2. Get the passenger's name.
+3. Get the passenger's age.
+4. Get the travel class (sleeper/3ac/2ac).
+5. Ask whether the passenger is a student (yes/no).
+6. Check the travel class to find the base fare:
+   - If class is "sleeper", base fare is ₹300.
+   - Otherwise, if class is "3ac", base fare is ₹800.
+   - Otherwise, if class is "2ac", base fare is ₹1150.
+   - Otherwise, class is "Invalid Class" and base fare is ₹0.
+7. Check the age and student answer to find the concession (Using the "or" operator):
+   - If age is less than 5, concession type is "Free (Below 5)" and percent is 100.
+   - Otherwise, if age is less than or equal to 12, concession type is "Child" and percent is 50.
+   - Otherwise, if age is greater than or equal to 60 OR student is "yes",
+     concession type is "Senior / Student" and percent is 25.
+   - Otherwise, concession type is "None" and percent is 0.
+8. Calculate the concession amount (base fare × concession percent ÷ 100).
+9. Calculate the final fare (base fare − concession amount) (Using subtraction operator).
+10. Display the passenger's name and age.
+11. Display the travel class and base fare.
+12. Display the concession type and concession amount.
+13. Display the final fare.
+14. Stop the program.
+
+
+Example calculation
+Passenger: Thatha
+Age: 65
+Class: 3ac
+Student: no
+
+Calculation	Amount
+Base fare (3AC)	₹800
+Concession (age 65 ≥ 60, so 25%)	₹200
+
+
+Final Fare
+₹600
+
+
+Example 2 (why we need "or")
+Passenger: Aarav (college student)
+Age: 19
+Class: sleeper
+Student: yes
+
+Age 19 is NOT 60 or above, BUT student is "yes".
+Only ONE condition needs to be true with "or", so he gets 25%.
+
+Base fare (Sleeper)	₹300
+Concession (25%)	₹75
+
+Final Fare
+₹225

@@ -1,0 +1,59 @@
+Algorithm: Library Book Fine Calculator (Without Functions)
+
+1. Start the program.
+2. Store the library rules in constants:
+   - LOAN_DAYS = 14
+   - MAX_FINE = 100
+3. Get the student's name.
+4. Get the book title.
+5. Get the number of days the book was kept.
+6. Check the late days:
+   - If days kept is greater than LOAN_DAYS, late days = days kept − LOAN_DAYS.
+   - Otherwise, late days = 0.
+7. Calculate the fine (slab method):
+   - If late days is less than or equal to 7, fine = late days × 2.
+   - Otherwise, fine = (7 × 2) + ((late days − 7) × 5).
+8. Apply the maximum fine:
+   - If fine is greater than MAX_FINE, fine to pay = MAX_FINE.
+   - Otherwise, fine to pay = fine.
+9. Decide the status:
+   - If late days is 0, status is "Returned on time. Thank you!"
+   - Otherwise, if fine is greater than MAX_FINE, status is "Maximum fine reached! Please return books on time."
+   - Otherwise, status is "Late return. Please pay the fine."
+10. Display the student's name and book title.
+11. Display the days kept and late days.
+12. Display the fine calculated.
+13. Display the fine to pay.
+14. Display the status.
+15. Stop the program.
+
+
+Example calculation
+Student: Diya
+Book: Panchatantra Stories
+Days kept: 24
+
+Calculation	Value
+Late days = 24 − 14	10
+First 7 late days = 7 × ₹2	₹14
+Next 3 late days = 3 × ₹5	₹15
+Fine = 14 + 15	₹29
+Is ₹29 more than ₹100? No	Fine to pay = ₹29
+
+Status
+Late return. Please pay the fine.
+
+
+Example 2 (why we need a maximum fine)
+Student: Aarav
+Book: Wings of Fire
+Days kept: 45
+
+Late days = 45 − 14	31
+First 7 late days = 7 × ₹2	₹14
+Next 24 late days = 24 × ₹5	₹120
+Fine = 14 + 120	₹134
+Is ₹134 more than ₹100? Yes	Fine to pay = ₹100
+
+Status
+Maximum fine reached! Please return books on time.

@@ -1,0 +1,41 @@
+Problem Statement: Library Book Fine Calculator 📚
+
+1. Diya loves reading! She borrows story books from the school library every
+ week.
+
+2. The library rules are written on the wall:
+   - You can keep a book for 14 days.
+   - If you keep it longer, you pay a late fine:
+       - First 7 late days: ₹2 per day
+       - After that: ₹5 per day
+   - The fine will never be more than ₹100 (maximum fine).
+
+3. Mrs. Lakshmi, the librarian, calculates fines on paper every day and
+ sometimes makes mistakes. Let's help her!
+
+4. Create a Python program that asks for the student's name, the book title
+ and the number of days the book was kept.
+
+5. Calculate the late days:
+   - If days kept is more than 14, late days = days kept − 14.
+   - Otherwise, late days = 0.
+
+6. Calculate the fine (slab method):
+   - If late days is 7 or less: fine = late days × ₹2.
+   - Otherwise: fine = (7 × ₹2) + ((late days − 7) × ₹5).
+
+7. Apply the maximum fine: if the fine is more than ₹100, the fine to pay is ₹100.
+
+8. Decide the status:
+   - No late days: "Returned on time. Thank you!"
+   - Fine was more than ₹100: "Maximum fine reached! Please return books on time."
+   - Otherwise: "Late return. Please pay the fine."
+
+9. Display the student's name, book title, days kept, late days, fine
+ calculated, fine to pay and status as a Library Fine Receipt.
+
+Your challenge: Build your own Library Fine Counter using Python! 🚀
+
+Think about it:
+- Why does the library charge more after the first 7 late days?
+- Why do you think the library has a maximum fine?

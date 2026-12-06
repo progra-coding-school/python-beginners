@@ -1,0 +1,36 @@
+Problem Statement: Mobile Data Pack Checker 📱
+
+1. Amma's phone has a daily data pack of 1.5 GB. Diya uses it to watch videos
+ and attend online classes.
+
+2. Every evening Amma asks, "How much data is left? Will it last till night?"
+
+3. The phone shows the data used in MB (megabytes), but the pack is in
+ GB (gigabytes). Remember: 1 GB = 1024 MB.
+
+4. Create a Python program that asks for the user's name, the daily pack limit
+ (in GB) and the data used today (in MB).
+
+5. Convert the data used from MB to GB (data used in MB ÷ 1024).
+
+6. Calculate the percentage of data used (data used in GB ÷ pack limit × 100).
+
+7. Calculate the data remaining (pack limit − data used in GB).
+ If the data used is equal to or more than the limit, the data remaining is 0.
+
+8. Decide the data status:
+   - 100% or more used: "Data Exhausted! Speed reduced."
+   - 80% or more used: "Running Low! Switch to Wi-Fi."
+   - 50% or more used: "Half Used. Use Carefully."
+   - Below 50% used: "Safe. Enjoy!"
+
+9. Round all the GB values and the percentage to 2 decimal places.
+
+10. Display the user's name, pack limit, data used (in MB and GB), percentage
+ used, data remaining and data status as a Data Usage Report.
+
+Your challenge: Build your own Data Pack Checker using Python! 🚀
+
+Think about it:
+- Why does the phone use 1024 and not 1000 to convert MB to GB?
+- Why can the data remaining not be a negative number?

@@ -1,0 +1,39 @@
+Problem Statement: Cricket Run Rate Calculator 🏏
+
+1. It's Sunday, and the colony cricket match is on! Aarav's team is chasing a
+ target in a 10-over match.
+
+2. After every over, the whole team shouts the same question:
+ "Are we winning? How many runs do we need per over?"
+
+3. The scorer, Diya, wants a program that answers this instantly.
+
+4. Create a Python program that asks for:
+   - The batting team's name
+   - The target score
+   - The total overs in the match
+   - The runs scored so far
+   - The overs completed so far (whole overs only, at least 1)
+
+5. Calculate:
+   - Current Run Rate = runs scored ÷ overs completed
+   - Runs Needed = target − runs scored
+   - Overs Left = total overs − overs completed
+   - Required Run Rate = runs needed ÷ overs left
+
+6. Decide the match status:
+   - If runs needed is 0 or less: "Won the Match!"
+   - Otherwise, if no overs are left: "Lost the Match"
+   - Otherwise, if current run rate ≥ required run rate: "On Track"
+   - Otherwise: "Need to Speed Up!"
+
+7. Round the run rates to 2 decimal places.
+
+8. Display the team name, target, score, overs, current run rate, runs needed,
+ overs left, required run rate and match status as a Live Scorecard.
+
+Your challenge: Build your own Cricket Scorer using Python! 🚀
+
+Think about it:
+- Why must the overs completed be at least 1? What happens if it is 0?
+- Why do we check "Won" before we calculate the required run rate?

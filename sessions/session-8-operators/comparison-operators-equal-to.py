@@ -7,7 +7,6 @@ print("daniel"=="Daniel")
 print("e"=="E")
 print("a"=="A")
 
-
 #variable
 basket1="apple"
 basket2="orange"

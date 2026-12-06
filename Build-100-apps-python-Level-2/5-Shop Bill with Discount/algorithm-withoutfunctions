@@ -1,0 +1,37 @@
+Algorithm: Shop Bill with Discount (Without Functions)
+
+1. Start the program.
+2. Get the customer's name.
+3. Get the first item's name, price and quantity.
+4. Get the second item's name, price and quantity.
+5. Get the third item's name, price and quantity.
+6. Calculate the cost of each item (price × quantity) (Using multiplication operator).
+7. Calculate the subtotal (item1 cost + item2 cost + item3 cost) (Using addition operator).
+8. Check the subtotal:
+   - If subtotal is greater than or equal to ₹1000, discount percent is 10.
+   - Otherwise, if subtotal is greater than or equal to ₹500, discount percent is 5.
+   - Otherwise, discount percent is 0.
+9. Calculate the discount amount (subtotal × discount percent / 100).
+10. Calculate the final amount (subtotal − discount amount).
+11. Display the customer's name.
+12. Display all three items with their quantity and cost.
+13. Display the subtotal.
+14. Display the discount percent and discount amount.
+15. Display the final amount to pay.
+16. Stop the program.
+
+
+Example calculation
+Customer: Aarav
+
+Item	Price	Quantity	Cost
+Notebook	₹40	10	₹400
+Pen	₹10	5	₹50
+Geometry Box	₹150	1	₹150
+
+Subtotal	₹600
+Discount (5% because subtotal ≥ ₹500)	₹30
+
+
+Final Amount
+₹570

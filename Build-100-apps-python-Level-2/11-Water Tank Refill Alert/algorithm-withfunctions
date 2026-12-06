@@ -1,0 +1,66 @@
+Water Tank Refill Alert – Program 11
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function get_tank_details():
+- Get the house owner's name.
+- Get the tank capacity (in litres).
+- Get the water currently in the tank (in litres).
+- Get the motor speed (litres per minute).
+- Return the name, capacity, current water and motor speed.
+
+Step 3: Define a function calculate_percentage_full(current_water, capacity):
+- Calculate the percentage full (current water ÷ capacity × 100).
+- Round it to 1 decimal place.
+- Return the percentage full.
+
+Step 4: Define a function calculate_water_needed(current_water, capacity):
+- Check whether current water is greater than or equal to capacity.
+  - Water needed is 0.
+- Otherwise:
+  - Water needed is (capacity − current water).
+- Return the water needed.
+
+Step 5: Define a function calculate_fill_time(water_needed, motor_speed):
+- Calculate the total minutes (water needed ÷ motor speed), rounded to a whole number.
+- Hours = total minutes // 60.
+- Minutes = total minutes % 60.
+- Return the hours and minutes.
+
+Step 6: Define a function get_tank_status(percentage_full):
+- Check whether percentage is greater than or equal to 90.
+  - Status is "Tank Full! Switch OFF the motor."
+- Otherwise, check whether percentage is greater than or equal to 50.
+  - Status is "Enough water for today."
+- Otherwise, check whether percentage is greater than or equal to 20.
+  - Status is "Water Low. Switch ON the motor soon."
+- Otherwise:
+  - Status is "Danger! Tank almost empty. Switch ON the motor NOW!"
+- Return the status.
+
+Step 7: Define a function display_report(name, capacity, current_water,
+ percentage_full, water_needed, hours, minutes, status):
+- Display the owner's name.
+- Display the tank capacity and current water.
+- Display the percentage full.
+- Display the water needed.
+- Display the time to fill in hours and minutes.
+- Display the tank status.
+
+Step 8: Call get_tank_details() to get the tank details.
+
+Step 9: Pass the current water and capacity to calculate_percentage_full()
+ and get the percentage full.
+
+Step 10: Pass the current water and capacity to calculate_water_needed()
+ and get the water needed.
+
+Step 11: Pass the water needed and motor speed to calculate_fill_time()
+ and get the hours and minutes.
+
+Step 12: Pass the percentage full to get_tank_status() and get the status.
+
+Step 13: Call display_report() to display the water tank report.
+
+Step 14: Stop the program.

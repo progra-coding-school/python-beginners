@@ -1,0 +1,30 @@
+Problem Statement: Auto Fare Calculator 🛺
+
+1. Diya and her Amma take an auto-rickshaw to go to the market.
+ At the end of the ride, the driver looks at the meter and tells them the fare.
+
+2. How does the meter decide how much to charge? Let's build our own auto meter!
+
+3. Create a Python program that asks for the passenger's name, the distance
+ travelled (in km), and whether the ride was at night (yes/no).
+
+4. The fare rules are:
+   - Minimum fare: ₹30 for the first 2 km.
+   - Every km after the first 2 km costs ₹15 per km.
+   - Night ride (10 PM to 5 AM): add 50% extra on the fare.
+
+5. Calculate the normal fare using the rules above.
+
+6. If it is a night ride, calculate the night charge. Otherwise, the night
+ charge is ₹0.
+
+7. Calculate the total fare (normal fare + night charge).
+
+8. Display the passenger's name, distance, normal fare, night charge and
+ total fare as an Auto Fare Receipt.
+
+Your challenge: Build your own Auto Meter using Python! 🚀
+
+Think about it:
+- Why does the auto charge a minimum fare even for a very short ride?
+- Why do you think night rides cost more?

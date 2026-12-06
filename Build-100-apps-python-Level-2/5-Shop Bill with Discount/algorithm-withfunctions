@@ -1,0 +1,53 @@
+Shop Bill with Discount – Program 5
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function get_customer_name():
+- Get the customer's name.
+- Return the name.
+
+Step 3: Define a function get_item(item_number):
+- Get the item's name.
+- Get the price of one item.
+- Get the quantity.
+- Return the item name, price and quantity.
+
+Step 4: Define a function calculate_item_cost(price, quantity):
+- Calculate the cost (price × quantity).
+- Return the cost.
+
+Step 5: Define a function calculate_discount(subtotal):
+- Check whether subtotal is greater than or equal to ₹1000.
+  - Discount percent is 10.
+- Otherwise, check whether subtotal is greater than or equal to ₹500.
+  - Discount percent is 5.
+- Otherwise:
+  - Discount percent is 0.
+- Calculate the discount amount (subtotal × discount percent / 100).
+- Return the discount percent and discount amount.
+
+Step 6: Define a function display_bill(name, item1, qty1, cost1, item2, qty2, cost2,
+ item3, qty3, cost3, subtotal, discount_percent, discount, final_amount):
+- Display the customer's name.
+- Display all three items with their quantity and cost.
+- Display the subtotal.
+- Display the discount percent and discount amount.
+- Display the final amount to pay.
+
+Step 7: Call get_customer_name() to get the customer's name.
+
+Step 8: Call get_item() three times (with 1, 2 and 3) to get the three items.
+
+Step 9: Call calculate_item_cost() for each item to get the three costs.
+
+Step 10: Calculate the subtotal (cost1 + cost2 + cost3).
+
+Step 11: Pass the subtotal to calculate_discount() and get the discount percent
+ and discount amount.
+
+Step 12: Calculate the final amount (subtotal − discount).
+
+Step 13: Call display_bill() to display the final shop bill.
+
+Step 14: Stop the program.

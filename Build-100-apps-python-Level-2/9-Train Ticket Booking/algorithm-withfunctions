@@ -1,0 +1,61 @@
+Train Ticket Booking – Program 9
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function get_passenger_details():
+- Get the passenger's name.
+- Get the passenger's age.
+- Get the travel class (sleeper/3ac/2ac).
+- Ask whether the passenger is a student (yes/no).
+- Return the name, age, travel class and student answer.
+
+Step 3: Define a function get_base_fare(travel_class):
+- Check whether class is "sleeper".
+  - Base fare is ₹300.
+- Otherwise, check whether class is "3ac".
+  - Base fare is ₹800.
+- Otherwise, check whether class is "2ac".
+  - Base fare is ₹1150.
+- Otherwise:
+  - Class is "Invalid Class" and base fare is ₹0.
+- Return the travel class and base fare.
+
+Step 4: Define a function get_concession(age, student):
+- Check whether age is less than 5.
+  - Concession type is "Free (Below 5)" and percent is 100.
+- Otherwise, check whether age is less than or equal to 12.
+  - Concession type is "Child" and percent is 50.
+- Otherwise, check whether age is greater than or equal to 60 OR student is "yes".
+  - Concession type is "Senior / Student" and percent is 25.
+- Otherwise:
+  - Concession type is "None" and percent is 0.
+- Return the concession type and percent.
+
+Step 5: Define a function calculate_concession_amount(base_fare, percent):
+- Calculate the concession amount (base fare × percent ÷ 100).
+- Return the concession amount.
+
+Step 6: Define a function display_ticket(name, age, travel_class, base_fare,
+ concession_type, concession_amount, final_fare):
+- Display the passenger's name and age.
+- Display the travel class and base fare.
+- Display the concession type and concession amount.
+- Display the final fare.
+
+Step 7: Call get_passenger_details() to get the passenger details.
+
+Step 8: Pass the travel class to get_base_fare() and get the travel class
+ and base fare.
+
+Step 9: Pass the age and student answer to get_concession() and get the
+ concession type and percent.
+
+Step 10: Pass the base fare and percent to calculate_concession_amount()
+ and get the concession amount.
+
+Step 11: Calculate the final fare (base fare − concession amount).
+
+Step 12: Call display_ticket() to display the train ticket.
+
+Step 13: Stop the program.

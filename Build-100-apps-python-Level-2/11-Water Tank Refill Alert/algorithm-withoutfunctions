@@ -1,0 +1,48 @@
+Algorithm: Water Tank Refill Alert (Without Functions)
+
+1. Start the program.
+2. Get the house owner's name.
+3. Get the tank capacity (in litres).
+4. Get the water currently in the tank (in litres).
+5. Get the motor speed (litres per minute).
+6. Calculate the percentage full (current water ÷ capacity × 100) and round it to 1 decimal place.
+7. Check the water needed:
+   - If current water is greater than or equal to capacity, water needed is 0.
+   - Otherwise, water needed is (capacity − current water).
+8. Calculate the total minutes to fill (water needed ÷ motor speed) and round it to a whole number.
+9. Convert the total minutes into hours and minutes:
+   - Hours = total minutes // 60 (Using floor division operator).
+   - Minutes = total minutes % 60 (Using modulus operator).
+10. Check the percentage full to find the tank status:
+    - If percentage is greater than or equal to 90, status is "Tank Full! Switch OFF the motor."
+    - Otherwise, if percentage is greater than or equal to 50, status is "Enough water for today."
+    - Otherwise, if percentage is greater than or equal to 20, status is "Water Low. Switch ON the motor soon."
+    - Otherwise, status is "Danger! Tank almost empty. Switch ON the motor NOW!"
+11. Display the owner's name.
+12. Display the tank capacity and current water.
+13. Display the percentage full.
+14. Display the water needed.
+15. Display the time to fill in hours and minutes.
+16. Display the tank status.
+17. Stop the program.
+
+
+Example calculation
+Owner: Diya's Appa
+Tank capacity: 2000 litres
+Current water: 300 litres
+Motor speed: 20 litres per minute
+
+Calculation	Value
+Percentage full = 300 ÷ 2000 × 100	15.0 %
+Water needed = 2000 − 300	1700 litres
+Total minutes = 1700 ÷ 20	85 minutes
+Hours = 85 // 60	1
+Minutes = 85 % 60	25
+
+Time to fill: 1 hour 25 minutes
+
+15.0 % is below 20
+
+Tank Status
+Danger! Tank almost empty. Switch ON the motor NOW!

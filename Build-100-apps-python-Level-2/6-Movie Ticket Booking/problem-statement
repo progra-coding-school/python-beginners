@@ -1,0 +1,33 @@
+Problem Statement: Movie Ticket Booking 🎬
+
+1. It's the holidays! Diya's whole family is going to the cinema: Diya,
+ her little brother, Appa, Amma and Thatha.
+
+2. At the ticket counter, everyone pays a different price depending on their
+ age. Weekend shows cost a little more, and everyone wants popcorn!
+
+3. Create a Python program that asks for the person's name, age, the day of
+ the show (weekday/weekend), and whether they want a popcorn combo (yes/no).
+
+4. The ticket price rules are:
+   - Below 3 years (Infant): Free (₹0)
+   - 3 to 12 years (Child): ₹100
+   - 60 years and above (Senior): ₹120
+   - Everyone else (Adult): ₹200
+
+5. Weekend charge: If the show is on a weekend AND the ticket is not free,
+ add ₹50 extra.
+
+6. Popcorn combo: If the person wants popcorn, add ₹150.
+
+7. Calculate the total amount (ticket price + weekend charge + popcorn).
+
+8. Display the person's name, age, ticket category, ticket price, weekend
+ charge, popcorn cost and total amount as a Movie Ticket.
+
+Your challenge: Build your own Cinema Ticket Counter using Python! 🚀
+
+Think about it:
+- Why should a baby not pay a weekend charge?
+- Run the program for everyone in Diya's family. How much does the whole
+ family pay?

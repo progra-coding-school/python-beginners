@@ -1,0 +1,58 @@
+Algorithm: Cycle Rental Shop (Without Functions)
+
+1. Start the program.
+2. Store the deposit amount ₹200 in a constant called DEPOSIT.
+3. Display the cycle menu (1. Kids ₹10/hr, 2. Normal ₹20/hr, 3. Gear ₹40/hr).
+4. Get the customer's name.
+5. Get the cycle number.
+6. Get the hours booked.
+7. Get the hours actually used.
+8. Check the cycle number to find the cycle type and rate:
+   - If choice is 1, cycle is "Kids Cycle" and rate is ₹10 per hour.
+   - Otherwise, if choice is 2, cycle is "Normal Cycle" and rate is ₹20 per hour.
+   - Otherwise, if choice is 3, cycle is "Gear Cycle" and rate is ₹40 per hour.
+   - Otherwise, cycle is "Invalid Choice" and rate is ₹0.
+9. Calculate the rent (rate × hours booked).
+10. Check the late hours:
+    - If hours used is greater than hours booked, late hours = hours used − hours booked.
+    - Otherwise, late hours = 0.
+11. Calculate the late fine (late hours × rate × 2).
+12. Check the deposit refund:
+    - If late hours is 0:
+      - Refund is the full DEPOSIT, extra to pay is 0.
+      - Status is "Returned on time. Full deposit refunded!"
+    - Otherwise, if late fine is less than or equal to DEPOSIT:
+      - Refund is (DEPOSIT − late fine), extra to pay is 0.
+      - Status is "Late return. Fine cut from deposit."
+    - Otherwise:
+      - Refund is 0, extra to pay is (late fine − DEPOSIT).
+      - Status is "Late return. Fine is more than deposit!"
+13. Calculate the total cost of the ride (rent + late fine).
+14. Display the customer's name and cycle type.
+15. Display the hours booked and hours used.
+16. Display the rent and deposit.
+17. Display the late hours and late fine.
+18. Display the deposit refund and extra to pay.
+19. Display the total cost of the ride.
+20. Display the status.
+21. Stop the program.
+
+
+Example calculation
+Customer: Aarav
+Cycle: 3 (Gear Cycle, ₹40 per hour)
+Hours booked: 2
+Hours used: 3
+
+Calculation	Value
+Rent = 40 × 2	₹80
+Paid at the start = rent + deposit = 80 + 200	₹280
+Late hours = 3 − 2	1
+Late fine = 1 × 40 × 2	₹80
+Refund = 200 − 80	₹120
+Total cost of the ride = 80 + 80	₹160
+
+Check: Paid ₹280, got back ₹120, so the ride cost 280 − 120 = ₹160 ✔
+
+Status
+Late return. Fine cut from deposit.

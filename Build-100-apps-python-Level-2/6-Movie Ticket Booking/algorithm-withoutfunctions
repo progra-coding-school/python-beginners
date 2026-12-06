@@ -1,0 +1,55 @@
+Algorithm: Movie Ticket Booking (Without Functions)
+
+1. Start the program.
+2. Get the person's name.
+3. Get the person's age.
+4. Get the day of the show (weekday/weekend).
+5. Ask whether they want a popcorn combo (yes/no).
+6. Check the age to find the ticket category and price:
+   - If age is less than 3, category is "Infant" and price is ₹0.
+   - Otherwise, if age is less than or equal to 12, category is "Child" and price is ₹100.
+   - Otherwise, if age is greater than or equal to 60, category is "Senior" and price is ₹120.
+   - Otherwise, category is "Adult" and price is ₹200.
+7. Check the weekend charge (Using the "and" operator):
+   - If the day is "weekend" AND the ticket price is greater than 0, weekend charge is ₹50.
+   - Otherwise, weekend charge is ₹0.
+8. Check the popcorn combo:
+   - If the answer is "yes", popcorn cost is ₹150.
+   - Otherwise, popcorn cost is ₹0.
+9. Calculate the total amount (ticket price + weekend charge + popcorn cost).
+10. Display the person's name and age.
+11. Display the ticket category and ticket price.
+12. Display the weekend charge.
+13. Display the popcorn cost.
+14. Display the total amount.
+15. Stop the program.
+
+
+Example calculation
+Name: Diya
+Age: 10
+Day: weekend
+Popcorn: yes
+
+Calculation	Amount
+Ticket (Child, age 3 to 12)	₹100
+Weekend charge (weekend AND not free)	₹50
+Popcorn combo	₹150
+
+
+Total Amount
+₹300
+
+
+Example 2 (why we need "and")
+Name: Kavin (Diya's baby brother)
+Age: 2
+Day: weekend
+Popcorn: no
+
+Ticket (Infant)	₹0
+Weekend charge (weekend, but ticket is free)	₹0
+Popcorn combo	₹0
+
+Total Amount
+₹0

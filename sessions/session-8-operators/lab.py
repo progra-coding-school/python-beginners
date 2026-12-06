@@ -1,26 +1,17 @@
-print('Hello' == 'Hello')
-print('hello' == 'Hello')
-print('M' == "m")
-print('Progra' == 'Daniel')
-print('Mohid' == 'Jerry')
-print('M' == "M")
-print('E' == 'E')
-print("yt" == "fb")
+print(10==5)
+print(10==10)
+print('a'=='a')
+print('a'=='b')
+print("daniel"=="daniel")
+print("daniel"=="Daniel")
+print("e"=="E")
+print("a"=="A")
 
-# variable1
-Shop1 = "Arduino Uno"
-Shop2 = "ESP32S webcam"
-# variable2
-print(Shop1 == Shop2)
+#variable
+basket1="apple"
+basket2="orange"
+print(basket1==basket2)
 
-Score1 = 10
-Score2 = 10
-
-print(Score1 == Score2)
-
-# input variables
-
-Mark1 = input("Plz enter your Mark1:")
-Mark2 = input("Plz enter your Mark2:")
-print(Mark1 == Mark2)
-
+mark1=input("Please enter your mark1: ")
+mark2=input("Please enter your mark2: ")
+print(mark1==mark2)

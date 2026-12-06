@@ -1,0 +1,45 @@
+Auto Fare Calculator – Program 4
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function get_ride_details():
+- Get the passenger's name.
+- Get the distance travelled (in km).
+- Ask whether it is a night ride (yes/no).
+- Return the name, distance and night ride answer.
+
+Step 3: Define a function calculate_fare(distance):
+- Check whether distance is less than or equal to 2 km.
+  - The fare is ₹30 (minimum fare).
+- Otherwise:
+  - Take ₹30 for the first 2 km.
+  - Add (distance − 2) × ₹15 for the extra km.
+- Return the fare.
+
+Step 4: Define a function calculate_night_charge(fare, night_ride):
+- Check whether night_ride is "yes".
+  - Night charge = fare × 50 / 100.
+- Otherwise:
+  - Night charge = ₹0.
+- Return the night charge.
+
+Step 5: Define a function display_receipt(name, distance, fare, night_charge, total):
+- Display the passenger's name.
+- Display the distance travelled.
+- Display the normal fare.
+- Display the night charge.
+- Display the total fare.
+
+Step 6: Call get_ride_details() to get the ride details.
+
+Step 7: Pass the distance to calculate_fare() and get the normal fare.
+
+Step 8: Pass the fare and night ride answer to calculate_night_charge()
+ and get the night charge.
+
+Step 9: Calculate the total fare (fare + night charge).
+
+Step 10: Call display_receipt() to display the final receipt.
+
+Step 11: Stop the program.

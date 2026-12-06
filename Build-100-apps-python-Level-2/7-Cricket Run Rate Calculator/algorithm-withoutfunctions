@@ -1,0 +1,46 @@
+Algorithm: Cricket Run Rate Calculator (Without Functions)
+
+1. Start the program.
+2. Get the batting team's name.
+3. Get the target score.
+4. Get the total overs in the match.
+5. Get the runs scored so far.
+6. Get the overs completed so far.
+7. Calculate the current run rate (runs ÷ overs completed) and round it to 2 decimal places.
+8. Calculate the runs needed (target − runs) (Using subtraction operator).
+9. Calculate the overs left (total overs − overs completed).
+10. Check the match situation:
+    - If runs needed is less than or equal to 0:
+      - Required run rate is 0.
+      - Status is "Won the Match!".
+    - Otherwise, if overs left is equal to 0:
+      - Required run rate is 0.
+      - Status is "Lost the Match".
+    - Otherwise:
+      - Calculate the required run rate (runs needed ÷ overs left) and round it to 2 decimal places.
+      - If current run rate is greater than or equal to required run rate, status is "On Track".
+      - Otherwise, status is "Need to Speed Up!".
+11. Display the team name and target.
+12. Display the score (runs) and overs completed.
+13. Display the current run rate.
+14. Display the runs needed and overs left.
+15. Display the required run rate.
+16. Display the match status.
+17. Stop the program.
+
+
+Example calculation
+Team: Aarav's XI
+Target: 120 runs in 10 overs
+Score: 66 runs after 6 overs
+
+Calculation	Value
+Current Run Rate = 66 ÷ 6	11.0
+Runs Needed = 120 − 66	54
+Overs Left = 10 − 6	4
+Required Run Rate = 54 ÷ 4	13.5
+
+11.0 is less than 13.5
+
+Match Status
+Need to Speed Up!

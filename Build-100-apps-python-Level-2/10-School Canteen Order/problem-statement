@@ -1,0 +1,42 @@
+Problem Statement: School Canteen Order 🍽️
+
+1. It's lunch break! A long queue of hungry students is waiting at the
+ school canteen.
+
+2. Murugan Anna, the canteen owner, has to take orders, calculate the bill and
+ give back the correct change, all very fast. He often runs out of
+ ₹1 coins and gets confused!
+
+3. Create a Python program that first shows the canteen menu:
+   1. Idli (2 pcs)    ₹20
+   2. Dosa            ₹35
+   3. Samosa          ₹16
+   4. Lemon Juice     ₹15
+
+4. Ask for the student's name, the menu item number (1 to 4), the quantity and
+ the money given.
+
+5. Find the item name and price from the menu number.
+ If the number is not 1 to 4, it is an "Invalid Choice".
+
+6. Calculate the total bill (price × quantity).
+
+7. Check the order:
+   - If the choice is invalid: "Invalid Choice. Money returned." and the full
+     money is given back.
+   - Otherwise, if the money given is enough: "Order Placed! Enjoy your food!"
+     and change = money given − total bill.
+   - Otherwise: "Not enough money! Need Rs. ___ more." and the full money is
+     given back.
+
+8. Break the change into ₹10 notes, ₹5 coins and ₹1 coins
+ (use the fewest notes and coins possible).
+
+9. Display the student's name, item, quantity, total bill, money given,
+ change, the notes/coins breakdown and the order status as a Canteen Receipt.
+
+Your challenge: Build your own Canteen Billing Counter using Python! 🚀
+
+Think about it:
+- To give ₹68 change, why do we start with ₹10 notes and not ₹1 coins?
+- What does 68 // 10 give? What does 68 % 10 give?

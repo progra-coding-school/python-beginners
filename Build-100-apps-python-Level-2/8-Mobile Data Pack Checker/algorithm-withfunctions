@@ -1,0 +1,62 @@
+Mobile Data Pack Checker – Program 8
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function get_data_details():
+- Get the user's name.
+- Get the daily pack limit (in GB).
+- Get the data used today (in MB).
+- Return the name, pack limit and data used in MB.
+
+Step 3: Define a function convert_mb_to_gb(data_mb):
+- Convert MB to GB (data in MB ÷ 1024).
+- Round it to 2 decimal places.
+- Return the data in GB.
+
+Step 4: Define a function calculate_percentage_used(used_gb, limit_gb):
+- Calculate the percentage used (used GB ÷ limit GB × 100).
+- Round it to 2 decimal places.
+- Return the percentage used.
+
+Step 5: Define a function calculate_data_remaining(used_gb, limit_gb):
+- Check whether used GB is greater than or equal to limit GB.
+  - Data remaining is 0.
+- Otherwise:
+  - Data remaining is (limit GB − used GB), rounded to 2 decimal places.
+- Return the data remaining.
+
+Step 6: Define a function get_data_status(percentage_used):
+- Check whether percentage used is greater than or equal to 100.
+  - Status is "Data Exhausted! Speed reduced."
+- Otherwise, check whether percentage used is greater than or equal to 80.
+  - Status is "Running Low! Switch to Wi-Fi."
+- Otherwise, check whether percentage used is greater than or equal to 50.
+  - Status is "Half Used. Use Carefully."
+- Otherwise:
+  - Status is "Safe. Enjoy!"
+- Return the status.
+
+Step 7: Define a function display_report(name, limit_gb, used_mb, used_gb,
+ percentage_used, remaining_gb, status):
+- Display the user's name and pack limit.
+- Display the data used in MB and GB.
+- Display the percentage used.
+- Display the data remaining.
+- Display the data status.
+
+Step 8: Call get_data_details() to get the name, pack limit and data used in MB.
+
+Step 9: Pass the data used in MB to convert_mb_to_gb() and get the data used in GB.
+
+Step 10: Pass the used GB and limit GB to calculate_percentage_used()
+ and get the percentage used.
+
+Step 11: Pass the used GB and limit GB to calculate_data_remaining()
+ and get the data remaining.
+
+Step 12: Pass the percentage used to get_data_status() and get the status.
+
+Step 13: Call display_report() to display the data usage report.
+
+Step 14: Stop the program.

@@ -1,0 +1,60 @@
+Movie Ticket Booking – Program 6
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function get_booking_details():
+- Get the person's name.
+- Get the person's age.
+- Get the day of the show (weekday/weekend).
+- Ask whether they want a popcorn combo (yes/no).
+- Return the name, age, day and popcorn answer.
+
+Step 3: Define a function get_ticket_price(age):
+- Check whether age is less than 3.
+  - Category is "Infant" and price is ₹0.
+- Otherwise, check whether age is less than or equal to 12.
+  - Category is "Child" and price is ₹100.
+- Otherwise, check whether age is greater than or equal to 60.
+  - Category is "Senior" and price is ₹120.
+- Otherwise:
+  - Category is "Adult" and price is ₹200.
+- Return the category and ticket price.
+
+Step 4: Define a function calculate_weekend_charge(day, ticket_price):
+- Check whether day is "weekend" AND ticket price is greater than 0.
+  - Weekend charge is ₹50.
+- Otherwise:
+  - Weekend charge is ₹0.
+- Return the weekend charge.
+
+Step 5: Define a function calculate_popcorn_cost(popcorn):
+- Check whether popcorn is "yes".
+  - Popcorn cost is ₹150.
+- Otherwise:
+  - Popcorn cost is ₹0.
+- Return the popcorn cost.
+
+Step 6: Define a function display_ticket(name, age, category, ticket_price,
+ weekend_charge, popcorn_cost, total):
+- Display the person's name and age.
+- Display the ticket category and ticket price.
+- Display the weekend charge.
+- Display the popcorn cost.
+- Display the total amount.
+
+Step 7: Call get_booking_details() to get the booking details.
+
+Step 8: Pass the age to get_ticket_price() and get the category and ticket price.
+
+Step 9: Pass the day and ticket price to calculate_weekend_charge() and get
+ the weekend charge.
+
+Step 10: Pass the popcorn answer to calculate_popcorn_cost() and get the
+ popcorn cost.
+
+Step 11: Calculate the total amount (ticket price + weekend charge + popcorn cost).
+
+Step 12: Call display_ticket() to display the movie ticket.
+
+Step 13: Stop the program.

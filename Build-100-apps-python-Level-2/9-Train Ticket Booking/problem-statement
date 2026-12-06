@@ -1,0 +1,35 @@
+Problem Statement: Train Ticket Booking 🚆
+
+1. Diya's family is travelling by train from Chennai to Bengaluru for a
+ cousin's wedding.
+
+2. At the booking counter, the ticket price depends on two things:
+ the class you travel in, and who you are (your age, or whether you are a student).
+
+3. Create a Python program that asks for the passenger's name, age,
+ travel class (sleeper/3ac/2ac) and whether they are a student (yes/no).
+
+4. The base fare (Chennai to Bengaluru) depends on the class:
+   - Sleeper: ₹300
+   - 3AC: ₹800
+   - 2AC: ₹1150
+   - Any other class: "Invalid Class" and fare ₹0
+
+5. The concession rules are:
+   - Below 5 years: Free (100% concession)
+   - 5 to 12 years: Child (50% concession)
+   - 60 years and above OR a student: 25% concession
+   - Everyone else: No concession (0%)
+
+6. Calculate the concession amount (base fare × concession percent ÷ 100).
+
+7. Calculate the final fare (base fare − concession amount).
+
+8. Display the passenger's name, age, travel class, base fare, concession
+ type, concession amount and final fare as a Train Ticket.
+
+Your challenge: Build your own Railway Booking Counter using Python! 🚀
+
+Think about it:
+- Thatha is 65 AND a student of music classes. Does he get 25% + 25% = 50%?
+- What happens if someone types "3AC" in capital letters?

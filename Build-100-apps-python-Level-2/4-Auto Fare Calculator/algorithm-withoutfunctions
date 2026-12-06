@@ -1,0 +1,39 @@
+Algorithm: Auto Fare Calculator (Without Functions)
+
+1. Start the program.
+2. Get the passenger's name.
+3. Get the distance travelled (in km).
+4. Ask whether it is a night ride (yes/no).
+5. Check the distance travelled:
+   - If distance is less than or equal to 2 km, the fare is ₹30 (minimum fare).
+   - Otherwise:
+     - Take ₹30 for the first 2 km.
+     - Calculate the extra distance (distance − 2).
+     - Add extra distance × ₹15 to the fare.
+6. Check whether it is a night ride:
+   - If the answer is "yes", night charge = fare × 50 / 100.
+   - Otherwise, night charge = ₹0.
+7. Calculate the total fare (fare + night charge) (Using addition operator).
+8. Display the passenger's name.
+9. Display the distance travelled.
+10. Display the normal fare.
+11. Display the night charge.
+12. Display the total fare.
+13. Stop the program.
+
+
+Example calculation
+Passenger: Diya
+
+Distance travelled: 8 km
+Night ride: yes
+
+Calculation	Amount
+First 2 km (minimum fare)	₹30
+Next 6 km × ₹15	₹90
+Normal fare	₹120
+Night charge (50% of ₹120)	₹60
+
+
+Total Fare
+₹180

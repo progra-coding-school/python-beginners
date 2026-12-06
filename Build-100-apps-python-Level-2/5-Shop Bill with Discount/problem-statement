@@ -1,0 +1,31 @@
+Problem Statement: Stationery Shop Bill with Discount 🛒
+
+1. School is reopening! Aarav goes to the stationery shop near his house to buy
+ notebooks, pens and a geometry box.
+
+2. The shopkeeper has a special offer: the more you buy, the bigger the
+ discount you get!
+
+3. Create a Python program that asks for the customer's name and the details
+ of three items: item name, price of one item, and quantity.
+
+4. Calculate the cost of each item (price × quantity).
+
+5. Add the three item costs to get the subtotal.
+
+6. The discount rules are:
+   - Subtotal ₹1000 or more: 10% discount.
+   - Subtotal ₹500 or more: 5% discount.
+   - Subtotal below ₹500: No discount.
+
+7. Calculate the discount amount and the final amount to pay
+ (subtotal − discount).
+
+8. Display the customer's name, all three items with their quantity and cost,
+ the subtotal, the discount and the final amount as a Shop Bill.
+
+Your challenge: Build your own Shop Billing Machine using Python! 🚀
+
+Think about it:
+- Why do shops give discounts when you buy more?
+- If your subtotal is ₹480, is it worth buying one more ₹20 item? Why?

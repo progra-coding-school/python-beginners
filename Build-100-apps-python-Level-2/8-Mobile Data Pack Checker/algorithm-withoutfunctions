@@ -1,0 +1,39 @@
+Algorithm: Mobile Data Pack Checker (Without Functions)
+
+1. Start the program.
+2. Get the user's name.
+3. Get the daily pack limit (in GB).
+4. Get the data used today (in MB).
+5. Convert the data used to GB (data used in MB ÷ 1024) and round it to 2 decimal places.
+6. Calculate the percentage used (data used in GB ÷ pack limit × 100) and round it to 2 decimal places.
+7. Check the data remaining:
+   - If data used in GB is greater than or equal to the pack limit, data remaining is 0.
+   - Otherwise, data remaining is (pack limit − data used in GB), rounded to 2 decimal places.
+8. Check the percentage used to find the data status:
+   - If percentage used is greater than or equal to 100, status is "Data Exhausted! Speed reduced."
+   - Otherwise, if percentage used is greater than or equal to 80, status is "Running Low! Switch to Wi-Fi."
+   - Otherwise, if percentage used is greater than or equal to 50, status is "Half Used. Use Carefully."
+   - Otherwise, status is "Safe. Enjoy!"
+9. Display the user's name.
+10. Display the pack limit.
+11. Display the data used in MB and GB.
+12. Display the percentage used.
+13. Display the data remaining.
+14. Display the data status.
+15. Stop the program.
+
+
+Example calculation
+User: Amma
+Pack limit: 1.5 GB
+Data used: 1240 MB
+
+Calculation	Value
+Data used in GB = 1240 ÷ 1024	1.21 GB
+Percentage used = 1.21 ÷ 1.5 × 100	80.67 %
+Data remaining = 1.5 − 1.21	0.29 GB
+
+80.67 % is 80 or more
+
+Data Status
+Running Low! Switch to Wi-Fi.
