@@ -1,0 +1,70 @@
+Number Guessing Game – Program 22
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Import the random module.
+
+Step 3: Store the range in constants: MIN_NUMBER = 1 and MAX_NUMBER = 100.
+
+Step 4: Define a function get_secret_number():
+- Pick a random number using random.randint(MIN_NUMBER, MAX_NUMBER).
+- Return the secret number.
+
+Step 5: Define a function get_clues(secret):
+- If secret % 2 is 0, clue 1 is "The number is EVEN.", otherwise "The number is ODD."
+- If secret is less than or equal to 50, clue 2 is "The number is between 1 and 50.",
+  otherwise "The number is between 51 and 100."
+- Return clue 1 and clue 2.
+
+Step 6: Define a function get_player_guess():
+- Get the player's name.
+- Get the player's guess.
+- Return the name and guess.
+
+Step 7: Define a function get_direction(guess, secret):
+- If guess is greater than secret, direction is "too high".
+- Otherwise, if guess is less than secret, direction is "too low".
+- Otherwise, direction is "exactly right".
+- Return the direction.
+
+Step 8: Define a function evaluate_guess(guess, difference):
+- Check whether guess is less than MIN_NUMBER OR greater than MAX_NUMBER.
+  - Result is "Invalid guess! Choose 1 to 100." and score is 0.
+- Otherwise, check whether difference is 0.
+  - Result is "Bullseye! You guessed it!" and score is 100.
+- Otherwise, score is 100 − difference, and:
+  - If difference is less than or equal to 3, result is "Very hot! So close!"
+  - Otherwise, if difference is less than or equal to 10, result is "Warm. You are close!"
+  - Otherwise, if difference is less than or equal to 25, result is "Cool. Not too far."
+  - Otherwise, result is "Ice cold! Far away."
+- Return the result and score.
+
+Step 9: Define a function check_clue_used(guess, secret):
+- If guess % 2 is equal to secret % 2, tip is "Smart! Your guess matched the even/odd clue."
+- Otherwise, tip is "Tip: Your guess did not match the even/odd clue!"
+- Return the tip.
+
+Step 10: Define a function display_result(name, guess, secret, direction,
+ difference, result, score, tip):
+- Display the player's name, guess and the secret number.
+- Display the direction and difference.
+- Display the result, score and clue tip.
+
+Step 11: Call get_secret_number() to get the secret number.
+
+Step 12: Pass the secret number to get_clues() and display both clues.
+
+Step 13: Call get_player_guess() to get the name and guess.
+
+Step 14: Calculate the difference (abs(guess − secret)).
+
+Step 15: Pass the guess and secret to get_direction() and get the direction.
+
+Step 16: Pass the guess and difference to evaluate_guess() and get the result and score.
+
+Step 17: Pass the guess and secret to check_clue_used() and get the tip.
+
+Step 18: Call display_result() to display the game result.
+
+Step 19: Stop the program.

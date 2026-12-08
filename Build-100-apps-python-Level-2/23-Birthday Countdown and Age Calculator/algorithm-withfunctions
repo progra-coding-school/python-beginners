@@ -1,0 +1,65 @@
+Birthday Countdown and Age Calculator – Program 23
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Import date from the datetime module.
+
+Step 3: Define a function get_birth_details():
+- Get the person's name.
+- Get the date of birth: day, month and year.
+- Make the birth date using date(year, month, day).
+- Return the name and birth date.
+
+Step 4: Define a function calculate_age(birth_date, today):
+- Age = today's year − birth year.
+- If today's month is less than the birth month, OR (today's month is equal to the
+  birth month AND today's day is less than the birth day), age = age − 1.
+- Return the age.
+
+Step 5: Define a function get_next_birthday(birth_date, today):
+- Next birthday = date(today's year, birth month, birth day).
+- If next birthday is less than today, next birthday = date(today's year + 1, birth month, birth day).
+- Return the next birthday.
+
+Step 6: Define a function calculate_days_between(start_date, end_date):
+- Calculate the days ((end date − start date).days).
+- Return the days.
+
+Step 7: Define a function get_birthday_message(name, days_until, age):
+- Check whether days until is 0: message is "HAPPY BIRTHDAY, (name)! You are (age) today!"
+- Otherwise, check whether days until is less than or equal to 7:
+  message is "It's birthday week! Only (days) days to go!"
+- Otherwise, check whether days until is less than or equal to 30:
+  message is "Less than a month to go. Start planning the party!"
+- Otherwise: message is "(days) days to go. Keep waiting!"
+- Return the message.
+
+Step 8: Define a function display_report(name, birth_date, today, age, days_lived,
+ next_birthday, weekday, turning_age, days_until, message):
+- Display the name, date of birth and today's date.
+- Display the age and days lived.
+- Display the next birthday, its day of the week and the turning age.
+- Display the days until the birthday and the message.
+
+Step 9: Call get_birth_details() to get the name and birth date.
+
+Step 10: Get today's date using date.today().
+
+Step 11: Pass the birth date and today to calculate_age() and get the age.
+
+Step 12: Pass the birth date and today to get_next_birthday() and get the next birthday.
+
+Step 13: Call calculate_days_between() twice:
+- (today, next birthday) to get the days until the birthday.
+- (birth date, today) to get the days lived.
+
+Step 14: Find the day of the week of the next birthday (next birthday.strftime("%A")).
+
+Step 15: Find the turning age (age if days until is 0, otherwise age + 1).
+
+Step 16: Pass the name, days until and age to get_birthday_message() and get the message.
+
+Step 17: Call display_report() to display the birthday report.
+
+Step 18: Stop the program.

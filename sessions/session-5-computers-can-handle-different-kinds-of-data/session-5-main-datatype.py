@@ -1,4 +1,4 @@
-myname="Daniel"  #Double Quotes
+myname="Daniel"
 print(type(myname))
 
 myage=10

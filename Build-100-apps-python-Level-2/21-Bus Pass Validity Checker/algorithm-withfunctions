@@ -1,0 +1,66 @@
+Bus Pass Validity Checker – Program 21
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Import date and timedelta from the datetime module.
+
+Step 3: Define a function display_menu():
+- Display the pass menu (1. Monthly 30 days ₹500, 2. Quarterly 90 days ₹1350,
+  3. Half-Yearly 180 days ₹2500).
+
+Step 4: Define a function get_pass_details():
+- Get the passenger's name.
+- Get the pass type (1 to 3).
+- Get the start date: day, month and year.
+- Make the start date using date(year, month, day).
+- Return the name, choice and start date.
+
+Step 5: Define a function get_pass_type(choice):
+- If choice is 1: pass is "Monthly Pass", validity is 30, price is ₹500.
+- Otherwise, if choice is 2: pass is "Quarterly Pass", validity is 90, price is ₹1350.
+- Otherwise, if choice is 3: pass is "Half-Yearly Pass", validity is 180, price is ₹2500.
+- Otherwise: pass is "Invalid", validity is 0, price is ₹0.
+- Return the pass name, validity and price.
+
+Step 6: Define a function calculate_expiry(start_date, validity):
+- Calculate the expiry date (start date + timedelta(days=validity)).
+- Return the expiry date.
+
+Step 7: Define a function calculate_days_left(expiry_date, today):
+- Calculate the days left ((expiry date − today).days).
+- Return the days left.
+
+Step 8: Define a function get_pass_status(validity, days_left, price):
+- Check whether validity is 0: status is "Invalid pass type."
+- Otherwise, check whether days left is less than 0:
+  status is "EXPIRED (abs(days left)) days ago! Renew now for Rs. (price)."
+- Otherwise, check whether days left is 0: status is "Expires TODAY! Renew now for Rs. (price)."
+- Otherwise, check whether days left is less than or equal to 5:
+  status is "Expiring soon! Only (days left) days left. Renew this week."
+- Otherwise: status is "Valid. (days left) days left. Enjoy your ride!"
+- Return the status.
+
+Step 9: Define a function display_report(name, pass_name, start_date,
+ expiry_date, today, days_left, status):
+- Display the passenger's name and pass type.
+- Display the start date, expiry date and today's date.
+- Display the days left and the status.
+
+Step 10: Call display_menu() to show the pass menu.
+
+Step 11: Call get_pass_details() to get the name, choice and start date.
+
+Step 12: Pass the choice to get_pass_type() and get the pass name, validity and price.
+
+Step 13: Pass the start date and validity to calculate_expiry() and get the expiry date.
+
+Step 14: Get today's date using date.today().
+
+Step 15: Pass the expiry date and today to calculate_days_left() and get the days left.
+
+Step 16: Pass the validity, days left and price to get_pass_status() and get the status.
+
+Step 17: Call display_report() to display the bus pass report.
+
+Step 18: Stop the program.

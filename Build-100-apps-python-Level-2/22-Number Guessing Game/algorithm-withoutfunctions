@@ -1,0 +1,65 @@
+Algorithm: Number Guessing Game (Without Functions)
+
+1. Start the program.
+2. Import the random module.
+3. Store the range in constants: MIN_NUMBER = 1 and MAX_NUMBER = 100.
+4. Pick a secret number using random.randint(MIN_NUMBER, MAX_NUMBER).
+5. Find Clue 1 (even or odd):
+   - If secret % 2 is equal to 0, clue 1 is "The number is EVEN."
+   - Otherwise, clue 1 is "The number is ODD."
+6. Find Clue 2 (which half):
+   - If secret is less than or equal to 50, clue 2 is "The number is between 1 and 50."
+   - Otherwise, clue 2 is "The number is between 51 and 100."
+7. Display both clues.
+8. Get the player's name.
+9. Get the player's guess.
+10. Calculate the difference (abs(guess − secret)).
+11. Find the direction:
+    - If guess is greater than secret, direction is "too high".
+    - Otherwise, if guess is less than secret, direction is "too low".
+    - Otherwise, direction is "exactly right".
+12. Decide the result and score:
+    - If guess is less than MIN_NUMBER OR greater than MAX_NUMBER,
+      result is "Invalid guess! Choose 1 to 100." and score is 0.
+    - Otherwise, if difference is 0, result is "Bullseye! You guessed it!" and score is 100.
+    - Otherwise, if difference is less than or equal to 3, result is "Very hot! So close!"
+    - Otherwise, if difference is less than or equal to 10, result is "Warm. You are close!"
+    - Otherwise, if difference is less than or equal to 25, result is "Cool. Not too far."
+    - Otherwise, result is "Ice cold! Far away."
+    - For every valid guess that is not a bullseye, score is 100 − difference.
+13. Check whether the player used the even/odd clue:
+    - If guess % 2 is equal to secret % 2, tip is "Smart! Your guess matched the even/odd clue."
+    - Otherwise, tip is "Tip: Your guess did not match the even/odd clue!"
+14. Display the player's name, guess and the secret number.
+15. Display the direction and difference.
+16. Display the result and score.
+17. Display the clue tip.
+18. Stop the program.
+
+
+Example (suppose the computer picks 42)
+Clue 1: 42 % 2 = 0, so "The number is EVEN."
+Clue 2: 42 ≤ 50, so "The number is between 1 and 50."
+
+Player: Diya
+Guess: 45
+
+Calculation	Value
+Difference = abs(45 − 42)	3
+45 > 42	too high
+3 is 3 or less	Very hot! So close!
+Score = 100 − 3	97
+45 % 2 = 1 and 42 % 2 = 0 (not equal)	Tip: Your guess did not match the even/odd clue!
+
+Diya was very close, but 45 is ODD. The clue said EVEN, so 45 could never be right!
+
+
+Example 2 (the computer picks 42 again)
+Player: Aarav
+Guess: 38
+
+Difference = abs(38 − 42)	4
+38 < 42	too low
+4 is 10 or less	Warm. You are close!
+Score = 100 − 4	96
+38 % 2 = 0 and 42 % 2 = 0 (equal)	Smart! Your guess matched the even/odd clue.

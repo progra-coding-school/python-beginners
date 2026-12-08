@@ -1,0 +1,44 @@
+Problem Statement: Number Guessing Game 🔢
+
+1. Diya and Aarav love playing "Guess my number" on long car rides.
+ One thinks of a number from 1 to 100, and the other guesses.
+
+2. Today they want the COMPUTER to think of the secret number, so it is
+ fair and nobody can cheat!
+
+3. To make it fun, the computer gives two CLUES before you guess:
+   - Clue 1: Is the secret number EVEN or ODD?
+     (A number is even if number % 2 == 0.)
+   - Clue 2: Is it between 1 and 50, or between 51 and 100?
+
+4. Create a Python program that:
+   - Picks a secret number from 1 to 100 using random.randint()
+   - Shows the two clues
+   - Asks for the player's name and ONE guess
+
+5. Check the guess:
+   - Difference = abs(guess − secret number)
+   - Direction: "too high", "too low" or "exactly right"
+
+6. Decide the result and score:
+   - Guess is less than 1 OR more than 100: "Invalid guess! Choose 1 to 100." Score 0.
+   - Difference is 0:        "Bullseye! You guessed it!"   Score 100.
+   - Difference is 3 or less: "Very hot! So close!"         Score 100 − difference.
+   - Difference is 10 or less: "Warm. You are close!"        Score 100 − difference.
+   - Difference is 25 or less: "Cool. Not too far."          Score 100 − difference.
+   - Otherwise:              "Ice cold! Far away."           Score 100 − difference.
+
+7. Check whether the player used Clue 1 wisely:
+   - Guess and secret are both even, or both odd:
+     "Smart! Your guess matched the even/odd clue."
+   - Otherwise: "Tip: Your guess did not match the even/odd clue!"
+
+8. Display the player's name, guess, secret number, direction, difference,
+ result, score and clue tip as a Game Result.
+
+Your challenge: Build your own Guess-the-Number game using Python! 🎮🚀
+
+Think about it:
+- How does the even/odd clue cut the possible numbers in half?
+- With both clues, how many numbers are still possible? (Hint: 25!)
+- You only get ONE guess. How would you change the game to get 5 guesses?

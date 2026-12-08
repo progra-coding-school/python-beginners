@@ -1,0 +1,46 @@
+Problem Statement: Birthday Countdown and Age Calculator 🎂
+
+1. Diya's birthday is coming soon, and she asks Amma every single morning,
+ "How many days until my birthday?"
+
+2. Amma laughs: "Why don't you write a program that answers that for you?"
+
+3. Diya also wants to know some fun facts:
+   - Exactly how old she is
+   - How many DAYS she has lived on Earth
+   - Which day of the week her next birthday falls on
+
+4. Create a Python program that asks for the person's name and date of birth
+ (day, month and year). Use the datetime module (like the Bus Pass program).
+
+5. Calculate the age in years:
+   - Age = this year − birth year
+   - BUT if the birthday has not come yet this year, subtract 1.
+     (The birthday has not come yet if this month is before the birth month,
+     OR it is the birth month AND today is before the birth day.)
+
+6. Find the next birthday:
+   - Make the birthday for THIS year.
+   - If that date has already passed, use NEXT year instead.
+
+7. Calculate:
+   - Days until the next birthday = next birthday − today
+   - Days lived = today − date of birth
+   - Day of the week of the next birthday, using .strftime("%A")
+     (for example "Saturday")
+
+8. Decide the birthday message:
+   - Days until birthday is 0:  "HAPPY BIRTHDAY, ___! You are ___ today!"
+   - 7 days or less:   "It's birthday week! Only ___ days to go!"
+   - 30 days or less:  "Less than a month to go. Start planning the party!"
+   - Otherwise:        "___ days to go. Keep waiting!"
+
+9. Display the name, date of birth, today's date, age, days lived, next
+ birthday (with the day of the week), the age they will turn, days to go and
+ the birthday message as a Birthday Report.
+
+Your challenge: Build your own Birthday Countdown using Python! 🎉🚀
+
+Think about it:
+- Why can't we just do "this year − birth year" to find the age?
+- What happens if someone was born on 29 February? (Try it!)

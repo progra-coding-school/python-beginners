@@ -1,0 +1,44 @@
+Problem Statement: Bus Pass Validity Checker 🚌
+
+1. Aarav travels to school every day by city bus using a bus pass.
+
+2. Last month, the conductor stopped him: "Your pass has EXPIRED!"
+ Aarav had no idea, and had to pay for a ticket. He doesn't want that to
+ happen again.
+
+3. There are three types of bus passes:
+   1. Monthly Pass       30 days    ₹500
+   2. Quarterly Pass     90 days    ₹1350
+   3. Half-Yearly Pass   180 days   ₹2500
+
+4. Create a Python program that shows the pass menu, then asks for the
+ passenger's name, the pass type (1 to 3) and the date the pass started
+ (day, month and year).
+
+5. Python has a module called datetime that understands real calendar dates
+ (it knows that November has 30 days and December has 31!).
+   - date(year, month, day) makes a date.
+   - date.today() gives today's date.
+   - timedelta(days=30) means "30 days".
+
+6. Calculate:
+   - Expiry date = start date + validity days
+   - Days left = (expiry date − today's date) in days
+
+7. Decide the pass status:
+   - Pass type is not 1 to 3: "Invalid pass type."
+   - Days left is less than 0: "EXPIRED ___ days ago! Renew now for Rs. ___."
+     (Use abs() to turn a negative number into a positive one.)
+   - Days left is 0: "Expires TODAY! Renew now for Rs. ___."
+   - Days left is 5 or less: "Expiring soon! Only ___ days left. Renew this week."
+   - Otherwise: "Valid. ___ days left. Enjoy your ride!"
+
+8. Display the passenger's name, pass type, start date, expiry date, today's
+ date, days left and status as a Bus Pass Report.
+
+Your challenge: Build your own Bus Pass Checker using Python! 🚌🚀
+
+Think about it:
+- Why is it hard to count days between dates by hand? (Think about months
+  with 28, 30 and 31 days!)
+- What happens if you enter 31 for the day and 2 (February) for the month?

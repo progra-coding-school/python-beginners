@@ -1,0 +1,69 @@
+Algorithm: Birthday Countdown and Age Calculator (Without Functions)
+
+1. Start the program.
+2. Import date from the datetime module.
+3. Get the person's name.
+4. Get the date of birth: day, month and year.
+5. Make the birth date using date(year, month, day).
+6. Get today's date using date.today().
+7. Calculate the age:
+   - Age = today's year − birth year.
+   - If today's month is less than the birth month, OR (today's month is equal to the
+     birth month AND today's day is less than the birth day), age = age − 1.
+8. Find the next birthday:
+   - Next birthday = date(today's year, birth month, birth day).
+   - If next birthday is less than today, next birthday = date(today's year + 1, birth month, birth day).
+9. Calculate the days until the birthday ((next birthday − today).days).
+10. Calculate the days lived ((today − birth date).days).
+11. Find the day of the week of the next birthday (next birthday.strftime("%A")).
+12. Find the age they will turn:
+    - If days until birthday is 0, turning age = age.
+    - Otherwise, turning age = age + 1.
+13. Decide the birthday message:
+    - If days until birthday is 0, message is "HAPPY BIRTHDAY, (name)! You are (age) today!"
+    - Otherwise, if days until birthday is less than or equal to 7, message is
+      "It's birthday week! Only (days) days to go!"
+    - Otherwise, if days until birthday is less than or equal to 30, message is
+      "Less than a month to go. Start planning the party!"
+    - Otherwise, message is "(days) days to go. Keep waiting!"
+14. Display the name, date of birth and today's date.
+15. Display the age and days lived.
+16. Display the next birthday, its day of the week and the turning age.
+17. Display the days until the birthday.
+18. Display the birthday message.
+19. Stop the program.
+
+
+Example calculation (suppose today is 8 December 2026)
+Name: Diya
+Date of birth: 15 December 2014
+
+Calculation	Value
+Age = 2026 − 2014	12
+Has the birthday come yet? Month is 12 = 12, and day 8 < 15	Not yet, so age = 12 − 1 = 11
+Next birthday = 15 Dec 2026 (not passed yet)	15 Dec 2026
+Days until birthday = 15 Dec − 8 Dec	7 days
+Days lived = 8 Dec 2026 − 15 Dec 2014	4376 days
+Day of the week	Tuesday
+Turning age = 11 + 1	12
+7 is 7 or less
+
+Message
+It's birthday week! Only 7 days to go!
+
+
+Example 2 (birthday already passed this year, today is 8 December 2026)
+Name: Aarav
+Date of birth: 20 March 2013
+
+Age = 2026 − 2013	13
+Has the birthday come yet? Month 12 > 3	Yes, so age stays 13
+This year's birthday = 20 Mar 2026	Already passed!
+So next birthday = 20 Mar 2027
+Days until birthday = 20 Mar 2027 − 8 Dec 2026	102 days
+Days lived	5011 days
+Day of the week	Saturday
+Turning age = 13 + 1	14
+
+Message
+102 days to go. Keep waiting!

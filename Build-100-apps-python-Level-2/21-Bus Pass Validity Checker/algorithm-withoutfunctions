@@ -1,0 +1,59 @@
+Algorithm: Bus Pass Validity Checker (Without Functions)
+
+1. Start the program.
+2. Import date and timedelta from the datetime module.
+3. Display the pass menu (1. Monthly 30 days ₹500, 2. Quarterly 90 days ₹1350,
+   3. Half-Yearly 180 days ₹2500).
+4. Get the passenger's name.
+5. Get the pass type (1 to 3).
+6. Get the start date: day, month and year.
+7. Check the pass type to find the pass name, validity days and price:
+   - If choice is 1, pass is "Monthly Pass", validity is 30 days, price is ₹500.
+   - Otherwise, if choice is 2, pass is "Quarterly Pass", validity is 90 days, price is ₹1350.
+   - Otherwise, if choice is 3, pass is "Half-Yearly Pass", validity is 180 days, price is ₹2500.
+   - Otherwise, pass is "Invalid", validity is 0 days, price is ₹0.
+8. Make the start date using date(year, month, day).
+9. Calculate the expiry date (start date + timedelta(days=validity)).
+10. Get today's date using date.today().
+11. Calculate the days left ((expiry date − today).days).
+12. Decide the status:
+    - If validity is 0, status is "Invalid pass type."
+    - Otherwise, if days left is less than 0, status is
+      "EXPIRED (abs(days left)) days ago! Renew now for Rs. (price)."
+    - Otherwise, if days left is equal to 0, status is "Expires TODAY! Renew now for Rs. (price)."
+    - Otherwise, if days left is less than or equal to 5, status is
+      "Expiring soon! Only (days left) days left. Renew this week."
+    - Otherwise, status is "Valid. (days left) days left. Enjoy your ride!"
+13. Display the passenger's name and pass type.
+14. Display the start date, expiry date and today's date.
+15. Display the days left.
+16. Display the status.
+17. Stop the program.
+
+
+Example calculation (suppose today is 8 December 2026)
+Passenger: Aarav
+Pass: 1 (Monthly Pass, 30 days, ₹500)
+Start date: 12 November 2026
+
+Calculation	Value
+Expiry date = 12 Nov 2026 + 30 days	12 Dec 2026
+   (November has 30 days: 18 days left in Nov + 12 days in Dec = 30)
+Days left = 12 Dec 2026 − 8 Dec 2026	4 days
+4 is 5 or less
+
+Status
+Expiring soon! Only 4 days left. Renew this week.
+
+
+Example 2 (an expired pass, today is 8 December 2026)
+Passenger: Diya
+Pass: 2 (Quarterly Pass, 90 days, ₹1350)
+Start date: 1 September 2026
+
+Expiry date = 1 Sep 2026 + 90 days	30 Nov 2026
+Days left = 30 Nov 2026 − 8 Dec 2026	−8 days
+−8 is less than 0, and abs(−8) = 8
+
+Status
+EXPIRED 8 days ago! Renew now for Rs. 1350.
