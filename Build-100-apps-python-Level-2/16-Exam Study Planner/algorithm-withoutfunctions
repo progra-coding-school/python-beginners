@@ -1,0 +1,67 @@
+Algorithm: Exam Study Planner (Without Functions)
+
+1. Start the program.
+2. Store the hours needed for one chapter in a constant: HOURS_PER_CHAPTER = 2.
+3. Get the student's name.
+4. Get the number of days left for the exam.
+5. Get the hours the student can study each day.
+6. Get the first subject's name and chapters left.
+7. Get the second subject's name and chapters left.
+8. Get the third subject's name and chapters left.
+9. Calculate the total chapters (chapters1 + chapters2 + chapters3).
+10. Calculate the hours needed for each subject (chapters × HOURS_PER_CHAPTER).
+11. Calculate each subject's share of study time (chapters ÷ total chapters × 100), rounded to 1 decimal place.
+12. Calculate the total hours needed (total chapters × HOURS_PER_CHAPTER).
+13. Calculate the hours available (days left × hours per day).
+14. Calculate the chapters per day (total chapters ÷ days left), rounded to 1 decimal place.
+15. Check the plan:
+    - If total hours needed is less than or equal to hours available:
+      - Spare hours = hours available − total hours needed.
+      - Status is "On track! You have (spare hours) spare hours for revision."
+    - Otherwise:
+      - Extra per day = (total hours needed − hours available) ÷ days left, rounded to 2 decimal places.
+      - If extra per day is less than or equal to 2, status is "Study (extra per day) more hours every day to finish."
+      - Otherwise, status is "Very tight! Start today and ask your teacher for help."
+16. Display the student's name.
+17. Display each subject's chapters, hours needed and share of study time.
+18. Display the total chapters and total hours needed.
+19. Display the hours available and chapters per day.
+20. Display the plan status.
+21. Stop the program.
+
+
+Example calculation
+Student: Aarav
+Days left: 10
+Study hours per day: 3
+
+Subject	Chapters	Hours needed	Share
+Maths	5	5 × 2 = 10	5 ÷ 12 × 100 = 41.7 %
+Science	4	4 × 2 = 8	4 ÷ 12 × 100 = 33.3 %
+English	3	3 × 2 = 6	3 ÷ 12 × 100 = 25.0 %
+
+Calculation	Value
+Total chapters = 5 + 4 + 3	12
+Total hours needed = 12 × 2	24 hours
+Hours available = 10 × 3	30 hours
+Chapters per day = 12 ÷ 10	1.2
+24 ≤ 30, so spare hours = 30 − 24	6 hours
+
+Plan Status
+On track! You have 6 spare hours for revision.
+
+
+Example 2 (not enough time)
+Student: Diya
+Days left: 7
+Study hours per day: 2
+Chapters: Maths 4, Science 4, English 3 (total 11)
+
+Total hours needed = 11 × 2	22 hours
+Hours available = 7 × 2	14 hours
+22 is more than 14
+Extra per day = (22 − 14) ÷ 7	1.14 hours
+1.14 is 2 or less
+
+Plan Status
+Study 1.14 more hours every day to finish.

@@ -1,0 +1,48 @@
+Problem Statement: Piggy Bank Savings Goal 🐷
+
+1. Aarav dreams of buying a new cricket bat that costs ₹1500. He already has
+ some money in his piggy bank.
+
+2. Every week he saves a part of his pocket money. And Thatha has promised a
+ bonus for his savings!
+
+3. Aarav wants to know: "How many more weeks until I can buy my bat?"
+
+4. Create a Python program that asks for the saver's name, the item they want,
+ the item's price, the money already saved, Thatha's bonus and the amount
+ saved every week.
+
+5. Calculate the total saved now (money already saved + bonus).
+
+6. Calculate the money still needed:
+   - If total saved is equal to or more than the price: money needed = 0, and
+     extra money = total saved − price.
+   - Otherwise: money needed = price − total saved, and extra money = 0.
+
+7. Calculate the progress (total saved ÷ price × 100, rounded to 1 decimal
+ place). The progress can never be more than 100%.
+
+8. Calculate the weeks needed. We must ROUND UP, because even ₹1 short means
+ one more week of saving!
+   - Weeks = money needed // weekly saving
+   - If there is a remainder (money needed % weekly saving > 0), add 1 more week.
+   - Days = weeks × 7
+   - If money needed is 0 or weekly saving is 0, weeks = 0 (do NOT divide!).
+
+9. Decide the status:
+   - Money needed is 0: "Hurray! You can buy it now!"
+   - Weekly saving is 0: "You must save something every week to reach your goal!"
+   - Weeks needed is 4 or less: "Almost there! Just ___ weeks to go."
+   - Weeks needed is 12 or less: "Keep saving! You will get it in ___ weeks."
+   - More than 12 weeks: "Long way to go. Try to save a little more each week!"
+
+10. Display the saver's name, the goal item, price, total saved, progress,
+ money needed, extra money, weekly saving, weeks and days needed and the
+ status as a Savings Goal Report.
+
+Your challenge: Build your own Piggy Bank Tracker using Python! 🚀
+
+Think about it:
+- If you need ₹950 and save ₹100 a week, why is the answer 10 weeks and not 9?
+- In the cricket and petrol programs, dividing by 0 crashed the program.
+  How does this program stop that from happening?

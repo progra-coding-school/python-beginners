@@ -1,0 +1,46 @@
+Problem Statement: Petrol Trip Cost Calculator ⛽
+
+1. Diya's family and her friend Aarav's family are planning a weekend trip
+ together by car from Chennai.
+
+2. Before they start, Appa asks some important questions:
+   - "How many litres of petrol will we need?"
+   - "How much will the petrol cost?"
+   - "How much should each person share?"
+   - "Is one full tank enough, or do we need to stop for petrol on the way?"
+
+3. Create a Python program that asks for:
+   - The destination
+   - The one-way distance (in km)
+   - Whether it is a round trip (yes/no)
+   - The car's mileage (km per litre)
+   - The petrol price (₹ per litre)
+   - The number of people sharing the cost
+
+4. Accept the round trip answer in any letters: "yes", "Yes" or "YES" must all
+ work. (Use .lower() to change the answer to small letters.)
+
+5. Calculate the total distance:
+   - Round trip: total distance = one-way distance × 2.
+   - Otherwise: total distance = one-way distance.
+
+6. Calculate the petrol needed (total distance ÷ mileage).
+
+7. Calculate the petrol cost (petrol needed × petrol price).
+
+8. Calculate each person's share (petrol cost ÷ number of people).
+
+9. The car's tank can hold 40 litres. Check the tank:
+   - Petrol needed is more than 40 litres: "Long trip! Stop to refill petrol on the way."
+   - Otherwise: "One full tank is enough for this trip."
+
+10. Round the litres and money values to 2 decimal places.
+
+11. Display the destination, total distance, petrol needed, petrol cost,
+ number of people, share per person and tank status as a Trip Cost Report.
+
+Your challenge: Build your own Trip Planner using Python! 🚀
+
+Think about it:
+- If the car gives more mileage, will the trip cost more or less? Why?
+- What happens if you enter 0 people? (Remember the cricket program!)

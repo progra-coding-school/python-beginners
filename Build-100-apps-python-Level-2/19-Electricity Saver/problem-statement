@@ -1,0 +1,41 @@
+Problem Statement: Electricity Saver 💡
+
+1. This month's EB bill at Diya's house was very high! Appa asks,
+ "Which appliance is eating up all our electricity?"
+
+2. Diya remembers that every appliance has a power rating in watts (W)
+ written on it. A fan is about 75 W, a TV about 100 W, and an AC about 1500 W!
+
+3. Electricity is measured in units. 1 unit = 1000 watts used for 1 hour (1 kWh).
+
+4. Create a Python program that asks for the family name and the details of
+ three appliances: appliance name, power (watts) and hours used per day.
+
+5. For each appliance, calculate:
+   - Units per day = watts × hours ÷ 1000
+   - Units per month = units per day × 30 (rounded to 2 decimal places)
+   - Cost per month = units per month × ₹6 (rounded to 2 decimal places)
+
+6. Calculate the total units and total cost per month for all three.
+
+7. Find the appliance that uses the MOST units in a month (the biggest
+ electricity user).
+
+8. Saving tip: If the family uses the biggest user 1 hour less every day,
+ how much will they save?
+   - Units saved = watts × 1 ÷ 1000 × 30
+   - Money saved = units saved × ₹6
+
+9. Decide the usage status (total units per month):
+   - More than 300 units: "High usage! Switch off what you are not using."
+   - More than 150 units: "Moderate usage. You can still save more."
+   - 150 units or less:  "Great! Your home is an electricity saver."
+
+10. Display each appliance's units and cost, the totals, the biggest user,
+ the saving tip and the status as an Electricity Saver Report.
+
+Your challenge: Build your own Electricity Saver using Python! 🚀
+
+Think about it:
+- A fan runs 12 hours but an AC runs only 6 hours. Why does the AC cost more?
+- What can YOUR family do to save electricity?

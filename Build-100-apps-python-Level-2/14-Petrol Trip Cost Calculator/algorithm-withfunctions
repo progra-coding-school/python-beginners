@@ -1,0 +1,69 @@
+Petrol Trip Cost Calculator – Program 14
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the tank size in a constant: TANK_CAPACITY = 40 litres.
+
+Step 3: Define a function get_trip_details():
+- Get the destination.
+- Get the one-way distance (in km).
+- Ask whether it is a round trip (yes/no) and change the answer to small letters using .lower().
+- Get the car's mileage (km per litre).
+- Get the petrol price (₹ per litre).
+- Get the number of people sharing the cost.
+- Return the destination, distance, round trip answer, mileage, petrol price and people.
+
+Step 4: Define a function calculate_total_distance(distance, round_trip):
+- Check whether round trip is "yes".
+  - Total distance = distance × 2.
+- Otherwise:
+  - Total distance = distance.
+- Return the total distance.
+
+Step 5: Define a function calculate_petrol_needed(total_distance, mileage):
+- Calculate the petrol needed (total distance ÷ mileage), rounded to 2 decimal places.
+- Return the petrol needed.
+
+Step 6: Define a function calculate_petrol_cost(petrol_needed, petrol_price):
+- Calculate the petrol cost (petrol needed × petrol price), rounded to 2 decimal places.
+- Return the petrol cost.
+
+Step 7: Define a function calculate_share(petrol_cost, people):
+- Calculate the share per person (petrol cost ÷ people), rounded to 2 decimal places.
+- Return the share per person.
+
+Step 8: Define a function check_tank(petrol_needed):
+- Check whether petrol needed is greater than TANK_CAPACITY.
+  - Status is "Long trip! Stop to refill petrol on the way."
+- Otherwise:
+  - Status is "One full tank is enough for this trip."
+- Return the status.
+
+Step 9: Define a function display_report(destination, total_distance, petrol_needed,
+ petrol_cost, people, share, status):
+- Display the destination and total distance.
+- Display the petrol needed.
+- Display the petrol cost.
+- Display the number of people and share per person.
+- Display the tank status.
+
+Step 10: Call get_trip_details() to get the trip details.
+
+Step 11: Pass the distance and round trip answer to calculate_total_distance()
+ and get the total distance.
+
+Step 12: Pass the total distance and mileage to calculate_petrol_needed()
+ and get the petrol needed.
+
+Step 13: Pass the petrol needed and petrol price to calculate_petrol_cost()
+ and get the petrol cost.
+
+Step 14: Pass the petrol cost and people to calculate_share() and get the
+ share per person.
+
+Step 15: Pass the petrol needed to check_tank() and get the tank status.
+
+Step 16: Call display_report() to display the trip cost report.
+
+Step 17: Stop the program.

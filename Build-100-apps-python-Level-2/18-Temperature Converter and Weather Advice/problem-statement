@@ -1,0 +1,43 @@
+Problem Statement: Temperature Converter and Weather Advice 🌡️
+
+1. Diya's cousin Meera lives in America. On a video call, Meera says,
+ "It's 50 degrees here today!" Diya is shocked: "50 degrees? That's hotter
+ than Chennai!"
+
+2. Meera laughs: "No! In America we use Fahrenheit (°F). In India we use
+ Celsius (°C). 50°F is actually cold!"
+
+3. Let's build a program that converts the temperature and gives
+ weather advice for the day.
+
+4. Create a Python program that asks for the city name, the temperature, the
+ unit (C or F) and whether it is raining (yes/no).
+ Accept the unit in small or capital letters (use .upper()), and the rain
+ answer in any letters (use .lower()).
+
+5. Convert the temperature:
+   - If the unit is C: Fahrenheit = (Celsius × 9 ÷ 5) + 32
+   - If the unit is F: Celsius = (Fahrenheit − 32) × 5 ÷ 9
+   - Round both to 1 decimal place.
+
+6. Give temperature advice (based on Celsius):
+   - Unit is not C and not F: "Invalid unit. Please enter C or F."
+   - 40°C or more: "Extreme heat! Stay indoors and drink lots of water."
+   - 30°C or more: "Hot day. Wear a cap and drink water."
+   - 20°C or more: "Pleasant weather. Enjoy outdoor play!"
+   - 10°C or more: "Cool weather. Wear a light sweater."
+   - Below 10°C:   "Very cold! Wear warm clothes."
+
+7. Give rain advice:
+   - Raining: "Carry an umbrella!"
+   - Not raining: "No umbrella needed."
+
+8. Display the city, temperature in °C and °F, temperature advice and rain
+ advice as a Weather Report.
+
+Your challenge: Build your own Weather Advisor using Python! 🚀
+
+Think about it:
+- Why do we need brackets in (F − 32) × 5 ÷ 9? What happens without them?
+- Fun fact: there is ONE temperature where °C and °F are the same number.
+  Use your program to find it! (Hint: it is below 0.)

@@ -1,0 +1,58 @@
+Algorithm: Temperature Converter and Weather Advice (Without Functions)
+
+1. Start the program.
+2. Get the city name.
+3. Get the temperature.
+4. Get the unit (C or F) and change it to capital letters using .upper().
+5. Ask whether it is raining (yes/no) and change the answer to small letters using .lower().
+6. Convert the temperature:
+   - If unit is "C":
+     - Celsius = temperature.
+     - Fahrenheit = (temperature × 9 ÷ 5) + 32, rounded to 1 decimal place.
+   - Otherwise, if unit is "F":
+     - Fahrenheit = temperature.
+     - Celsius = (temperature − 32) × 5 ÷ 9, rounded to 1 decimal place.
+   - Otherwise:
+     - Celsius = 0 and Fahrenheit = 0.
+7. Decide the temperature advice:
+   - If unit is not "C" AND unit is not "F" (Using the != operator),
+     advice is "Invalid unit. Please enter C or F."
+   - Otherwise, if Celsius is greater than or equal to 40, advice is "Extreme heat! Stay indoors and drink lots of water."
+   - Otherwise, if Celsius is greater than or equal to 30, advice is "Hot day. Wear a cap and drink water."
+   - Otherwise, if Celsius is greater than or equal to 20, advice is "Pleasant weather. Enjoy outdoor play!"
+   - Otherwise, if Celsius is greater than or equal to 10, advice is "Cool weather. Wear a light sweater."
+   - Otherwise, advice is "Very cold! Wear warm clothes."
+8. Decide the rain advice:
+   - If raining is "yes", rain advice is "Carry an umbrella!"
+   - Otherwise, rain advice is "No umbrella needed."
+9. Display the city name.
+10. Display the temperature in °C and °F.
+11. Display the temperature advice.
+12. Display the rain advice.
+13. Stop the program.
+
+
+Example calculation
+City: Chennai
+Temperature: 35
+Unit: c  (.upper() changes it to "C")
+Raining: no
+
+Calculation	Value
+Fahrenheit = (35 × 9 ÷ 5) + 32 = 63 + 32	95.0 °F
+35 °C is 30 or more	Hot day. Wear a cap and drink water.
+Not raining	No umbrella needed.
+
+
+Example 2 (Meera in America)
+City: New Jersey
+Temperature: 50
+Unit: F
+Raining: Yes  (.lower() changes it to "yes")
+
+Calculation	Value
+Celsius = (50 − 32) × 5 ÷ 9 = 18 × 5 ÷ 9	10.0 °C
+10 °C is 10 or more (but less than 20)	Cool weather. Wear a light sweater.
+Raining	Carry an umbrella!
+
+So "50 degrees" in America is a cool 10 °C!

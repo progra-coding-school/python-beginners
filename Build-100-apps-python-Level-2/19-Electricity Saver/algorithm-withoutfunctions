@@ -1,0 +1,53 @@
+Algorithm: Electricity Saver (Without Functions)
+
+1. Start the program.
+2. Store the constants: RATE_PER_UNIT = 6 and DAYS_IN_MONTH = 30.
+3. Get the family name.
+4. Get the first appliance's name, watts and hours used per day.
+5. Get the second appliance's name, watts and hours used per day.
+6. Get the third appliance's name, watts and hours used per day.
+7. Calculate the units per month for each appliance
+   (watts × hours ÷ 1000 × DAYS_IN_MONTH), rounded to 2 decimal places.
+8. Calculate the cost per month for each appliance
+   (units per month × RATE_PER_UNIT), rounded to 2 decimal places.
+9. Calculate the total units (units1 + units2 + units3) and total cost (cost1 + cost2 + cost3).
+10. Find the biggest electricity user:
+    - If units1 >= units2 AND units1 >= units3, the biggest user is appliance 1.
+    - Otherwise, if units2 >= units3, the biggest user is appliance 2.
+    - Otherwise, the biggest user is appliance 3.
+    - Store the biggest user's name and watts.
+11. Calculate the saving if the biggest user runs 1 hour less every day:
+    - Units saved = biggest watts × 1 ÷ 1000 × DAYS_IN_MONTH.
+    - Money saved = units saved × RATE_PER_UNIT.
+12. Decide the usage status:
+    - If total units is greater than 300, status is "High usage! Switch off what you are not using."
+    - Otherwise, if total units is greater than 150, status is "Moderate usage. You can still save more."
+    - Otherwise, status is "Great! Your home is an electricity saver."
+13. Display each appliance's name, watts, hours, units per month and cost per month.
+14. Display the total units and total cost.
+15. Display the biggest user.
+16. Display the saving tip (units saved and money saved).
+17. Display the status.
+18. Stop the program.
+
+
+Example calculation
+Family: Diya's Family
+
+Appliance	Watts	Hours/day	Units/month	Cost/month
+AC	1500	6	1500 × 6 ÷ 1000 × 30 = 270	270 × 6 = ₹1620
+Fan	75	12	75 × 12 ÷ 1000 × 30 = 27	27 × 6 = ₹162
+TV	100	4	100 × 4 ÷ 1000 × 30 = 12	12 × 6 = ₹72
+
+Calculation	Value
+Total units = 270 + 27 + 12	309 units
+Total cost = 1620 + 162 + 72	₹1854
+Biggest user (270 ≥ 27 and 270 ≥ 12)	AC
+Units saved = 1500 × 1 ÷ 1000 × 30	45 units
+Money saved = 45 × 6	₹270
+309 is more than 300
+
+Status
+High usage! Switch off what you are not using.
+
+Saving tip: Use the AC 1 hour less every day and save ₹270 every month!

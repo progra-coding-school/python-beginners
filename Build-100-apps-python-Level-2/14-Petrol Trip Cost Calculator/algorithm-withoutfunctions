@@ -1,0 +1,62 @@
+Algorithm: Petrol Trip Cost Calculator (Without Functions)
+
+1. Start the program.
+2. Store the tank size in a constant: TANK_CAPACITY = 40 litres.
+3. Get the destination.
+4. Get the one-way distance (in km).
+5. Ask whether it is a round trip (yes/no) and change the answer to small letters using .lower().
+6. Get the car's mileage (km per litre).
+7. Get the petrol price (₹ per litre).
+8. Get the number of people sharing the cost.
+9. Check the trip type:
+   - If round trip is "yes", total distance = one-way distance × 2.
+   - Otherwise, total distance = one-way distance.
+10. Calculate the petrol needed (total distance ÷ mileage) and round it to 2 decimal places.
+11. Calculate the petrol cost (petrol needed × petrol price) and round it to 2 decimal places.
+12. Calculate the share per person (petrol cost ÷ number of people) and round it to 2 decimal places.
+13. Check the tank:
+    - If petrol needed is greater than TANK_CAPACITY, status is "Long trip! Stop to refill petrol on the way."
+    - Otherwise, status is "One full tank is enough for this trip."
+14. Display the destination and total distance.
+15. Display the petrol needed.
+16. Display the petrol cost.
+17. Display the number of people and share per person.
+18. Display the tank status.
+19. Stop the program.
+
+
+Example calculation
+Destination: Puducherry
+One-way distance: 150 km
+Round trip: Yes  (.lower() changes it to "yes")
+Mileage: 15 km per litre
+Petrol price: ₹102 per litre
+People: 4
+
+Calculation	Value
+Total distance = 150 × 2	300 km
+Petrol needed = 300 ÷ 15	20.0 litres
+Petrol cost = 20 × 102	₹2040.0
+Share per person = 2040 ÷ 4	₹510.0
+Is 20 litres more than 40 litres? No
+
+Tank Status
+One full tank is enough for this trip.
+
+
+Example 2 (a long trip)
+Destination: Ooty
+One-way distance: 540 km
+Round trip: yes
+Mileage: 15 km per litre
+Petrol price: ₹102 per litre
+People: 6
+
+Total distance = 540 × 2	1080 km
+Petrol needed = 1080 ÷ 15	72.0 litres
+Petrol cost = 72 × 102	₹7344.0
+Share per person = 7344 ÷ 6	₹1224.0
+Is 72 litres more than 40 litres? Yes
+
+Tank Status
+Long trip! Stop to refill petrol on the way.

@@ -1,0 +1,45 @@
+Problem Statement: Exam Study Planner 📖
+
+1. Exams are coming! Aarav has a few days left and many chapters still to
+ study in Maths, Science and English.
+
+2. He is worried: "Can I finish everything on time? How much time should I
+ give each subject?" Instead of panicking, he decides to PLAN.
+
+3. Every chapter takes about 2 hours to study (store this in a constant
+ HOURS_PER_CHAPTER).
+
+4. Create a Python program that asks for the student's name, the number of
+ days left for the exam and the hours they can study each day.
+
+5. Then ask for three subjects: the subject name and the number of chapters
+ left to study.
+
+6. For each subject, calculate:
+   - Hours needed = chapters × HOURS_PER_CHAPTER
+   - Share of study time = chapters ÷ total chapters × 100 (rounded to 1 decimal place)
+
+7. Calculate:
+   - Total chapters = chapters of all three subjects
+   - Total hours needed = total chapters × HOURS_PER_CHAPTER
+   - Hours available = days left × hours per day
+   - Chapters per day = total chapters ÷ days left (rounded to 1 decimal place)
+
+8. Decide the plan status:
+   - If hours needed ≤ hours available:
+     "On track! You have ___ spare hours for revision."
+   - Otherwise, find the extra hours needed per day
+     ((hours needed − hours available) ÷ days left, rounded to 2 decimal places):
+       - Extra per day is 2 hours or less: "Study ___ more hours every day to finish."
+       - Extra per day is more than 2 hours: "Very tight! Start today and ask
+         your teacher for help."
+
+9. Display the student's name, each subject's chapters, hours and share, and
+ the total chapters, hours needed, hours available, chapters per day and plan
+ status as a Study Plan.
+
+Your challenge: Build your own Exam Study Planner using Python! 🚀
+
+Think about it:
+- Why is it better to plan early than to study everything the night before?
+- If you have spare hours, how would you use them?

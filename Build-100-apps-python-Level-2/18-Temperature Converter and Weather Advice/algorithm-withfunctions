@@ -1,0 +1,63 @@
+Temperature Converter and Weather Advice – Program 18
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function get_weather_details():
+- Get the city name.
+- Get the temperature.
+- Get the unit (C or F) and change it to capital letters using .upper().
+- Ask whether it is raining (yes/no) and change it to small letters using .lower().
+- Return the city, temperature, unit and raining answer.
+
+Step 3: Define a function convert_temperature(temperature, unit):
+- Check whether unit is "C".
+  - Celsius = temperature.
+  - Fahrenheit = (temperature × 9 ÷ 5) + 32, rounded to 1 decimal place.
+- Otherwise, check whether unit is "F".
+  - Fahrenheit = temperature.
+  - Celsius = (temperature − 32) × 5 ÷ 9, rounded to 1 decimal place.
+- Otherwise:
+  - Celsius = 0 and Fahrenheit = 0.
+- Return Celsius and Fahrenheit.
+
+Step 4: Define a function get_temperature_advice(celsius, unit):
+- Check whether unit is not "C" AND unit is not "F".
+  - Advice is "Invalid unit. Please enter C or F."
+- Otherwise, check whether Celsius is greater than or equal to 40.
+  - Advice is "Extreme heat! Stay indoors and drink lots of water."
+- Otherwise, check whether Celsius is greater than or equal to 30.
+  - Advice is "Hot day. Wear a cap and drink water."
+- Otherwise, check whether Celsius is greater than or equal to 20.
+  - Advice is "Pleasant weather. Enjoy outdoor play!"
+- Otherwise, check whether Celsius is greater than or equal to 10.
+  - Advice is "Cool weather. Wear a light sweater."
+- Otherwise:
+  - Advice is "Very cold! Wear warm clothes."
+- Return the advice.
+
+Step 5: Define a function get_rain_advice(raining):
+- Check whether raining is "yes".
+  - Rain advice is "Carry an umbrella!"
+- Otherwise:
+  - Rain advice is "No umbrella needed."
+- Return the rain advice.
+
+Step 6: Define a function display_report(city, celsius, fahrenheit, advice, rain_advice):
+- Display the city name.
+- Display the temperature in °C and °F.
+- Display the temperature advice.
+- Display the rain advice.
+
+Step 7: Call get_weather_details() to get the weather details.
+
+Step 8: Pass the temperature and unit to convert_temperature() and get
+ Celsius and Fahrenheit.
+
+Step 9: Pass Celsius and the unit to get_temperature_advice() and get the advice.
+
+Step 10: Pass the raining answer to get_rain_advice() and get the rain advice.
+
+Step 11: Call display_report() to display the weather report.
+
+Step 12: Stop the program.

@@ -1,0 +1,62 @@
+Exam Study Planner – Program 16
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the hours needed for one chapter in a constant: HOURS_PER_CHAPTER = 2.
+
+Step 3: Define a function get_student_details():
+- Get the student's name.
+- Get the number of days left for the exam.
+- Get the hours the student can study each day.
+- Return the name, days left and hours per day.
+
+Step 4: Define a function get_subject(subject_number):
+- Get the subject name.
+- Get the number of chapters left.
+- Return the subject name and chapters.
+
+Step 5: Define a function calculate_hours_needed(chapters):
+- Calculate the hours needed (chapters × HOURS_PER_CHAPTER).
+- Return the hours needed.
+
+Step 6: Define a function calculate_share(chapters, total_chapters):
+- Calculate the share (chapters ÷ total chapters × 100), rounded to 1 decimal place.
+- Return the share.
+
+Step 7: Define a function check_plan(total_hours_needed, hours_available, days_left):
+- Check whether total hours needed is less than or equal to hours available.
+  - Spare hours = hours available − total hours needed.
+  - Status is "On track! You have (spare hours) spare hours for revision."
+- Otherwise:
+  - Extra per day = (total hours needed − hours available) ÷ days left, rounded to 2 decimal places.
+  - If extra per day is less than or equal to 2, status is "Study (extra per day) more hours every day to finish."
+  - Otherwise, status is "Very tight! Start today and ask your teacher for help."
+- Return the status.
+
+Step 8: Define a function display_subject(subject, chapters, hours, share):
+- Display one subject's name, chapters, hours needed and share.
+
+Step 9: Call get_student_details() to get the name, days left and hours per day.
+
+Step 10: Call get_subject() three times (with 1, 2 and 3) to get the three subjects.
+
+Step 11: Calculate the total chapters (chapters1 + chapters2 + chapters3).
+
+Step 12: Call calculate_hours_needed() for each subject and for the total chapters.
+
+Step 13: Call calculate_share() for each subject.
+
+Step 14: Calculate the hours available (days left × hours per day).
+
+Step 15: Calculate the chapters per day (total chapters ÷ days left), rounded to 1 decimal place.
+
+Step 16: Pass the total hours needed, hours available and days left to check_plan()
+ and get the status.
+
+Step 17: Display the student's name, then call display_subject() three times.
+
+Step 18: Display the total chapters, total hours needed, hours available,
+ chapters per day and plan status.
+
+Step 19: Stop the program.

@@ -1,0 +1,66 @@
+Rock Paper Scissors – Program 20
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Import the random module.
+
+Step 3: Define a function display_menu():
+- Display the game menu (1. Rock, 2. Paper, 3. Scissors).
+
+Step 4: Define a function get_player_details():
+- Get the player's name.
+- Get the player's choice (1, 2 or 3).
+- Return the name and choice.
+
+Step 5: Define a function get_computer_choice():
+- Pick a random number from 1 to 3 using random.randint(1, 3).
+- Return the computer's choice.
+
+Step 6: Define a function get_choice_name(choice):
+- If choice is 1, return "Rock".
+- Otherwise, if choice is 2, return "Paper".
+- Otherwise, if choice is 3, return "Scissors".
+- Otherwise, return "Invalid".
+
+Step 7: Define a function find_winner(player, computer, name):
+- Check whether player is less than 1 OR greater than 3.
+  - Result is "Invalid choice. Please choose 1, 2 or 3."
+- Otherwise, check whether player is equal to computer.
+  - Result is "It's a Draw!"
+- Otherwise, check whether (player is 1 AND computer is 3) OR (player is 2 AND computer is 1)
+  OR (player is 3 AND computer is 2).
+  - Result is "(name) wins!"
+- Otherwise:
+  - Result is "Computer wins!"
+- Return the result.
+
+Step 8: Define a function get_reason(player, computer):
+- Check whether player is less than 1 OR greater than 3: reason is "-".
+- Otherwise, check whether player is equal to computer: reason is "Both chose the same".
+- Otherwise, check whether the choices are Rock (1) and Scissors (3) in any order:
+  reason is "Rock crushes Scissors".
+- Otherwise, check whether the choices are Paper (2) and Rock (1) in any order:
+  reason is "Paper covers Rock".
+- Otherwise: reason is "Scissors cut Paper".
+- Return the reason.
+
+Step 9: Define a function display_result(name, player_name, computer_name, result, reason):
+- Display the player's choice and the computer's choice.
+- Display the result and the reason.
+
+Step 10: Call display_menu() to show the menu.
+
+Step 11: Call get_player_details() to get the player's name and choice.
+
+Step 12: Call get_computer_choice() to get the computer's random choice.
+
+Step 13: Call get_choice_name() twice: once for the player and once for the computer.
+
+Step 14: Pass both choices and the name to find_winner() and get the result.
+
+Step 15: Pass both choices to get_reason() and get the reason.
+
+Step 16: Call display_result() to display the game result.
+
+Step 17: Stop the program.

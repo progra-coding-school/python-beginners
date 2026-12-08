@@ -1,0 +1,64 @@
+Mobile Recharge Plan Picker – Program 15
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function get_user_need():
+- Get the user's name.
+- Get the data needed per day (in GB).
+- Return the name and data needed.
+
+Step 3: Define a function get_plan(plan_name):
+- Get the plan's price.
+- Get the plan's validity (days).
+- Get the plan's data per day (GB).
+- Return the price, days and data per day.
+
+Step 4: Define a function calculate_cost_per_day(price, days):
+- Calculate the cost per day (price ÷ days), rounded to 2 decimal places.
+- Return the cost per day.
+
+Step 5: Define a function calculate_total_data(data_per_day, days):
+- Calculate the total data (data per day × days), rounded to 2 decimal places.
+- Return the total data.
+
+Step 6: Define a function is_data_enough(data_per_day, data_needed):
+- Return True if data per day >= data needed, otherwise return False.
+
+Step 7: Define a function choose_best_plan(a_enough, b_enough, a_cost, b_cost):
+- Check whether a_enough AND b_enough are both True.
+  - If a_cost < b_cost: best plan is "Plan A", reason is "Lower cost per day".
+  - Otherwise, if b_cost < a_cost: best plan is "Plan B", reason is "Lower cost per day".
+  - Otherwise: best plan is "Any plan", reason is "Both plans are equal value".
+- Otherwise, check whether a_enough is True.
+  - Best plan is "Plan A", reason is "Only Plan A gives enough data".
+- Otherwise, check whether b_enough is True.
+  - Best plan is "Plan B", reason is "Only Plan B gives enough data".
+- Otherwise:
+  - Best plan is "None", reason is "Neither plan has enough data. Look for a bigger plan."
+- Return the best plan and reason.
+
+Step 8: Define a function display_plan(plan_name, price, days, data_per_day,
+ total_data, cost_per_day, enough):
+- Display all the details of one plan.
+
+Step 9: Call get_user_need() to get the name and data needed.
+
+Step 10: Call get_plan("Plan A") and get_plan("Plan B") to get both plans' details.
+
+Step 11: Call calculate_cost_per_day() for both plans.
+
+Step 12: Call calculate_total_data() for both plans.
+
+Step 13: Call is_data_enough() for both plans.
+
+Step 14: Pass both "enough" values and both costs per day to choose_best_plan()
+ and get the best plan and reason.
+
+Step 15: Display the user's name and data needed.
+
+Step 16: Call display_plan() twice: once for Plan A and once for Plan B.
+
+Step 17: Display the best plan and the reason.
+
+Step 18: Stop the program.

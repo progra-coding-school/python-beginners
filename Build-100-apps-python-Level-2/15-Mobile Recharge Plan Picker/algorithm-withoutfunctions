@@ -1,0 +1,62 @@
+Algorithm: Mobile Recharge Plan Picker (Without Functions)
+
+1. Start the program.
+2. Get the user's name.
+3. Get the data needed per day (in GB).
+4. Get Plan A's price, validity (days) and data per day.
+5. Get Plan B's price, validity (days) and data per day.
+6. Calculate Plan A's cost per day (price ÷ days) and round it to 2 decimal places.
+7. Calculate Plan B's cost per day (price ÷ days) and round it to 2 decimal places.
+8. Calculate Plan A's total data (data per day × days).
+9. Calculate Plan B's total data (data per day × days).
+10. Check whether each plan gives enough data (True / False):
+    - Plan A enough = Plan A data per day >= data needed.
+    - Plan B enough = Plan B data per day >= data needed.
+11. Pick the best plan:
+    - If Plan A enough AND Plan B enough:
+      - If Plan A cost per day < Plan B cost per day, best plan is "Plan A" (lower cost per day).
+      - Otherwise, if Plan B cost per day < Plan A cost per day, best plan is "Plan B" (lower cost per day).
+      - Otherwise, best plan is "Any plan" (both plans are equal value).
+    - Otherwise, if Plan A enough, best plan is "Plan A" (only Plan A gives enough data).
+    - Otherwise, if Plan B enough, best plan is "Plan B" (only Plan B gives enough data).
+    - Otherwise, best plan is "None" (neither plan has enough data).
+12. Display the user's name and data needed.
+13. Display Plan A's details (price, validity, data per day, total data, cost per day, enough data).
+14. Display Plan B's details (price, validity, data per day, total data, cost per day, enough data).
+15. Display the best plan and the reason.
+16. Stop the program.
+
+
+Example calculation
+User: Amma
+Data needed: 1.5 GB per day
+
+	Plan A	Plan B
+Price	₹299	₹719
+Validity	28 days	84 days
+Data per day	1.5 GB	2 GB
+Cost per day	299 ÷ 28 = ₹10.68	719 ÷ 84 = ₹8.56
+Total data	1.5 × 28 = 42 GB	2 × 84 = 168 GB
+Enough data?	1.5 ≥ 1.5 → True	2 ≥ 1.5 → True
+
+Both plans give enough data. ₹8.56 is less than ₹10.68.
+
+Best Plan
+Plan B (lower cost per day)
+
+
+Example 2 (why we check "enough data" first)
+User: Aarav
+Data needed: 1.5 GB per day
+
+	Plan A	Plan B
+Price	₹199	₹299
+Validity	28 days	28 days
+Data per day	1 GB	1.5 GB
+Cost per day	₹7.11	₹10.68
+Enough data?	1 ≥ 1.5 → False	1.5 ≥ 1.5 → True
+
+Plan A is cheaper per day, BUT it does not give enough data.
+
+Best Plan
+Plan B (only Plan B gives enough data)

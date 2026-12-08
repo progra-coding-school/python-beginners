@@ -1,0 +1,43 @@
+Problem Statement: Rock Paper Scissors 🪨📄✂️
+
+1. It's a rainy day and Diya can't go out to play. Her friends are not home
+ either. "I wish I had someone to play Rock Paper Scissors with!"
+
+2. Aarav has an idea: "Let's make the COMPUTER play with you!"
+
+3. But how can a computer choose? It must pick randomly, just like a real
+ player, so nobody can guess its move. Python has a module called random
+ that can do this: random.randint(1, 3) picks 1, 2 or 3 by chance.
+
+4. The rules:
+   - Rock crushes Scissors (Rock wins)
+   - Scissors cut Paper (Scissors win)
+   - Paper covers Rock (Paper wins)
+   - Same choice: it's a Draw
+
+5. Create a Python program that:
+   - Shows the menu: 1. Rock  2. Paper  3. Scissors
+   - Asks for the player's name and choice (1, 2 or 3)
+   - Lets the computer pick a random choice (1, 2 or 3)
+   - Changes both numbers into names (Rock / Paper / Scissors)
+
+6. Find the winner:
+   - Player's choice is less than 1 OR more than 3: "Invalid choice."
+   - Both choices are the same: "It's a Draw!"
+   - Player wins if:
+       (Player Rock AND Computer Scissors) OR
+       (Player Paper AND Computer Rock) OR
+       (Player Scissors AND Computer Paper)
+   - Otherwise: "Computer wins!"
+
+7. Give the reason: "Rock crushes Scissors", "Paper covers Rock",
+ "Scissors cut Paper" or "Both chose the same".
+
+8. Display the player's choice, the computer's choice, the result and the
+ reason as a Game Result.
+
+Your challenge: Build your own Rock Paper Scissors game using Python! 🚀
+
+Think about it:
+- Run the game 10 times. Does the computer always pick the same thing? Why not?
+- Is it possible to cheat against this computer? Why or why not?

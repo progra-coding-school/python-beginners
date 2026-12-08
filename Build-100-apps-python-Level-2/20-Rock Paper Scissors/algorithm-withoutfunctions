@@ -1,0 +1,50 @@
+Algorithm: Rock Paper Scissors (Without Functions)
+
+1. Start the program.
+2. Import the random module.
+3. Display the game menu (1. Rock, 2. Paper, 3. Scissors).
+4. Get the player's name.
+5. Get the player's choice (1, 2 or 3).
+6. Let the computer pick a random number from 1 to 3 (random.randint(1, 3)).
+7. Change the player's number into a name:
+   - 1 is "Rock", 2 is "Paper", 3 is "Scissors", anything else is "Invalid".
+8. Change the computer's number into a name in the same way.
+9. Find the result:
+   - If player choice is less than 1 OR greater than 3, result is "Invalid choice. Please choose 1, 2 or 3."
+   - Otherwise, if player choice is equal to computer choice, result is "It's a Draw!"
+   - Otherwise, if (player is 1 AND computer is 3) OR (player is 2 AND computer is 1)
+     OR (player is 3 AND computer is 2), result is "(Player name) wins!"
+   - Otherwise, result is "Computer wins!"
+10. Find the reason:
+    - If player choice is invalid, reason is "-".
+    - Otherwise, if both choices are the same, reason is "Both chose the same".
+    - Otherwise, if the two choices are Rock and Scissors (in any order), reason is "Rock crushes Scissors".
+    - Otherwise, if the two choices are Paper and Rock (in any order), reason is "Paper covers Rock".
+    - Otherwise, reason is "Scissors cut Paper".
+11. Display the player's choice and the computer's choice.
+12. Display the result.
+13. Display the reason.
+14. Stop the program.
+
+
+Example
+Player: Diya
+Diya's choice: 1 (Rock)
+Computer's random choice: 3 (Scissors)
+
+Check	Answer
+Is 1 less than 1 or more than 3?	No, the choice is valid
+Is 1 equal to 3?	No, not a draw
+Is (player 1 AND computer 3)?	Yes! So Diya wins
+Rock and Scissors	Rock crushes Scissors
+
+Result
+Diya wins!
+Reason: Rock crushes Scissors
+
+
+All 9 possible games
+Player \ Computer	Rock	Paper	Scissors
+Rock	Draw	Computer	Player
+Paper	Player	Draw	Computer
+Scissors	Computer	Player	Draw

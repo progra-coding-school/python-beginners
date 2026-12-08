@@ -1,0 +1,67 @@
+Electricity Saver – Program 19
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the constants: RATE_PER_UNIT = 6 and DAYS_IN_MONTH = 30.
+
+Step 3: Define a function get_appliance(appliance_number):
+- Get the appliance name.
+- Get the power in watts.
+- Get the hours used per day.
+- Return the name, watts and hours.
+
+Step 4: Define a function calculate_monthly_units(watts, hours):
+- Calculate units per month (watts × hours ÷ 1000 × DAYS_IN_MONTH), rounded to 2 decimal places.
+- Return the units per month.
+
+Step 5: Define a function calculate_cost(units):
+- Calculate the cost (units × RATE_PER_UNIT), rounded to 2 decimal places.
+- Return the cost.
+
+Step 6: Define a function find_biggest_user(name1, units1, watts1,
+ name2, units2, watts2, name3, units3, watts3):
+- Check whether units1 >= units2 AND units1 >= units3.
+  - Biggest user is name1 with watts1.
+- Otherwise, check whether units2 >= units3.
+  - Biggest user is name2 with watts2.
+- Otherwise:
+  - Biggest user is name3 with watts3.
+- Return the biggest user's name and watts.
+
+Step 7: Define a function calculate_saving(watts):
+- Units saved = watts × 1 ÷ 1000 × DAYS_IN_MONTH, rounded to 2 decimal places.
+- Money saved = units saved × RATE_PER_UNIT, rounded to 2 decimal places.
+- Return the units saved and money saved.
+
+Step 8: Define a function get_usage_status(total_units):
+- Check whether total units is greater than 300.
+  - Status is "High usage! Switch off what you are not using."
+- Otherwise, check whether total units is greater than 150.
+  - Status is "Moderate usage. You can still save more."
+- Otherwise:
+  - Status is "Great! Your home is an electricity saver."
+- Return the status.
+
+Step 9: Define a function display_appliance(name, watts, hours, units, cost):
+- Display one appliance's name, watts, hours, units per month and cost per month.
+
+Step 10: Get the family name.
+
+Step 11: Call get_appliance() three times (with 1, 2 and 3).
+
+Step 12: Call calculate_monthly_units() and calculate_cost() for each appliance.
+
+Step 13: Calculate the total units and total cost.
+
+Step 14: Call find_biggest_user() and get the biggest user's name and watts.
+
+Step 15: Pass the biggest user's watts to calculate_saving() and get the
+ units saved and money saved.
+
+Step 16: Pass the total units to get_usage_status() and get the status.
+
+Step 17: Display the report: call display_appliance() three times, then
+ display the totals, biggest user, saving tip and status.
+
+Step 18: Stop the program.

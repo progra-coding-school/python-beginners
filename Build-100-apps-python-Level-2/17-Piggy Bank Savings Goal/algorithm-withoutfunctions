@@ -1,0 +1,74 @@
+Algorithm: Piggy Bank Savings Goal (Without Functions)
+
+1. Start the program.
+2. Get the saver's name.
+3. Get the goal item's name.
+4. Get the item's price.
+5. Get the money already saved.
+6. Get Thatha's bonus.
+7. Get the amount saved every week.
+8. Calculate the total saved (money already saved + bonus).
+9. Check the money needed:
+   - If total saved is greater than or equal to the price:
+     - Money needed = 0.
+     - Extra money = total saved − price.
+     - Progress = 100.
+   - Otherwise:
+     - Money needed = price − total saved.
+     - Extra money = 0.
+     - Progress = total saved ÷ price × 100, rounded to 1 decimal place.
+10. Calculate the weeks needed (round UP):
+    - If money needed is 0 OR weekly saving is 0, weeks = 0.
+    - Otherwise:
+      - Weeks = money needed // weekly saving (Using floor division operator).
+      - If money needed % weekly saving is greater than 0, weeks = weeks + 1.
+11. Calculate the days needed (weeks × 7).
+12. Decide the status:
+    - If money needed is 0, status is "Hurray! You can buy it now!"
+    - Otherwise, if weekly saving is 0, status is "You must save something every week to reach your goal!"
+    - Otherwise, if weeks is less than or equal to 4, status is "Almost there! Just (weeks) weeks to go."
+    - Otherwise, if weeks is less than or equal to 12, status is "Keep saving! You will get it in (weeks) weeks."
+    - Otherwise, status is "Long way to go. Try to save a little more each week!"
+13. Display the saver's name, goal item and price.
+14. Display the total saved and progress.
+15. Display the money needed and extra money.
+16. Display the weekly saving, weeks needed and days needed.
+17. Display the status.
+18. Stop the program.
+
+
+Example calculation
+Saver: Aarav
+Goal: Cricket Bat, ₹1500
+Already saved: ₹350
+Thatha's bonus: ₹200
+Weekly saving: ₹100
+
+Calculation	Value
+Total saved = 350 + 200	₹550
+Money needed = 1500 − 550	₹950
+Progress = 550 ÷ 1500 × 100	36.7 %
+Weeks = 950 // 100	9
+Remainder = 950 % 100	50 (more than 0, so add 1 week)
+Weeks needed = 9 + 1	10
+Days needed = 10 × 7	70
+
+Why 10 and not 9? After 9 weeks Aarav has 550 + 900 = ₹1450. He is still ₹50 short!
+
+Status
+Keep saving! You will get it in 10 weeks.
+
+
+Example 2 (goal already reached)
+Saver: Diya
+Goal: Story Book Set, ₹600
+Already saved: ₹450
+Thatha's bonus: ₹200
+Weekly saving: ₹50
+
+Total saved = 450 + 200	₹650
+650 ≥ 600, so money needed = 0
+Extra money = 650 − 600	₹50
+
+Status
+Hurray! You can buy it now!

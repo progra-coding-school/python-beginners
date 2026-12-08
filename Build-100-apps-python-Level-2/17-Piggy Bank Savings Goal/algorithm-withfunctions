@@ -1,0 +1,71 @@
+Piggy Bank Savings Goal – Program 17
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Define a function get_savings_details():
+- Get the saver's name.
+- Get the goal item's name.
+- Get the item's price.
+- Get the money already saved.
+- Get Thatha's bonus.
+- Get the amount saved every week.
+- Return all six values.
+
+Step 3: Define a function calculate_money_needed(price, total_saved):
+- Check whether total saved is greater than or equal to the price.
+  - Money needed = 0, extra money = total saved − price.
+- Otherwise:
+  - Money needed = price − total saved, extra money = 0.
+- Return the money needed and extra money.
+
+Step 4: Define a function calculate_progress(total_saved, price):
+- Check whether total saved is greater than or equal to the price.
+  - Progress = 100.
+- Otherwise:
+  - Progress = total saved ÷ price × 100, rounded to 1 decimal place.
+- Return the progress.
+
+Step 5: Define a function calculate_weeks_needed(money_needed, weekly_saving):
+- Check whether money needed is 0 OR weekly saving is 0.
+  - Weeks = 0.
+- Otherwise:
+  - Weeks = money needed // weekly saving.
+  - If money needed % weekly saving is greater than 0, weeks = weeks + 1.
+- Return the weeks.
+
+Step 6: Define a function get_status(money_needed, weekly_saving, weeks):
+- Check whether money needed is 0: status is "Hurray! You can buy it now!"
+- Otherwise, check whether weekly saving is 0: status is "You must save something every week to reach your goal!"
+- Otherwise, check whether weeks is less than or equal to 4: status is "Almost there! Just (weeks) weeks to go."
+- Otherwise, check whether weeks is less than or equal to 12: status is "Keep saving! You will get it in (weeks) weeks."
+- Otherwise: status is "Long way to go. Try to save a little more each week!"
+- Return the status.
+
+Step 7: Define a function display_report(name, item, price, total_saved, progress,
+ money_needed, extra_money, weekly_saving, weeks, days, status):
+- Display the saver's name, goal item and price.
+- Display the total saved and progress.
+- Display the money needed and extra money.
+- Display the weekly saving, weeks needed and days needed.
+- Display the status.
+
+Step 8: Call get_savings_details() to get the savings details.
+
+Step 9: Calculate the total saved (money already saved + bonus).
+
+Step 10: Pass the price and total saved to calculate_money_needed() and get the
+ money needed and extra money.
+
+Step 11: Pass the total saved and price to calculate_progress() and get the progress.
+
+Step 12: Pass the money needed and weekly saving to calculate_weeks_needed()
+ and get the weeks.
+
+Step 13: Calculate the days needed (weeks × 7).
+
+Step 14: Pass the money needed, weekly saving and weeks to get_status() and get the status.
+
+Step 15: Call display_report() to display the savings goal report.
+
+Step 16: Stop the program.

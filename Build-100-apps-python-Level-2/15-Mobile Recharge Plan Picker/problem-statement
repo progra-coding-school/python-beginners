@@ -1,0 +1,40 @@
+Problem Statement: Mobile Recharge Plan Picker 📶
+
+1. Amma's mobile recharge is ending tomorrow. The shopkeeper shows her two
+ plans, and she is confused:
+   "This one is cheaper... but that one lasts longer... which is better?"
+
+2. Diya says, "Amma, a cheaper price does not always mean better value!
+ Let's compare the cost per day. But first, the plan must give you enough
+ data every day."
+
+3. Create a Python program that asks for the user's name and how much data
+ they need per day (in GB).
+
+4. Then ask for the details of two plans, Plan A and Plan B:
+   - Price (₹)
+   - Validity (days)
+   - Data per day (GB)
+
+5. For each plan, calculate:
+   - Cost per day = price ÷ validity days (rounded to 2 decimal places)
+   - Total data = data per day × validity days
+   - Enough data? = True if data per day ≥ data needed, otherwise False
+
+6. Pick the best plan:
+   - If BOTH plans give enough data:
+       - Lower cost per day wins.
+       - If the cost per day is the same: "Both plans are equal value."
+   - Otherwise, if only Plan A gives enough data: Plan A wins.
+   - Otherwise, if only Plan B gives enough data: Plan B wins.
+   - Otherwise: "Neither plan has enough data. Look for a bigger plan."
+
+7. Display the details of both plans (price, validity, data per day, total
+ data, cost per day, enough data) and the best plan with the reason, as a
+ Recharge Plan Report.
+
+Your challenge: Build your own Recharge Plan Advisor using Python! 🚀
+
+Think about it:
+- Plan A costs ₹199 and Plan B costs ₹299. Can Plan B be the better choice? When?
+- Why do we check "enough data" before we compare the cost per day?
