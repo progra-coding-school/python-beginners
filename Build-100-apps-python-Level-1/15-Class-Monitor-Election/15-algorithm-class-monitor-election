@@ -1,0 +1,25 @@
+## Algorithm – Class Monitor Election (Count Votes Until 0)
+
+1. Start.
+2. Display the title, the three candidates and the instruction "Enter 0 when all the students have voted."
+3. Set votes_aarav = 0, votes_diya = 0, votes_kabir = 0 and invalid_votes = 0.
+4. Get the first vote.
+5. Repeat while the vote is NOT "0":
+   - If the vote is "1": add 1 to votes_aarav. Display "Thank you!"
+   - Otherwise, if the vote is "2": add 1 to votes_diya. Display "Thank you!"
+   - Otherwise, if the vote is "3": add 1 to votes_kabir. Display "Thank you!"
+   - Otherwise: add 1 to invalid_votes. Display "Invalid vote!"
+   - Get the next vote.
+6. Total valid votes = votes_aarav + votes_diya + votes_kabir.
+7. Display the election results: votes for each candidate, total valid votes and invalid votes.
+8. If the total is 0:
+   - Display "No one voted!"
+9. Otherwise, if one candidate has MORE votes than both the others:
+   - Display that candidate as the new Class Monitor.
+10. Otherwise, if all three have the same votes:
+    - Display "three-way tie".
+11. Otherwise:
+    - Find which two candidates are tied, and display the tie.
+12. Stop.
+
+**Note for students:** We don't know how many students will vote, so we cannot use a `for` loop. The `while` loop keeps going until someone types the special STOP value 0. The vote is asked once BEFORE the loop, and again at the END of the loop. The winner check works just like the School Race Winner, but here the BIGGEST number wins.

@@ -1,0 +1,39 @@
+Problem Statement: Laddoo Sharing 🟠
+
+1. It is Diwali! Amma has made a big plate of laddoos. All the children
+ from the street come running to Diya's house.
+
+2. Amma says, "Everyone must get the SAME number of laddoos. No fighting!
+ And whatever is left over, I will keep for myself."
+
+3. Diya wants to help, but counting and sharing again and again is slow.
+ "Let the computer share them!"
+
+4. Create a Python program that asks for the number of laddoos and the
+ number of children. Convert both into integers using int().
+
+5. Display the number of laddoos and the number of children.
+
+6. Use two new maths symbols:
+   - // divides and keeps only the whole number:  17 // 5 = 3
+   - %  gives the remainder (what is left over):   17 %  5 = 2
+   So 17 laddoos for 5 children: each child gets 3, and 2 are left for Amma.
+
+7. Decide the message:
+   - 0 children: "There are no children to share with. Amma can keep
+     all ___ laddoos!"
+   - Fewer laddoos than children: "Not enough laddoos! Amma needs to
+     make ___ more laddoos."
+   - Otherwise, display how many laddoos each child gets, and then:
+     - Nothing left over: "No laddoos are left. Amma gets none, make more!"
+     - Some left over:    "Laddoos left for Amma : ___"
+
+Your challenge: Build your own Laddoo Sharing program using Python! 🪔🚀
+
+Think about it:
+- In the Even or Odd program, we used % 2. Here we use % children.
+  What is the same, and what is different?
+- What happens if you enter 0 children and remove the first check?
+  Try it and read the error message. Why can't the computer divide by 0?
+- What is 20 / 6 in Python? What is 20 // 6? Why can't we use / for
+  sharing laddoos?

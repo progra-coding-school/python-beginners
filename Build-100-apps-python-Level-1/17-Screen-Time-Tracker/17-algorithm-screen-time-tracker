@@ -1,0 +1,26 @@
+## Algorithm – Weekly Screen Time Tracker
+
+1. Start.
+2. Display the title "Weekly Screen Time Tracker".
+3. Get the user's name.
+4. Create a list of the 7 days (Monday to Sunday) and an empty list called minutes.
+5. For each day in the list of days:
+   - Get the screen time in minutes. Convert it into an integer.
+   - If it is less than 0: display a message and set it to 0.
+   - Add it to the end of the minutes list.
+6. Set total = 0. Set highest and lowest to the first day's minutes, and highest_day and lowest_day to the first day.
+7. For each position (index) from 0 to 6:
+   - Add the minutes at this position to the total.
+   - If the minutes are more than highest: update highest and highest_day.
+   - If the minutes are less than lowest: update lowest and lowest_day.
+8. Average = total // 7. Hours = total // 60. Extra minutes = total % 60.
+9. Display the report: each day with its minutes, the total (also in hours and minutes), the average, and the days with the most and least screen time.
+10. If the average is 60 minutes or less:
+    - Display "Your screen time is healthy."
+11. Otherwise, if the average is 120 minutes or less:
+    - Display "Try to cut down a little."
+12. Otherwise:
+    - Display "Too much screen time!"
+13. Stop.
+
+**Note for students:** Two lists work together here: `days[2]` and `minutes[2]` both belong to Wednesday. The first item in a list is at position (index) 0, not 1. To find the highest, we start by GUESSING that the first day is the highest, and then check every other day to see if it beats our guess.

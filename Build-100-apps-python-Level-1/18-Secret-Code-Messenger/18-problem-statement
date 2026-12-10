@@ -1,0 +1,44 @@
+Problem Statement: Secret Code Messenger 🕵️
+
+1. Diya and Kabir like passing notes in class. But last week, Aarav read
+ their note: "meet at the mango tree after school", and he turned up
+ there too!
+
+2. Diya says, "We need a SECRET CODE that only we can read!"
+
+3. Kabir has an idea: "Let's shift every letter forward. With a key of 3:
+   a → d,  b → e,  c → f ...  and at the end, x → a,  y → b,  z → c."
+ So "hello" becomes "khoor". Only someone who knows the key can read it!
+
+4. Create a Python program with a menu:
+     1. Make a secret code (encode)
+     2. Read a secret code (decode)
+ If the choice is not 1 or 2: "Invalid choice! Please enter 1 or 2."
+
+5. Ask for the message and the secret key. Convert the key into an
+ integer. If the key is less than 1 or more than 25: "Invalid key! The
+ key must be from 1 to 25."
+
+6. To decode, shift BACKWARDS: just make the key negative (key = -key).
+
+7. Use alphabet = "abcdefghijklmnopqrstuvwxyz". Change the message to
+ small letters, and use a for loop to go through it letter by letter:
+   - If the letter is in the alphabet:
+     - Find its position: alphabet.index(letter)    (a = 0 ... z = 25)
+     - New position = (position + key) % 26
+     - Add alphabet[new position] to the result.
+   - Spaces, numbers and symbols stay the same.
+
+8. Display the result:
+   - Encode: "Your secret code : ___" and a reminder to keep the key secret.
+   - Decode: "The secret message is : ___"
+
+Your challenge: Build your own Secret Code Messenger using Python! 🔐🚀
+
+Think about it:
+- Encode "zebra" with key 3 by hand FIRST. What happens to "z"? How does
+  % 26 help?
+- Encode a message with key 5, then decode it with key 4. What do you get?
+- Aarav found a secret note: "phhw dw wkh pdqjr wuhh". He doesn't know
+  the key. Can you use your program to crack it? (Try every key!)
+- Why is a key of 26 not allowed? What would happen to the message?

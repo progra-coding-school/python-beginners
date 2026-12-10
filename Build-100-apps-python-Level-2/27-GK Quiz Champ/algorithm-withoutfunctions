@@ -1,0 +1,68 @@
+Algorithm: GK Quiz Champ (Without Functions)
+
+1. Start the program.
+2. Import the random module.
+3. Store the settings in constants: POINTS_CORRECT = 10, STREAK_BONUS = 5,
+   STREAK_TARGET = 3 and LETTERS = ["A", "B", "C", "D"].
+4. Create a list of 5 questions. Each question is a dictionary with
+   "question", "options" (list of 4), "answer" (a letter) and "hint".
+5. Shuffle the questions using random.shuffle().
+6. Display the rules and get the player's name.
+7. Set score, correct, wrong, skipped and streak to 0.
+   Set hint_used and skip_used to False. Create an empty list called mistakes.
+8. For each question in the list:
+   a. Display the question number, the question and its 4 options with letters A to D.
+   b. Display the lifelines that are still available.
+   c. Repeat (while loop):
+      - Get the answer, remove spaces and change it to capital letters.
+      - If the answer is A, B, C or D, stop asking.
+      - Otherwise, if the answer is H and the hint is not used:
+        set hint_used = True and display the hint (ask again).
+      - Otherwise, if the answer is S and skip is not used:
+        set skip_used = True and stop asking.
+      - Otherwise, if the answer is H or S, display "You have already used that lifeline!"
+      - Otherwise, display "Please type A, B, C or D."
+   d. Find the correct option text using the position of the answer letter in LETTERS.
+   e. Check the answer:
+      - If the answer is S: add 1 to skipped, set streak to 0.
+      - Otherwise, if the answer is correct: add 1 to correct and streak,
+        add POINTS_CORRECT to score.
+        If streak % STREAK_TARGET is 0, add STREAK_BONUS to score.
+      - Otherwise: add 1 to wrong, set streak to 0, display the correct answer
+        and add "question -> correct option" to the mistakes list.
+   f. Display the score.
+9. Calculate percentage = correct ÷ number of questions × 100.
+10. Find the title:
+    - If all are correct, title is "QUIZ CHAMP!"
+    - Otherwise, if percentage is 60 or more, title is "Smart Thinker!"
+    - Otherwise, if percentage is 40 or more, title is "Good Try!"
+    - Otherwise, title is "Keep Learning!"
+11. Make a list of the lifelines used. If it is empty, the text is "None".
+12. Display the Quiz Report: name, score, correct, wrong, skipped, percentage,
+    title and lifelines used.
+13. If the mistakes list is not empty, display each mistake.
+14. Stop the program.
+
+
+Example (after shuffling, suppose the order is Q1 to Q5 as below)
+
+Player: Aarav
+
+Q	Question	Typed	Result	Streak	Score
+1	Capital of India	B	Correct +10	1	10
+2	Cricket players on the field	H, then C	Correct +10 (hint used)	2	20
+3	National animal	D	Correct +10, STREAK BONUS +5	3	35
+4	Red Planet	S	Skipped	0	35
+5	Leap year days	A	Wrong (answer: B. 366)	0	35
+
+Percentage = 3 ÷ 5 × 100 = 60%   → "Smart Thinker!"
+Lifelines Used: Hint, Skip
+Learn from your mistakes: How many days are there in a leap year? -> 366
+
+
+Example 2
+Player: Diya answers all 5 correctly without lifelines.
+
+Streak reaches 3 after Q3: +5 bonus.
+Score = 5 × 10 + 5 = 55
+Percentage = 100%  → "QUIZ CHAMP!"

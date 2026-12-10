@@ -1,0 +1,16 @@
+## Algorithm – Find Whether a Number is Even or Odd
+
+1. Start.
+2. Get a number from the user.
+3. Convert the number into an integer.
+4. Display the number.
+5. Divide the number by 2 and find the remainder.
+6. Display the remainder.
+7. Check whether the remainder is 0.
+8. If the remainder is 0:
+   - Display "The number is even" along with the number.
+9. Otherwise:
+   - Display "The number is odd" along with the number.
+10. Stop.
+
+**Note for students:** This program uses the `%` (modulus) operator to find the remainder, and the `if-else` statement to decide between even and odd.

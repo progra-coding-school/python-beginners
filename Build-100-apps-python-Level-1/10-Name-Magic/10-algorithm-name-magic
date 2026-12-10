@@ -1,0 +1,28 @@
+## Algorithm – Name Magic (Count Vowels, Consonants and Words)
+
+1. Start.
+2. Display the title "Name Magic".
+3. Get the full name from the user and display it.
+4. Set vowels = 0, consonants = 0 and spaces = 0.
+5. Change the name to small letters. Then, for each letter in the name:
+   - If the letter is one of a, e, i, o, u:
+     - Add 1 to vowels.
+   - Otherwise, if the letter is a space:
+     - Add 1 to spaces.
+   - Otherwise, if the letter is between "a" and "z":
+     - Add 1 to consonants.
+6. Display the Name Magic Report:
+   - The name in capital letters.
+   - Total letters = vowels + consonants.
+   - The number of vowels and consonants.
+   - Number of words = spaces + 1.
+   - The first letter and the last letter of the name.
+7. If vowels are more than consonants:
+   - Display "Your name is full of VOWELS. It sounds musical!"
+8. Otherwise, if vowels and consonants are equal:
+   - Display "Perfect balance!"
+9. Otherwise:
+   - Display "Your name is full of CONSONANTS. It sounds strong!"
+10. Stop.
+
+**Note for students:** A `for` loop can go through a string one letter at a time. `in "aeiou"` checks whether a letter is a vowel. `name[0]` is the first letter and `name[-1]` is the last letter.

@@ -1,0 +1,45 @@
+Problem Statement: Class Monitor Election 🗳️
+
+1. Grade 4 needs a new Class Monitor. Aarav, Diya and Kabir are the three
+ candidates. Meena ma'am says, "Every student will vote secretly."
+
+2. Last year, the votes were written on paper chits. Some chits were lost,
+ some were hard to read, and counting took the whole period! This year,
+ the class wants a computer voting machine.
+
+3. Create a Python program that displays the candidates:
+   1. Aarav   2. Diya   3. Kabir
+ and tells the students: "Enter 0 when all the students have voted."
+
+4. Start four counters at 0: votes for Aarav, Diya and Kabir, and
+ invalid votes.
+
+5. We don't know how many students will vote. So use a while loop that
+ keeps asking for votes until someone enters 0:
+   - "1": one more vote for Aarav
+   - "2": one more vote for Diya
+   - "3": one more vote for Kabir
+   - Anything else: "Invalid vote! This vote will not be counted."
+ Keep the vote as text (don't use int()), so a wrong key can't crash
+ the voting machine.
+
+6. When the voting is over, display the results: votes for each candidate,
+ total valid votes and invalid votes.
+
+7. Announce the result:
+   - No votes:                     "No one voted! The election must be
+                                    held again."
+   - One candidate has the most:   "___ is the new Class Monitor!"
+   - All three tied:               "It's a three-way tie! Meena ma'am will
+                                    hold a re-election."
+   - Two candidates tied:          "It's a tie between ___ and ___!
+                                    Meena ma'am will decide."
+
+Your challenge: Build your own Class Voting Machine using Python! 🏫🚀
+
+Think about it:
+- Why can't we use a for loop here, like in the Times Table Quiz?
+- The vote is asked TWICE in the program: once before the loop and once
+  at the end of it. What would go wrong if we only asked before the loop?
+- Compare the winner checks with the School Race Winner. What changed?
+- Can you show each candidate's votes as stars? Aarav : * * * *

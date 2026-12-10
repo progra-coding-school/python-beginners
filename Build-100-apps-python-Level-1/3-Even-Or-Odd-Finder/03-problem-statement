@@ -1,0 +1,34 @@
+Problem Statement: Even or Odd Number Finder 🔢
+
+1. Raju anna is the new postman in Aarav's street. On this street, all the
+ houses with EVEN numbers are on the left side, and all the houses with
+ ODD numbers are on the right side.
+
+2. Raju anna has a big bag of letters. For each letter, he has to decide:
+ "Left side or right side?" Aarav says, "Let the computer tell you!"
+
+3. Create a Python program that asks for one number (the house number).
+ Use input() to get the number from the user.
+
+4. Convert the number into an integer using int(), so the computer can
+ do maths with it.
+
+5. Find the remainder when the number is divided by 2. In Python, the
+ % symbol gives the remainder:
+   - 10 % 2 = 0  (10 ÷ 2 = 5, nothing left over)
+   - 7 % 2  = 1  (7 ÷ 2 = 3, and 1 is left over)
+
+6. Display the number and the remainder.
+
+7. Decide even or odd using an if-else statement:
+   - If the remainder is 0: "The number is even ___"
+   - Otherwise:             "The number is odd ___"
+
+Your challenge: Build your own Even or Odd Number Finder using Python! 📬🚀
+
+Think about it:
+- Try the numbers 0, 1, 2, 3, 4, 5. What pattern do you see in the
+  remainders?
+- Is 0 even or odd? What does your program say? Why?
+- Can you change the program to tell Raju anna "Left side" or
+  "Right side" instead of "even" or "odd"?

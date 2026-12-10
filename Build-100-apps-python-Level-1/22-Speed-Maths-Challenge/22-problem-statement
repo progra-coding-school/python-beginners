@@ -1,0 +1,45 @@
+Problem Statement: Speed Maths Challenge ⚡
+
+1. The school Maths Olympiad is next month. Kabir is good at sums, but he
+ is SLOW. In the practice test, he ran out of time before he finished!
+
+2. Meena ma'am says, "Being correct is important. But in an Olympiad, you
+ must be correct AND quick."
+
+3. Kabir wants a program that gives him quick sums AND times him, like a
+ stopwatch.
+
+4. Create a Python program that asks for the player's name, and waits for
+ them to press Enter before starting. Write "import random" and
+ "import time" at the top.
+
+5. Note the start time using time.time(). Start the score at 0.
+
+6. Ask 5 questions using a for loop. For each question, pick a random
+ operation using random.choice(["+", "-", "x"]):
+   - "+": two random numbers from 10 to 50
+   - "-": the first number from 20 to 60, and the second number from 1
+     up to the first number (so the answer is never less than 0)
+   - "x": two random numbers from 2 to 10
+ Compare the answer as text: answer == str(correct_answer)
+   - Correct: "Correct!" and add 1 to the score.
+   - Wrong:   "Wrong! The answer is ___"
+
+7. After 5 questions, note the end time. Time taken = end − start,
+ rounded to whole seconds using round().
+
+8. Display the name, score and time taken, and give a badge:
+   - All 5 correct in 30 seconds or less: "LIGHTNING BRAIN!"
+   - All 5 correct, but slower:            "MATHS STAR! Now try to be faster!"
+   - 3 or 4 correct:                       "GOOD WORK! Practise a little more."
+   - Less than 3:                          "KEEP TRYING! Slow down and check
+                                            your answers."
+
+Your challenge: Build your own Speed Maths Challenge using Python! ⏱️🚀
+
+Think about it:
+- For "-", why do we pick the second number from 1 up to the FIRST number?
+  What could happen if we didn't?
+- Is it better to be fast with 3 correct, or slow with 5 correct? How does
+  the badge order show what we think matters most?
+- Can you show how many seconds each question took?

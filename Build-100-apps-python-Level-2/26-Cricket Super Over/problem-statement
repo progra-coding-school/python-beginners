@@ -1,0 +1,47 @@
+Problem Statement: Cricket Super Over – Last 3 Balls Chase 🏏
+
+1. It is the final match of the colony cricket tournament. Aarav is batting.
+ Only 3 balls are left, and his team needs a few more runs to win!
+
+2. Diya wants to turn this exciting moment into a computer game, where the
+ player bats and the COMPUTER bowls. Nobody knows what ball is coming next!
+
+3. The computer sets the target:
+   - Runs needed to win = a random number from 8 to 14 (random.randint()).
+   - The other team's score is (target − 1).
+
+4. For each ball, the player chooses a SHOT:
+     1 = Defend (safe)   2 = Drive (smart)   3 = Loft (risky big hit)
+ and the computer randomly picks a DELIVERY:
+     1 = Yorker          2 = Good length     3 = Short ball
+
+5. What happens on each ball (shot vs delivery):
+
+                 Yorker      Good length    Short ball
+   Defend          0             1              1
+   Drive           0             4              2
+   Loft           OUT            2              6
+
+   - Any other shot number is a "swing and miss": 0 runs.
+   - Add the runs to the total after every ball.
+
+6. The chase STOPS early if:
+   - The batter is OUT, or
+   - The target is already reached (no need to play more balls!).
+   Otherwise, play the next ball (up to 3 balls).
+
+7. Decide the match result:
+   - Total runs ≥ target:        "YOU WON!" and the balls to spare.
+   - Total runs = target − 1:    "MATCH TIED! Scores are level."
+   - Otherwise:                  "You LOST by (target − 1 − runs) runs."
+
+8. Display the batter's name, target, ball-by-ball result with commentary,
+ total runs, balls played, out or not out, and the match result as a Scorecard.
+
+Your challenge: Build your own Super Over game using Python! 🏏🚀
+
+Think about it:
+- Which shot is the safest? Which shot can score the most? Why is it risky?
+- If you need 12 runs off 2 balls, which shot MUST you play?
+- In the program without functions, the code for one ball is written 3 times.
+  What if the over had 6 balls? How can a function help?

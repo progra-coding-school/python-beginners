@@ -1,0 +1,59 @@
+Algorithm: Cricket Super Over – Last 3 Balls Chase (Without Functions)
+
+1. Start the program.
+2. Import the random module.
+3. Store the game settings in constants: TOTAL_BALLS = 3, MIN_TARGET = 8 and MAX_TARGET = 14.
+4. Set the target using random.randint(MIN_TARGET, MAX_TARGET).
+5. Display the other team's score (target − 1), the target and the shot menu.
+6. Get the batter's name.
+7. Set runs = 0, balls_played = 0 and out = False.
+8. Play Ball 1:
+   a. Get the player's shot (1, 2 or 3).
+   b. The computer bowls: bowl = random.randint(1, 3).
+      - If bowl is 1, delivery is "Yorker".
+      - Otherwise, if bowl is 2, delivery is "Good length".
+      - Otherwise, delivery is "Short ball".
+   c. Find the runs and commentary:
+      - If shot is 1 (Defend): Yorker gives 0 runs, any other ball gives 1 run.
+      - Otherwise, if shot is 2 (Drive): Yorker gives 0, Good length gives 4, Short ball gives 2.
+      - Otherwise, if shot is 3 (Loft): Yorker means OUT (out = True, 0 runs),
+        Good length gives 2, Short ball gives 6.
+      - Otherwise, it is a "Wrong choice": swing and miss, 0 runs.
+   d. Add the ball's runs to runs. Add 1 to balls_played.
+   e. Display the shot, delivery, runs, commentary and the score.
+9. If NOT out AND runs is less than target, play Ball 2 (repeat steps 8a to 8e).
+10. If NOT out AND runs is less than target, play Ball 3 (repeat steps 8a to 8e).
+11. Decide the match result:
+    - If runs is greater than or equal to target, result is
+      "YOU WON! with (TOTAL_BALLS − balls_played) ball(s) to spare."
+    - Otherwise, if runs is equal to target − 1, result is "MATCH TIED! Scores are level."
+    - Otherwise, result is "You LOST by (target − 1 − runs) run(s)."
+12. If out is True, status is "OUT", otherwise status is "NOT OUT".
+13. Display the batter's name and status, target, runs scored, balls played and the result.
+14. Stop the program.
+
+
+Example (suppose the computer sets the target to 10)
+Other team scored: 9. You need 10 runs off 3 balls.
+
+Batter: Aarav
+
+Ball	Shot	Delivery (random)	Runs	Total
+1	Drive (2)	Good length	4	4
+2	Loft (3)	Short ball	6	10
+
+After Ball 2: runs (10) ≥ target (10), so the chase stops. Ball 3 is NOT played.
+Balls to spare = 3 − 2 = 1
+Result: YOU WON! with 1 ball(s) to spare.
+
+
+Example 2 (suppose the target is 12)
+Batter: Diya
+
+Ball	Shot	Delivery (random)	Runs	Total
+1	Defend (1)	Short ball	1	1
+2	Loft (3)	Yorker	OUT	1
+
+After Ball 2: out is True, so the chase stops.
+Lost by = (12 − 1) − 1 = 10 runs
+Result: You LOST by 10 run(s).   Status: OUT

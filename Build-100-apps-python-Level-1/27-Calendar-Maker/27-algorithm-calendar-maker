@@ -1,0 +1,24 @@
+## Algorithm – Calendar Maker
+
+1. Start.
+2. Display the title "Calendar Maker".
+3. Make a list of the 12 month names, and a list of the number of days in each month (February = 28).
+4. Get the month number, the year, the day of the week the 1st falls on (1 = Monday ... 7 = Sunday) and a special date. Convert them all into integers.
+5. If the month is not from 1 to 12: display "Invalid month!"
+6. Otherwise, if the year is 0 or less: display "Invalid year!"
+7. Otherwise, if the start day is not from 1 to 7: display "Invalid day!"
+8. Otherwise:
+   - Total days = the number of days for this month from the list (position month − 1).
+   - If the month is February AND the year is a leap year: total days = 29.
+   - Display the month name and year, and the day headings Mo to Su.
+   - Display empty spaces for the days before the 1st (start day − 1 empty boxes), staying on the same line.
+   - Set sundays = 0. For each day from 1 to total days:
+     - Display the day, right-aligned. Add a * if it is the special date.
+     - Position in the week = (start day − 1 + day) % 7.
+     - If the position is 0, this day is a Sunday: add 1 to sundays and move to a new line.
+   - Display the number of days and the number of Sundays.
+   - If the special date is in this month: display that it is marked.
+   - Otherwise, if the special date is not 0: display that it is not in this month.
+9. Stop.
+
+**Note for students:** `print(..., end="")` prints WITHOUT moving to a new line, so the dates of one week stay on the same row. `.rjust(3)` adds spaces on the left, so 5 and 25 line up neatly. `% 7` tells us when a week is complete, just like `% 10` found the last digit and `% 26` wrapped the alphabet. The leap year rule comes from the Leap Year Checker.

@@ -1,0 +1,82 @@
+GK Quiz Champ – Program 27
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Import the random module.
+
+Step 3: Store the settings in constants: POINTS_CORRECT = 10, STREAK_BONUS = 5,
+        STREAK_TARGET = 3 and LETTERS = ["A", "B", "C", "D"].
+
+Step 4: Define a function get_questions():
+- Create a list of 5 question dictionaries ("question", "options", "answer", "hint").
+- Shuffle the list using random.shuffle().
+- Return the list.
+
+Step 5: Define a function show_rules():
+- Display the game title, how to answer, the lifelines and the scoring.
+
+Step 6: Define a function show_question(number, q, hint_used, skip_used):
+- Display the question number, the question and the options with letters A to D.
+- Display the lifelines that are still available.
+
+Step 7: Define a function get_answer(q, hint_used, skip_used):
+- Repeat (while loop):
+  - Get the answer, remove spaces and change it to capital letters.
+  - If it is A, B, C or D, stop asking.
+  - Otherwise, if it is H and the hint is not used: set hint_used = True, display the hint.
+  - Otherwise, if it is S and skip is not used: set skip_used = True, stop asking.
+  - Otherwise, if it is H or S: display "You have already used that lifeline!"
+  - Otherwise: display "Please type A, B, C or D."
+- Return the answer, hint_used and skip_used.
+
+Step 8: Define a function get_correct_option(q):
+- Find the option text at the position of the answer letter in LETTERS.
+- Return it.
+
+Step 9: Define a function check_answer(answer, q, streak):
+- If the answer is S: display "Skipped", return "skipped", 0 points, streak 0.
+- If the answer is correct: add 1 to streak, points = POINTS_CORRECT.
+  If streak % STREAK_TARGET is 0, add STREAK_BONUS to points.
+  Return "correct", points and streak.
+- Otherwise: display the correct answer, return "wrong", 0 points, streak 0.
+
+Step 10: Define a function get_title(correct, total):
+- Calculate percentage = correct ÷ total × 100.
+- All correct: "QUIZ CHAMP!"; 60% or more: "Smart Thinker!";
+  40% or more: "Good Try!"; otherwise: "Keep Learning!"
+- Return the percentage and title.
+
+Step 11: Define a function get_lifelines_text(hint_used, skip_used):
+- Make a list of the lifelines used and join them with commas.
+- If the list is empty, return "None".
+
+Step 12: Define a function display_report(name, score, correct, wrong, skipped,
+         percentage, title, lifelines_text, mistakes):
+- Display the Quiz Report.
+- If there are mistakes, display each one.
+
+Step 13: Call get_questions() to get the shuffled questions.
+
+Step 14: Call show_rules() and get the player's name.
+
+Step 15: Set score, correct, wrong, skipped and streak to 0, hint_used and
+         skip_used to False, and mistakes to an empty list.
+
+Step 16: For each question:
+- Call show_question().
+- Call get_answer() to get the answer and the updated lifelines.
+- Call check_answer() to get the outcome, points and new streak.
+- Add the points to score.
+- If the outcome is "correct", add 1 to correct.
+  If "wrong", add 1 to wrong and add the question and correct option to mistakes.
+  Otherwise, add 1 to skipped.
+- Display the score.
+
+Step 17: Call get_title() to get the percentage and title.
+
+Step 18: Call get_lifelines_text() to get the lifelines text.
+
+Step 19: Call display_report() to display the Quiz Report.
+
+Step 20: Stop the program.

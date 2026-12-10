@@ -1,0 +1,29 @@
+## Algorithm – Speed Maths Challenge
+
+1. Start.
+2. Bring in the random and time modules.
+3. Display the title and the rules.
+4. Get the player's name. Wait for the player to press Enter.
+5. Set score = 0. Note the start time.
+6. Repeat for question 1 to question 5:
+   - Pick a random operation: "+", "-" or "x".
+   - If the operation is "+":
+     - Pick two random numbers from 10 to 50. Correct answer = number1 + number2.
+   - Otherwise, if the operation is "-":
+     - Pick number1 from 20 to 60, and number2 from 1 to number1 (so the answer is never below 0). Correct answer = number1 − number2.
+   - Otherwise ("x"):
+     - Pick two random numbers from 2 to 10. Correct answer = number1 × number2.
+   - Ask the question and get the answer.
+   - If the answer is the same as the correct answer (compared as text):
+     - Display "Correct!" and add 1 to the score.
+   - Otherwise:
+     - Display "Wrong!" and the correct answer.
+7. Note the end time. Time taken = end time − start time, rounded to whole seconds.
+8. Display the name, score and time taken.
+9. If the score is 5 and the time is 30 seconds or less: display "LIGHTNING BRAIN".
+10. Otherwise, if the score is 5: display "MATHS STAR".
+11. Otherwise, if the score is 3 or more: display "GOOD WORK".
+12. Otherwise: display "KEEP TRYING".
+13. Stop.
+
+**Note for students:** `time.time()` tells us the current time in seconds. Subtracting the start time from the end time gives the time taken, like a stopwatch. We compare the answer as TEXT using `str(correct_answer)`, so if the player types a letter by mistake, the program does not crash.

@@ -1,0 +1,46 @@
+Problem Statement: Rangoli Pattern Maker 🌸
+
+1. It is Pongal! Early in the morning, Paati draws a beautiful rangoli in
+ front of the house. Diya watches and notices something: every row has
+ one more dot than the row above it.
+
+2. Diya wants to design her own rangoli, but drawing and rubbing out
+ kolam powder again and again is messy. "I'll design it on the computer
+ first!"
+
+3. Create a Python program that asks for the size of the rangoli and the
+ symbol to draw with (like * or o). Convert the size into an integer.
+
+4. If the size is less than 1 OR more than 10: "Invalid size! Please enter
+ a number from 1 to 10."
+
+5. Otherwise, draw three patterns. For size 4 with *, they look like this:
+
+   Pattern 1: Triangle    Pattern 2: Pyramid    Pattern 3: Diamond
+   *                         *                     *
+   * *                      * *                   * *
+   * * *                   * * *                 * * *
+   * * * *                * * * *               * * * *
+                                                 * * *
+                                                  * *
+                                                   *
+
+6. Pattern 1: use a loop INSIDE a loop. The outer loop goes through the
+ rows. The inner loop adds one symbol for each column in that row.
+
+7. Patterns 2 and 3: use string multiplication.
+   - " " * 3 gives 3 spaces.   "* " * 4 gives "* * * * "
+   - Each row has (size − row) spaces, then the symbol repeated row times.
+   - For the bottom half of the diamond, count DOWN using
+     range(size-1, 0, -1).
+
+8. End with: "Happy Pongal! Your rangoli is ready!"
+
+Your challenge: Build your own Rangoli Pattern Maker using Python! 🪔🚀
+
+Think about it:
+- In Pattern 1, how many times does the inner loop run for size 4 in
+  total? (Hint: 1 + 2 + 3 + 4)
+- Remove the spaces (" "*(size-row)) from the pyramid. What shape do you
+  get now?
+- Can you draw an upside-down triangle? Which range() would you need?

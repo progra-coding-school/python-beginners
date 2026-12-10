@@ -1,0 +1,41 @@
+Problem Statement: ATM Note Counter 🏧
+
+1. Appa takes Aarav to the ATM. Appa types Rs. 1,780 and the machine
+ gives out a bundle of notes.
+
+2. Aarav counts them: three Rs. 500, one Rs. 200 ... "Appa, how does the
+ machine know WHICH notes to give?"
+
+3. Appa explains: "The ATM always tries to give the FEWEST notes. It starts
+ with the biggest note and works its way down to the smallest."
+
+4. The ATM has these notes: Rs. 500, Rs. 200, Rs. 100, Rs. 50, Rs. 20, Rs. 10.
+
+5. Create a Python program that asks for the amount to withdraw.
+ Convert it into an integer using int().
+
+6. Check the amount first:
+   - 0 or less: "Invalid amount! Please enter an amount more than 0."
+   - Not a multiple of 10 (amount % 10 is not 0):
+     "Sorry! This ATM only gives amounts in multiples of 10."
+
+7. Otherwise, count the notes, starting with the BIGGEST:
+   - Number of Rs. 500 notes = remaining // 500
+   - Money still left        = remaining % 500
+   - Do the same for 200, 100, 50, 20 and 10.
+   Example for Rs. 1,780:
+     1780 // 500 = 3 notes, 1780 % 500 = 280 left
+     280  // 200 = 1 note,  280  % 200 = 80 left
+     80   // 100 = 0 notes, ... and so on!
+
+8. Display how many of each note, and the total number of notes, as an
+ ATM Slip.
+
+Your challenge: Build your own ATM Note Counter using Python! 💵🚀
+
+Think about it:
+- Why do we keep the original amount and make a new variable called
+  remaining? What would happen to the slip if we changed amount itself?
+- Try Rs. 60. The ATM gives one 50 and one 10 (2 notes). But three
+  Rs. 20 notes is also Rs. 60. Which is fewer?
+- Can you change the program so it does NOT print notes that are 0?

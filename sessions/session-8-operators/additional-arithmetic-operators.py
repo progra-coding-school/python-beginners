@@ -13,12 +13,5 @@ print(13%5)
 print(2**3)
 print(4**4) # 4x4x4x4
 
-'''
-print-Viyan
-variables-Janyuktha
-input-
-datatype-Effren
-Typecasting-Gerson
 
-'''
 

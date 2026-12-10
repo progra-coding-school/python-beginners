@@ -1,0 +1,24 @@
+## Algorithm – Measurement Converter (Using Functions)
+
+1. Start.
+2. Define the functions (they do nothing until they are CALLED):
+   - tidy(number): if the number has no decimal part, give it back as a whole number; otherwise give it back rounded to 3 decimal places.
+   - km_to_m(km): give back km × 1000.
+   - m_to_km(m): give back m ÷ 1000.
+   - kg_to_g(kg): give back kg × 1000.
+   - g_to_kg(g): give back g ÷ 1000.
+   - litres_to_ml(litres): give back litres × 1000.
+   - hours_to_minutes(hours): give back hours × 60.
+   - show_result(value, from_unit, answer, to_unit): display "Answer: value from_unit = answer to_unit", using tidy() on both numbers.
+3. Display the title "Measurement Converter". Set choice to empty.
+4. Repeat while the choice is NOT "7":
+   - Display the menu (1 to 7) and get the user's choice.
+   - If the choice is 1, 2, 3, 4, 5 or 6:
+     - Get the value. Convert it into a decimal number (float).
+     - If the value is less than 0: display "Measurements cannot be less than 0!"
+     - Otherwise, call the matching conversion function, and pass its answer to show_result().
+   - Otherwise, if the choice is "7": display "Bye!"
+   - Otherwise: display "Invalid choice!"
+5. Stop.
+
+**Note for students:** `def` creates a function: a small, named machine. You put a value IN (the parameter), and `return` gives an answer OUT. Each conversion is written only once, and can be used again and again. `float()` is like `int()`, but it also accepts decimals like 2.5.

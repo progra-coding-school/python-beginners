@@ -1,0 +1,45 @@
+Problem Statement: Word Scramble Game 🔤
+
+1. Meena ma'am writes jumbled words on the board every Friday: "GITER",
+ "KOCCAEP". The first student to unscramble them wins a star.
+
+2. Diya LOVES this game, and wants to play it at home too. But she can't
+ jumble the words herself, because then she already knows the answer!
+ "The computer can jumble them for me!"
+
+3. Create a Python program with a DICTIONARY of words and hints, like:
+   "peacock": "India's national bird"
+   "dosa":    "A thin, crispy South Indian breakfast"
+ Add at least 10 words.
+
+4. Ask for the player's name. Pick 5 DIFFERENT words for 5 rounds using
+ random.sample().
+
+5. For each round, scramble the word:
+   - list(word) breaks it into letters: "tiger" → ["t","i","g","e","r"]
+   - random.shuffle(letters) mixes them up.
+   - "".join(letters) glues them back together: "regit"
+   - If the scrambled word comes out the same as the real word, shuffle
+     again!
+
+6. The player gets 3 tries for each word:
+   - Correct on try 1: 10 points.  Try 2: 5 points.  Try 3: 2 points.
+   - Wrong on try 1: show the HINT from the dictionary.
+   - Wrong on try 2: show the FIRST LETTER of the word.
+   - Wrong on try 3: "Out of tries! The word was ___"
+
+7. After 5 rounds, show the total score out of 50 and a title:
+   - 40 or more:  "WORD WIZARD! Amazing!"
+   - 20 to 39:    "WORD EXPLORER! Well played!"
+   - Below 20:    "WORD LEARNER! Play again to get better!"
+
+Your challenge: Build your own Word Scramble Game using Python! 🧩🚀
+
+Think about it:
+- Why do we need the "shuffle again" loop? Which short words are most
+  likely to come out unscrambled?
+- What would happen if we used random.choice() 5 times instead of
+  random.sample()?
+- Points go down with every try: 10, 5, 2. Why is that a fair way to
+  score the game?
+- Can you add a "PASS" option that skips a word with 0 points?

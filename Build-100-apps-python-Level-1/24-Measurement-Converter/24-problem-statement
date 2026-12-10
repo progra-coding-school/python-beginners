@@ -1,0 +1,48 @@
+Problem Statement: Measurement Converter 📏
+
+1. Diya's Grade 4 maths chapter this month is "Measurement". Her homework
+ has 30 sums like:
+   - 3.5 km = ___ m
+   - 2750 g = ___ kg
+   - 2 litres = ___ mL
+
+2. Diya knows the rules: 1 km = 1000 m, 1 kg = 1000 g, 1 L = 1000 mL,
+ 1 hour = 60 minutes. But she wants a program to CHECK her answers.
+
+3. Aarav says, "Each conversion is a small job. Let's make each job a
+ FUNCTION: a little machine with a name. Put a number in, get the answer
+ out!"
+     def km_to_m(km):
+         return km*1000
+   km_to_m(3.5) gives 3500.0
+
+4. Create these functions:
+   - km_to_m, m_to_km, kg_to_g, g_to_kg, litres_to_ml, hours_to_minutes
+     (each one RETURNS the answer)
+   - show_result(value, from_unit, answer, to_unit) to DISPLAY the answer
+     like: "Answer: 3.5 km = 3500 m"
+   - tidy(number): 3500.0 looks untidy! If a number has no decimal part,
+     return it as a whole number using int(). Otherwise, round it to 3
+     decimal places.
+
+5. Create a menu using a while loop:
+     1. Kilometres to metres     2. Metres to kilometres
+     3. Kilograms to grams       4. Grams to kilograms
+     5. Litres to millilitres    6. Hours to minutes
+     7. Exit
+
+6. For choices 1 to 6, ask for the value and convert it using float()
+ (so decimals like 2.5 work). If it is less than 0: "Measurements cannot
+ be less than 0!" Otherwise, call the right function and show the answer.
+
+7. Choice 7: "Thank you for using the Measurement Converter. Bye!"
+ Any other choice: "Invalid choice! Please enter a number from 1 to 7."
+
+Your challenge: Build your own Measurement Converter using Python! 📐🚀
+
+Think about it:
+- What is the difference between a function that RETURNS an answer and a
+  function that PRINTS it? Which one can you use inside another sum?
+- Try 2 hours to minutes. Without tidy(), what would the answer look like?
+- Can you add "Minutes to hours" as a new function and menu option? How
+  many places in the program did you need to change?

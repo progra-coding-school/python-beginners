@@ -1,0 +1,31 @@
+Problem Statement: Lesser Number Finder 🔢
+
+1. Amma wants to buy 1 kg of tomatoes. Diya goes with her to the market.
+ The first shop sells tomatoes at one price, and the second shop sells
+ them at another price.
+
+2. Amma says, "Diya, which shop is cheaper? Let's buy from there and
+ save some money!" Diya says, "Let the computer find the lesser price!"
+
+3. Create a Python program that asks for two numbers, one at a time.
+ Use input() to get each number from the user.
+
+4. input() always gives us text, not a number. Convert each number into
+ an integer using int(), so the computer can compare them.
+
+5. Display both numbers so the user can check what was entered:
+   - "Number 1: ___"
+   - "Number 2: ___"
+
+6. Compare the two numbers using an if-elif-else statement:
+   - If Number 1 is smaller than Number 2: "Number 1 is lesser ___"
+   - If both numbers are the same:         "Both numbers are equal ___"
+   - Otherwise:                            "Number 2 is lesser ___"
+
+Your challenge: Build your own Lesser Number Finder using Python! 🍅🚀
+
+Think about it:
+- Look at your Greater Number Finder program. Which ONE symbol do you need
+  to change to turn it into a Lesser Number Finder?
+- If both shops sell tomatoes at Rs. 40, which shop should Amma choose?
+  Does it matter? What does your program say?

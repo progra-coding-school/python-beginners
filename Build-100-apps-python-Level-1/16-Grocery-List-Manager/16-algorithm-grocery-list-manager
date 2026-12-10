@@ -1,0 +1,28 @@
+## Algorithm – Menu-Driven Grocery List Manager
+
+1. Start.
+2. Display the title "Amma's Grocery List Manager".
+3. Create an empty list called grocery_list. Set choice to empty.
+4. Repeat while the choice is NOT "5":
+   - Display the menu: 1. Add, 2. Remove, 3. Show, 4. Check, 5. Exit.
+   - Get the user's choice.
+   - If the choice is "1" (Add):
+     - Get the item and change it to small letters.
+     - If nothing was typed: display "You did not type anything!"
+     - Otherwise, if the item is already in the list: display "already on the list".
+     - Otherwise: add the item to the end of the list, and display the number of items.
+   - Otherwise, if the choice is "2" (Remove):
+     - Get the item and change it to small letters.
+     - If the item is in the list: remove it, and display the number of items.
+     - Otherwise: display "not on the list".
+   - Otherwise, if the choice is "3" (Show):
+     - If the list is empty: display "The list is empty."
+     - Otherwise: set number = 1. For each item in the list, display the number and the item, and add 1 to number. Display the total number of items.
+   - Otherwise, if the choice is "4" (Check):
+     - Get the item and change it to small letters.
+     - Display whether it is in the list or not.
+   - Otherwise, if the choice is "5": display "Happy shopping, Amma! Bye!"
+   - Otherwise: display "Invalid choice!"
+5. Stop.
+
+**Note for students:** A list stores MANY values in ONE variable. `.append()` adds an item at the end, `.remove()` takes an item out, `in` checks whether an item is in the list, and `len()` counts the items. We change every item to small letters so that "Rice" and "rice" count as the same item.

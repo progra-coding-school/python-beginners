@@ -1,0 +1,52 @@
+Problem Statement: Monsoon Rainfall Chart 🌧️
+
+1. Kabir's class is doing a Science project on the monsoon. Meena ma'am
+ asks each group to collect the rainfall for June to November and draw a
+ BAR CHART on chart paper.
+
+2. Kabir's group draws the chart three times. Each time, a bar comes out
+ the wrong length! "Can a computer draw a bar chart for us?"
+
+3. Create a Python program that asks for the name of the city.
+
+4. Make a list of the 6 monsoon months:
+   ["June", "July", "August", "September", "October", "November"]
+ and an empty list for the rainfall.
+
+5. Use a for loop to ask for each month's rainfall in cm. Convert it into
+ an integer. If it is less than 0: "Rainfall cannot be less than 0.
+ Counting it as 0." Add it to the list with .append().
+
+6. Use Python's ready-made tools to calculate:
+   - Total rainfall:  sum(rainfall)
+   - Average:         total // number of months
+   - Wettest month:   max(rainfall), and find WHICH month using .index()
+   - Driest month:    min(rainfall), and find which month using .index()
+
+7. Draw the bar chart. Each # stands for 1 cm of rain:
+     June       | ##### 5
+     July       | ######## 8
+     ...
+   Use "#" * rain to draw each bar, and month.ljust(10) so all the bars
+   start in a straight line.
+
+8. Count how many months had MORE rain than the average.
+
+9. Display the total, average, wettest and driest months, and the months
+ above average. Then:
+   - Wettest month is October or November: "___ gets most of its rain
+     from the NORTH-EAST monsoon."
+   - Wettest month is June to September:  "___ gets most of its rain
+     from the SOUTH-WEST monsoon."
+
+Your challenge: Build your own Rainfall Chart using Python! ☔🚀
+
+Think about it:
+- Enter these rough values for Chennai: 5, 9, 12, 12, 28, 35. Now enter these
+  for Mumbai: 50, 84, 58, 34, 7, 1. Which monsoon brings each city its rain?
+- In the Screen Time Tracker, we wrote our own loop to find the highest.
+  Here we used max(). Which is easier? Why is it still good to know how
+  to do it yourself?
+- If two months have the same rainfall, which month does .index() find?
+- What if a city gets 120 cm in one month? How could you make each #
+  stand for 5 cm instead?

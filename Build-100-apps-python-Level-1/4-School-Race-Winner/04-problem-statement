@@ -1,0 +1,35 @@
+Problem Statement: School Race Winner 🏃
+
+1. It is Sports Day at school! Aarav, Diya and Kabir are running the
+ 100 metre race. Meena ma'am, the PE teacher, holds the stopwatch.
+
+2. Meena ma'am writes down each runner's time, but there are so many races
+ today that she keeps getting confused. "Who was fastest? Was it a tie?"
+ Aarav says, "Ma'am, let the computer decide the winner!"
+
+3. Create a Python program that asks for the name of each runner and the
+ time they took to finish the race (in seconds). There are 3 runners.
+
+4. Convert each time into an integer using int().
+
+5. Display the race results: each runner's name and time.
+
+6. Find the winner. Remember: in a race, the SMALLEST time wins!
+   - A runner wins if their time is less than BOTH the other runners'
+     times. Use "and" to check both conditions together.
+
+7. Sometimes runners finish at exactly the same time. Handle the ties:
+   - All three times are the same: "All three runners finished together.
+     Everyone gets a gold medal!"
+   - Two runners have the same fastest time: "It's a tie! ___ and ___
+     share the gold medal!"
+
+Your challenge: Build your own School Race Winner using Python! 🥇🚀
+
+Think about it:
+- In the Greater Number Finder, the BIGGER number won. In a race, the
+  SMALLER number wins. Which symbol tells the computer that?
+- Try these times: Aarav 15, Diya 12, Kabir 12. Who wins? Now move the
+  tie checks ABOVE the winner checks. Does the program still give the
+  right answer? Why does the order of the checks matter?
+- Can you add a message for the runner who came LAST: "Well tried, ___!"?

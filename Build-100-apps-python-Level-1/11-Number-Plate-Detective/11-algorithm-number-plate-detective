@@ -1,0 +1,27 @@
+## Algorithm – Number Plate Detective (Digits, Sum and Reverse)
+
+1. Start.
+2. Display the title "Number Plate Detective".
+3. Get the number from the user. Convert it into an integer and display it.
+4. If the number is 0 or less:
+   - Display "Invalid number!"
+5. Otherwise:
+   - Set remaining = number, digit_count = 0, digit_sum = 0, reversed_number = 0.
+   - Repeat while remaining is more than 0:
+     - last_digit = remaining % 10
+     - Add 1 to digit_count.
+     - Add last_digit to digit_sum.
+     - reversed_number = reversed_number × 10 + last_digit
+     - remaining = remaining // 10   (remove the last digit)
+   - Display the number of digits, the sum of digits and the reversed number.
+   - If the number is the same as the reversed number:
+     - Display "MIRROR NUMBER!"
+   - Otherwise:
+     - Display "Not a mirror number."
+   - If the sum of digits is even:
+     - Display "Point to Aarav!"
+   - Otherwise:
+     - Display "Point to Diya!"
+6. Stop.
+
+**Note for students:** `% 10` gives the LAST digit of a number (4725 % 10 = 5). `// 10` removes the last digit (4725 // 10 = 472). The `while` loop keeps doing this until no digits are left.

@@ -1,0 +1,50 @@
+Problem Statement: Treasure Hunt Game 🗺️
+
+1. On Aarav's birthday, Paati hides a box of sweets somewhere in her
+ garden. The garden is laid out like a grid: 5 rows and 5 columns of
+ flower beds.
+
+2. Paati gives hints: "You're COLD!", "Warm...", "HOT! VERY HOT!" Aarav
+ loves the game, but Paati gets tired of walking around the garden.
+ "Let the computer hide the treasure and give the hints!"
+
+3. Create a Python program with these three FUNCTIONS:
+   - draw_map(garden): draws the 5 × 5 garden with row and column numbers.
+     (In Tic-Tac-Toe, we wrote the drawing code TWICE. Now we write it
+     ONCE and call it whenever we need it!)
+   - distance(row1, column1, row2, column2): returns the number of steps
+     between two boxes:  abs(row1 − row2) + abs(column1 − column2)
+     abs() removes the minus sign: abs(2 − 5) = 3
+   - hint(steps): returns the hint for that many steps:
+       1 step:         "VERY HOT! You are right next to it!"
+       2 steps:        "Hot! Very close now."
+       3 or 4 steps:   "Warm. You are getting closer."
+       More:           "Cold. The treasure is far away."
+
+4. Make the garden as a list of 5 lists, each with 5 "?" boxes. Hide the
+ treasure in a random row and column using random.randint(0, 4).
+
+5. The player has 6 tries. Use a while loop that keeps going as long as
+ there are tries left AND the treasure has not been found:
+   - Draw the map and show the tries left.
+   - Ask for a row and a column (1 to 5).
+   - Not 1 to 5:      "Invalid! Row and column must be from 1 to 5."
+   - Already dug (x): "You already dug there! Try a different spot."
+   - Otherwise, use up one try and find the distance to the treasure:
+       - 0 steps: the treasure is found!
+       - Otherwise: mark the box "x" and show "Nothing here." + the hint.
+   Invalid moves and repeated digs do NOT use up a try.
+
+6. At the end, mark the treasure with "T" and draw the final map:
+   - Found: "*** YOU FOUND THE TREASURE! Paati's box of sweets is yours! ***"
+   - Not found: "Out of tries! The treasure (T) was in row ___ column ___"
+
+Your challenge: Build your own Treasure Hunt Game using Python! 💰🚀
+
+Think about it:
+- What is the FARTHEST the treasure can be from your dig? (Hint: dig in
+  a corner.) Which spot is the best place to dig first? Why?
+- Why do we subtract 1 from the row and column, like in Tic-Tac-Toe?
+- What is the difference between draw_map(), which PRINTS, and hint(),
+  which RETURNS?
+- Can you make a HARD mode with a 7 × 7 garden and only 5 tries?

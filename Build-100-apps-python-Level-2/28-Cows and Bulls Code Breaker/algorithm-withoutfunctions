@@ -1,0 +1,56 @@
+Algorithm: Cows and Bulls – Code Breaker (Without Functions)
+
+1. Start the program.
+2. Import the random module.
+3. Store the settings in constants: CODE_LENGTH = 3 and MAX_ATTEMPTS = 10.
+4. Make the secret code:
+   - Pick 3 different digits using random.sample("0123456789", CODE_LENGTH).
+   - Join them into one string.
+5. Display the rules and get the player's name.
+6. Set attempts = 0, history = empty list, cracked = False and gave_up = False.
+7. While attempts is less than MAX_ATTEMPTS:
+   a. Get the guess, remove spaces and change it to capital letters.
+   b. If the guess is Q, set gave_up = True and stop the loop.
+   c. Check the format (if any check fails, display the message and ask again
+      WITHOUT using an attempt):
+      - Length must be CODE_LENGTH.
+      - All characters must be digits (isdigit()).
+      - All digits must be different (len(set(guess)) must be CODE_LENGTH).
+   d. Add 1 to attempts.
+   e. Set bulls = 0 and cows = 0.
+   f. For each position i from 0 to CODE_LENGTH − 1:
+      - If guess[i] is equal to secret[i], add 1 to bulls.
+      - Otherwise, if guess[i] is in the secret, add 1 to cows.
+   g. Add "guess -> bulls, cows" to the history list and display the bulls and cows.
+   h. If bulls is equal to CODE_LENGTH, set cracked = True and stop the loop.
+   i. Display the attempts left.
+8. Decide the result and rank:
+   - If cracked: result is "CODE CRACKED! The treasure box is open!"
+     - If attempts is 3 or less, rank is "Genius Codebreaker!"
+     - Otherwise, if attempts is 6 or less, rank is "Sharp Detective!"
+     - Otherwise, rank is "Codebreaker!"
+   - Otherwise, if gave_up: result is "You gave up!" and rank is "-".
+   - Otherwise: result is "Out of attempts!" and rank is "-".
+9. Display the Game Report: name, secret code, result, attempts used and rank.
+10. If the history is not empty, display each guess with its number.
+11. Stop the program.
+
+
+Example (suppose the computer picks the secret code 427)
+
+Player: Diya
+
+Typed	Check	Bulls	Cows	Attempt
+12	Wrong length – ask again	–	–	not used
+558	Digits not different – ask again	–	–	not used
+123	2 is in 427 but wrong place	0	1	1
+456	4 is in the right place	1	0	2
+472	4 right place; 7 and 2 wrong place	1	2	3
+427	All 3 in the right place	3	0	4
+
+Position check for guess 472 vs secret 427:
+i = 0: '4' == '4'           → Bull
+i = 1: '7' != '2', '7' in 427 → Cow
+i = 2: '2' != '7', '2' in 427 → Cow
+
+Result: CODE CRACKED! in 4 attempts → Rank: "Sharp Detective!"

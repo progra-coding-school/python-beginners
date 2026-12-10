@@ -1,0 +1,25 @@
+## Algorithm – Find the Winner of a Three-Runner Race
+
+1. Start.
+2. Display the title "School Race Winner".
+3. Get the name and time (in seconds) of runner 1. Convert the time into an integer.
+4. Get the name and time (in seconds) of runner 2. Convert the time into an integer.
+5. Get the name and time (in seconds) of runner 3. Convert the time into an integer.
+6. Display the race results: each runner's name and time.
+7. If runner 1's time is less than both runner 2's time AND runner 3's time:
+   - Display that runner 1 wins the gold medal.
+8. Otherwise, if runner 2's time is less than both the others:
+   - Display that runner 2 wins the gold medal.
+9. Otherwise, if runner 3's time is less than both the others:
+   - Display that runner 3 wins the gold medal.
+10. Otherwise, if all three times are the same:
+    - Display that all three runners share the gold medal.
+11. Otherwise, if runner 1 and runner 2 have the same time:
+    - Display that runner 1 and runner 2 share the gold medal.
+12. Otherwise, if runner 1 and runner 3 have the same time:
+    - Display that runner 1 and runner 3 share the gold medal.
+13. Otherwise:
+    - Display that runner 2 and runner 3 share the gold medal.
+14. Stop.
+
+**Note for students:** In a race, the SMALLEST time wins. This program uses `and` to check two conditions at the same time. The order of the checks matters: we look for a clear winner first, and only then look for ties.

@@ -1,0 +1,40 @@
+Problem Statement: Name Magic ✨
+
+1. In Diya's class, Meena ma'am plays a word game. "Write your full name
+ and count the vowels and consonants in it. Fastest correct answer wins!"
+
+2. Kabir writes "Kabir Shankar Iyer" and starts counting on his fingers.
+ He loses count twice! "Ma'am, can a computer count letters?"
+
+3. Create a Python program that asks for the user's full name and
+ displays it.
+
+4. Start three counters at 0: vowels, consonants and spaces.
+
+5. Change the name to small letters using .lower(), so "A" and "a" are
+ counted the same. Then use a for loop to look at each letter:
+   - The letter is in "aeiou":            add 1 to vowels
+   - The letter is a space " ":           add 1 to spaces
+   - The letter is between "a" and "z":   add 1 to consonants
+   (Anything else, like a dot or a number, is not counted.)
+
+6. Display a Name Magic Report:
+   - The name in capital letters, using .upper()
+   - Total letters (vowels + consonants)
+   - Number of vowels and consonants
+   - Number of words (spaces + 1)
+   - First letter: name[0]   and   last letter: name[-1]
+
+7. Give a magic message:
+   - More vowels:      "Your name is full of VOWELS. It sounds musical!"
+   - Equal:            "Perfect balance! Same vowels and consonants."
+   - More consonants:  "Your name is full of CONSONANTS. It sounds strong!"
+
+Your challenge: Build your own Name Magic program using Python! 🪄🚀
+
+Think about it:
+- Remove .lower() and try the name "AARAV". How many vowels does the
+  program find now? Why?
+- Type your name with two spaces between the words. Is the number of
+  words still correct? Why not?
+- Can you also count how many times the letter "a" appears in the name?

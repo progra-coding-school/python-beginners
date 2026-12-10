@@ -1,0 +1,19 @@
+## Algorithm – Find the Lesser of Two Numbers
+
+1. Start.
+2. Get the first number from the user.
+3. Convert the first number into an integer.
+4. Display the first number.
+5. Get the second number from the user.
+6. Convert the second number into an integer.
+7. Display the second number.
+8. Check whether the first number is less than the second number.
+9. If the first number is lesser:
+   - Display "Number 1 is lesser" along with the first number.
+10. Otherwise, if both numbers are equal:
+    - Display "Both numbers are equal" along with the number.
+11. Otherwise:
+    - Display "Number 2 is lesser" along with the second number.
+12. Stop.
+
+**Note for students:** This program compares two numbers using the `if-elif-else` statement and the `<` (less than) operator.

@@ -1,0 +1,36 @@
+Problem Statement: Leap Year Checker 📅
+
+1. Diya's cousin Meera was born on 29 February. Diya is shocked:
+ "29 February? That date isn't on my calendar this year!"
+
+2. Appa explains: "29 February only comes in a LEAP year. The Earth takes
+ a little more than 365 days to go around the Sun, so every few years we
+ add one extra day to February."
+
+3. The rules for a leap year are:
+   - A year divisible by 4 is a leap year.        (2024 ✅)
+   - BUT a year divisible by 100 is NOT.           (1900 ❌)
+   - BUT a year divisible by 400 IS a leap year.   (2000 ✅)
+
+4. Create a Python program that asks for a year and converts it into an
+ integer using int(). Display the year.
+
+5. "Divisible by 4" means the remainder is 0: year % 4 == 0
+
+6. Decide the message:
+   - Year 0 or less: "Invalid year! Please enter a year more than 0."
+   - Leap year:      "___ is a LEAP year. February has 29 days."
+   - Otherwise:      "___ is NOT a leap year. February has 28 days."
+
+7. Join the rules using "and", "or" and brackets:
+   (year % 4 == 0 and year % 100 != 0) or year % 400 == 0
+
+Your challenge: Build your own Leap Year Checker using Python! 🗓️🚀
+
+Think about it:
+- Check these years: 2024, 2025, 1900, 2000, 2100. Which are leap years?
+- In Even or Odd, we checked number % 2 == 0. What is the same here?
+- Remove the brackets from the condition and test 1900 and 2000 again.
+  Does the answer change? Why?
+- Meera was born on 29 February 2016. Which years did she get a "real"
+  birthday? (Hint: use your program!)

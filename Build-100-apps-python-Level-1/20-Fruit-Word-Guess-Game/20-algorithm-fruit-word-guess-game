@@ -1,0 +1,28 @@
+## Algorithm – Fruit Word Guess Game
+
+1. Start.
+2. Bring in the random module.
+3. Display the title and the rules.
+4. Make a list of fruits. Pick one fruit at random: this is the secret word.
+5. Make an empty list of guessed letters. Set lives = 6 and won = False.
+6. Display how many letters the fruit has and how many lives the player has.
+7. Repeat while lives are more than 0 AND the player has not won:
+   - Build the display: for each letter in the secret word, show the letter if it has been guessed, otherwise show "_".
+   - Display the word and the lives.
+   - Get a guess and change it to a small letter.
+   - If the guess is not exactly ONE letter from a to z:
+     - Display "Please type just ONE letter."
+   - Otherwise, if the letter was already guessed:
+     - Display "You already guessed ___."
+   - Otherwise:
+     - Add the letter to the guessed letters list.
+     - If the letter is in the secret word: display "Yes!"
+     - Otherwise: take away 1 life and display "Sorry ... You lost a life."
+   - Check for a win: set won = True. For each letter in the secret word, if it is NOT in the guessed letters, set won = False.
+8. If won is True:
+   - Display "YOU WIN!", the fruit and the lives left.
+9. Otherwise:
+   - Display "GAME OVER!" and the fruit.
+10. Stop.
+
+**Note for students:** `random.choice(fruits)` picks one item from the list at random. `won` is a True/False variable (a Boolean). To check for a win, we first GUESS that the player has won, and then look for any letter that proves we are wrong. Wrong or repeated guesses do NOT cost a life.

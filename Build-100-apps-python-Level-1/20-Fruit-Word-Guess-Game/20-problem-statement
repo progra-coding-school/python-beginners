@@ -1,0 +1,43 @@
+Problem Statement: Fruit Word Guess Game 🥭
+
+1. It is summer holidays. Aarav and Diya are at Paati's village, sitting
+ under the mango tree. Diya plays a game: "I'm thinking of a fruit.
+ Guess it, one letter at a time!"
+
+2. But Diya keeps forgetting which letters Aarav has already guessed.
+ And Aarav says she changes the fruit when he gets close! "Let's ask the
+ computer to be the fair game master."
+
+3. Create a Python program with a list of fruits, like:
+   mango, banana, guava, papaya, jackfruit, pomegranate, watermelon,
+   grapes, sapota, coconut
+ Pick one at random using random.choice(). This is the secret word.
+
+4. The player has 6 lives. Tell them how many letters the fruit has.
+
+5. Keep a list of the guessed letters, and a variable won = False.
+
+6. Use a while loop that keeps going as long as lives > 0 AND won is False:
+   - Show the word with blanks for letters not guessed yet:
+     m _ n g _
+   - Show the lives left, and ask for a letter.
+   - Not exactly one letter from a to z: "Please type just ONE letter."
+   - Already guessed:   "You already guessed ___. Try a different letter."
+   - In the word:       "Yes! ___ is in the word."
+   - Not in the word:   lose a life, "Sorry, ___ is not in the word."
+   - Check if every letter of the secret word has been guessed. If yes,
+     won = True.
+
+7. When the loop ends:
+   - Won:  "YOU WIN! The fruit is ___!" and the lives left.
+   - Lost: "GAME OVER! The fruit was ___"
+
+Your challenge: Build your own Word Guess Game using Python! 🍉🚀
+
+Think about it:
+- Why should a repeated guess NOT take away a life? Is that fair?
+- The word "banana" has three a's. How many guesses does it take to
+  reveal all of them? Why?
+- Which letters would you guess first to have the best chance? Why?
+- Can you add a second list, of animals, and let the player choose the
+  topic?

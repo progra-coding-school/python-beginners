@@ -1,0 +1,67 @@
+Cows and Bulls – Code Breaker – Program 28
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Import the random module.
+
+Step 3: Store the settings in constants: CODE_LENGTH = 3 and MAX_ATTEMPTS = 10.
+
+Step 4: Define a function make_secret_code():
+- Pick 3 different digits using random.sample("0123456789", CODE_LENGTH).
+- Join them into one string and return it.
+
+Step 5: Define a function show_rules():
+- Display the game title, the Bull and Cow rules, the attempts and how to give up.
+
+Step 6: Define a function check_format(guess):
+- If the length is not CODE_LENGTH, return "Please enter exactly 3 digits."
+- If it is not all digits, return "Only digits (0-9) are allowed."
+- If the digits are not all different, return "All digits must be different."
+- Otherwise, return "" (no error).
+
+Step 7: Define a function get_guess(attempt_number):
+- Repeat (while loop):
+  - Get the guess, remove spaces and change it to capital letters.
+  - If the guess is Q, return it.
+  - Pass the guess to check_format(). If there is no error, return the guess.
+  - Otherwise, display the error and ask again.
+
+Step 8: Define a function count_bulls_and_cows(guess, secret):
+- Set bulls = 0 and cows = 0.
+- For each position i from 0 to CODE_LENGTH − 1:
+  - If guess[i] is equal to secret[i], add 1 to bulls.
+  - Otherwise, if guess[i] is in the secret, add 1 to cows.
+- Return bulls and cows.
+
+Step 9: Define a function get_result_and_rank(cracked, gave_up, attempts):
+- If cracked: result is "CODE CRACKED! The treasure box is open!" and the rank is
+  "Genius Codebreaker!" (3 or less), "Sharp Detective!" (6 or less) or "Codebreaker!".
+- Otherwise, if gave_up: result is "You gave up!" and rank is "-".
+- Otherwise: result is "Out of attempts!" and rank is "-".
+- Return the result and rank.
+
+Step 10: Define a function display_report(name, secret, result, attempts, rank, history):
+- Display the Game Report.
+- If the history is not empty, display each guess with its number.
+
+Step 11: Call make_secret_code() to get the secret code.
+
+Step 12: Call show_rules() and get the player's name.
+
+Step 13: Set attempts = 0, history = empty list, cracked = False and gave_up = False.
+
+Step 14: While attempts is less than MAX_ATTEMPTS:
+- Call get_guess(attempts + 1) to get a guess.
+- If the guess is Q, set gave_up = True and stop the loop.
+- Add 1 to attempts.
+- Call count_bulls_and_cows() to get bulls and cows.
+- Add "guess -> bulls, cows" to the history and display the bulls and cows.
+- If bulls is equal to CODE_LENGTH, set cracked = True and stop the loop.
+- Display the attempts left.
+
+Step 15: Call get_result_and_rank() to get the result and rank.
+
+Step 16: Call display_report() to display the Game Report.
+
+Step 17: Stop the program.

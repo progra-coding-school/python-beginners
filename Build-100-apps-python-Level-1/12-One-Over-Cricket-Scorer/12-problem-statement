@@ -1,0 +1,40 @@
+Problem Statement: One Over Cricket Scorer 🏏
+
+1. Every evening, Aarav and his friends play street cricket. Each match is
+ just ONE over (6 balls). Kabir is the scorer, but he keeps forgetting
+ how many fours were hit and arguing about the total.
+
+2. Aarav says, "Let's make a computer scorer that never forgets!"
+
+3. Create a Python program that asks for the batsman's name and the
+ bowler's name.
+
+4. Start four counters at 0: total runs, fours, sixes and dot balls.
+
+5. Use a for loop to go through the 6 balls. For each ball:
+   - Ask: "Ball 1 : " and get the runs as an integer.
+   - If the runs are less than 0 OR more than 6: "Invalid runs! Counting
+     this ball as 0."
+   - Add the runs to the total.
+   - 0 runs: count a dot ball  → "Dot ball! Good bowling by ___"
+   - 4 runs: count a four      → "FOUR! What a shot by ___"
+   - 6 runs: count a six       → "SIX! The ball is out of the ground!"
+   - Otherwise:                → "___ runs taken."
+   - Display the score after each ball.
+
+6. After the over, display an Over Summary: batsman, bowler, total runs,
+ fours, sixes, dot balls and runs from boundaries (fours × 4 + sixes × 6).
+
+7. Give the over a verdict:
+   - 0 runs:          "MAIDEN OVER! Brilliant bowling by ___!"
+   - 15 runs or more: "BIG OVER! ___ is on fire!"
+   - Otherwise:       "A good, steady over."
+
+Your challenge: Build your own Cricket Scorer using Python! 🏆🚀
+
+Think about it:
+- Try this over: 4, 6, 0, 1, 4, 6. Work out the summary by hand FIRST,
+  then check it with your program. Did you match the computer?
+- Why does total_runs = 0 go BEFORE the for loop?
+- Can you also count the singles (1 run) and show the percentage of
+  dot balls? (Hint: dot balls × 100 // 6)

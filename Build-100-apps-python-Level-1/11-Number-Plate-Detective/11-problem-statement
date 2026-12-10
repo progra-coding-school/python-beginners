@@ -1,0 +1,41 @@
+Problem Statement: Number Plate Detective 🚗
+
+1. The family is on a long car trip to Madurai. Aarav and Diya are getting
+ bored. Appa invents a game: "Look at the 4-digit number on the car in
+ front of us. Add up its digits. If the sum is EVEN, Aarav gets a point.
+ If it is ODD, Diya gets a point."
+
+2. Diya adds the digits too slowly, and Aarav keeps making mistakes.
+ Amma says, "Why not write a program to be the referee?"
+
+3. Create a Python program that asks for the number on the number plate.
+ Convert it into an integer using int() and display it.
+
+4. If the number is 0 or less: "Invalid number! Please enter a number
+ more than 0."
+
+5. Otherwise, take the number apart one digit at a time, using a while loop:
+   - number % 10  gives the LAST digit:      4725 % 10  = 5
+   - number // 10 removes the last digit:    4725 // 10 = 472
+   Keep going until no digits are left (the number becomes 0).
+
+6. Inside the loop:
+   - Count the digits.
+   - Add each digit to the sum.
+   - Build the reversed number: reversed = reversed × 10 + last digit
+
+7. Display a Detective Report:
+   - Number of digits, sum of digits and the reversed number.
+   - If the number is the same as its reverse (like 1221):
+     "MIRROR NUMBER! It reads the same both ways!"
+   - If the sum is even: "The sum is EVEN. Point to Aarav!"
+   - Otherwise:          "The sum is ODD. Point to Diya!"
+
+Your challenge: Build your own Number Plate Detective using Python! 🔍🚀
+
+Think about it:
+- Trace the loop by hand for 4725. Write down remaining, last digit, sum
+  and reversed for each round. How many rounds are there?
+- Try 1200. The reversed number shows as 21, not 0021. Why?
+- This program uses % 10 for digits and % 2 for even/odd. How many
+  different jobs has % done for us so far?

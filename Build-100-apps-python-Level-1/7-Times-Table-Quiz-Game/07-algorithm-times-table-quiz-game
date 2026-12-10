@@ -1,0 +1,28 @@
+## Algorithm – Times Table Quiz Game
+
+1. Start.
+2. Bring in the random module.
+3. Display the title "Times Table Quiz Game".
+4. Get the player's name.
+5. Get the table to practise. Convert it into an integer.
+6. Set score = 0.
+7. Repeat the following 10 times (question 1 to question 10):
+   - Pick a random number from 1 to 10.
+   - Correct answer = table × random number.
+   - Ask the question "What is table x number ?" and get the answer.
+     Convert it into an integer.
+   - If the answer is the same as the correct answer:
+     - Display "Correct! Well done!"
+     - Add 1 to the score.
+   - Otherwise:
+     - Display "Oops!" and the correct answer.
+8. Display the player's name and the score out of 10.
+9. If the score is 10:
+   - Display the badge "TABLES CHAMPION".
+10. Otherwise, if the score is 7 or more:
+    - Display the badge "GOOD TRY".
+11. Otherwise:
+    - Display the badge "KEEP PRACTISING".
+12. Stop.
+
+**Note for students:** The `for` loop repeats the question 10 times, so we write the question code only ONCE. `random.randint(1,10)` picks a different number each time, so every game is different. The variable `score` remembers how many answers were correct.

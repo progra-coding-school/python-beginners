@@ -1,0 +1,30 @@
+## Algorithm – Treasure Hunt Game (Hot and Cold Hints)
+
+1. Start.
+2. Bring in the random module.
+3. Define the functions:
+   - draw_map(garden): display the column numbers, then each row number followed by the 5 boxes in that row.
+   - distance(row1, column1, row2, column2): give back the number of steps between two boxes = (difference in rows) + (difference in columns), always counted as positive using abs().
+   - hint(steps): give back "VERY HOT!" for 1 step, "Hot!" for 2 steps, "Warm." for 3 or 4 steps, and "Cold." for anything more.
+4. Display the title and the rules.
+5. Make the garden: a list of 5 rows, each row a list of 5 "?" boxes.
+6. Pick a random row (0 to 4) and a random column (0 to 4) for the treasure.
+7. Set tries_left = 6 and found = False.
+8. Repeat while tries_left is more than 0 AND the treasure is not found:
+   - Draw the map. Display the tries left.
+   - Get the row and column to dig.
+   - If either is not from "1" to "5": display "Invalid!"
+   - Otherwise:
+     - Convert them into integers and subtract 1.
+     - If that box was already dug: display "You already dug there!"
+     - Otherwise:
+       - Take away 1 try.
+       - Steps = distance from the dig spot to the treasure.
+       - If steps is 0: found = True, and mark the box "T".
+       - Otherwise: mark the box "x" and display "Nothing here." with the hint for those steps.
+9. Mark the treasure box "T" and draw the final map.
+10. If found is True: display "YOU FOUND THE TREASURE!"
+11. Otherwise: display "Out of tries!" and where the treasure was.
+12. Stop.
+
+**Note for students:** In Tic-Tac-Toe, we wrote the board-drawing code TWICE. Here it is written ONCE, inside the function `draw_map()`, and called whenever we need it. `abs()` gives the distance without a minus sign: abs(2 − 5) = 3. Invalid moves and repeated digs do NOT use up a try.

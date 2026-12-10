@@ -1,0 +1,27 @@
+## Algorithm – Menu-Driven Shape Calculator
+
+1. Start.
+2. Display the title "Shape Calculator".
+3. Set choice to empty.
+4. Repeat the following steps as long as the choice is NOT "4":
+   - Display the menu: 1. Square, 2. Rectangle, 3. Triangle, 4. Exit.
+   - Get the user's choice.
+   - If the choice is "1":
+     - Get the side. Convert it into an integer.
+     - Area = side × side. Perimeter = 4 × side.
+     - Display the area and perimeter.
+   - Otherwise, if the choice is "2":
+     - Get the length and breadth. Convert them into integers.
+     - Area = length × breadth. Perimeter = 2 × (length + breadth).
+     - Display the area and perimeter.
+   - Otherwise, if the choice is "3":
+     - Get the three sides. Convert them into integers.
+     - Perimeter = side 1 + side 2 + side 3.
+     - Display the perimeter.
+   - Otherwise, if the choice is "4":
+     - Display "Thank you ... Bye!"
+   - Otherwise:
+     - Display "Invalid choice!"
+5. Stop.
+
+**Note for students:** The `while` loop keeps showing the menu again and again, until the user chooses 4. We compare the choice as text ("1", "2" ...) and do NOT convert it with int(), so the program does not crash if the user types a letter by mistake.

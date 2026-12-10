@@ -1,0 +1,25 @@
+## Algorithm – Monsoon Rainfall Bar Chart
+
+1. Start.
+2. Display the title "Monsoon Rainfall Chart".
+3. Get the name of the city.
+4. Make a list of the 6 monsoon months (June to November) and an empty rainfall list.
+5. For each month:
+   - Get the rainfall in cm. Convert it into an integer.
+   - If it is less than 0: display a message and set it to 0.
+   - Add it to the rainfall list.
+6. Calculate:
+   - Total = sum of the rainfall list.
+   - Average = total // number of months.
+   - Wettest = the biggest rainfall (max). Driest = the smallest rainfall (min).
+   - Find the month name for the wettest and driest, using the position (index) of the value in the list.
+7. Display the bar chart: for each month, display the month name, a bar of "#" (one # for each cm) and the number.
+8. Count how many months had more rain than the average.
+9. Display the total, average, wettest month, driest month and months above average.
+10. If the wettest month is October or November:
+    - Display that the city gets most of its rain from the NORTH-EAST monsoon.
+11. Otherwise, if the wettest month is June, July, August or September:
+    - Display that the city gets most of its rain from the SOUTH-WEST monsoon.
+12. Stop.
+
+**Note for students:** In the Screen Time Tracker, we found the highest value with our OWN loop. Python has ready-made tools that do the same job: `sum()`, `max()` and `min()`. `.index(value)` tells us WHERE a value is in the list. `"#" * 5` draws a bar of 5 #'s, and `.ljust(10)` adds spaces so all the bars start in a straight line.

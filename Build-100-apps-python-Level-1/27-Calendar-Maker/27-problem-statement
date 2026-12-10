@@ -1,0 +1,53 @@
+Problem Statement: Calendar Maker 🗓️
+
+1. Diya is in charge of the class notice board this month. Meena ma'am
+ asks her to put up a calendar and mark the date of the Annual Day.
+
+2. Diya tries to draw the calendar with a ruler. The dates don't line up,
+ she forgets that the month has 31 days, and the Sundays end up on
+ Saturdays! "Let's make the computer draw it!"
+
+3. Make two lists:
+   - The 12 month names: "January" ... "December"
+   - The days in each month: 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31
+
+4. Create a Python program that asks for:
+   - The month number (1 to 12)
+   - The year
+   - Which day of the week the 1st falls on (1 = Monday ... 7 = Sunday).
+     Look it up on a real calendar!
+   - A special date to mark with * (or 0 for none)
+ Convert them all into integers, and check they are valid.
+
+5. Find the number of days in the month from the list. If it is February
+ in a LEAP year, it has 29 days. (Use the rule from your Leap Year
+ Checker!)
+
+6. Draw the calendar, like this:
+           March 2026
+     Mo  Tu  We  Th  Fr  Sa  Su
+                              1
+      2   3   4   5   6   7   8
+      9  10  11  12  13  14  15
+     ...
+   - Print empty spaces for the days before the 1st.
+   - Use print(..., end="") to stay on the same line.
+   - Use str(day).rjust(3) so all the dates line up.
+   - Add a * after the special date.
+   - When (start day − 1 + day) % 7 is 0, the day is a Sunday: start a
+     new line, and count the Sunday.
+
+7. Display the number of days and the number of Sundays. If the special
+ date is not in the month (like 31 in April): "Your special date ___
+ is not in this month!"
+
+Your challenge: Build your own Calendar Maker using Python! 📅🚀
+
+Think about it:
+- Check your program against a real calendar for this month. Does it
+  match?
+- If a month has 31 days and starts on a Friday, how many Fridays does it
+  have? Use your program to check.
+- How many times have we used % in these programs? List all its jobs!
+- Can you also count the Saturdays, and show the number of school days
+  (Monday to Friday)?

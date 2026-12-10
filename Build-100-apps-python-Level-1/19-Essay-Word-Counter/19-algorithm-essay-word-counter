@@ -1,0 +1,28 @@
+## Algorithm – Essay Word Counter
+
+1. Start.
+2. Display the title "Essay Word Counter".
+3. Get the essay from the user.
+4. Get the target number of words. Convert it into an integer.
+5. Split the essay into a list of words. Number of words = length of the list.
+6. If the number of words is 0:
+   - Display "You did not type anything!"
+7. Otherwise:
+   - Number of sentences = count of "." + count of "!" + count of "?" in the essay.
+   - Set longest_word = empty and letters = 0.
+   - For each word in the list:
+     - Remove . , ! ? from the start and end of the word.
+     - Add the length of the word to letters.
+     - If this word is longer than longest_word, it becomes the new longest_word.
+   - Display the Essay Report: words, sentences, letters, the longest word, and the average word length (letters // words).
+   - If the number of words is equal to or more than the target:
+     - Display "Target reached!" and how many extra words were written.
+   - Otherwise:
+     - Display "Keep writing!" and how many more words are needed.
+   - Get a word to search for, and change it to small letters.
+   - Set times = 0. For each word in the list:
+     - If the word (in small letters, without . , ! ?) is the same as the search word, add 1 to times.
+   - Display how many times the word appears.
+8. Stop.
+
+**Note for students:** `.split()` breaks a sentence into a LIST of words wherever there is a space. `.count(".")` counts how many full stops are in the text. `.strip(".,!?")` removes punctuation from the start and end of a word, so "tree." and "tree" are counted as the same word.

@@ -1,0 +1,24 @@
+## Algorithm – Rangoli Pattern Maker
+
+1. Start.
+2. Display the title "Rangoli Pattern Maker".
+3. Get the size from the user. Convert it into an integer.
+4. Get the symbol to draw with.
+5. If the size is less than 1 or more than 10:
+   - Display "Invalid size!"
+6. Otherwise:
+   - Pattern 1 (Triangle): For each row from 1 to size:
+     - Start with an empty line.
+     - For each column from 1 to the row number:
+       - Add the symbol and a space to the line.
+     - Display the line.
+   - Pattern 2 (Pyramid): For each row from 1 to size:
+     - Display (size − row) spaces, followed by the symbol repeated row times.
+   - Pattern 3 (Diamond):
+     - Draw the pyramid (rows 1 to size).
+     - Then, for each row from size − 1 down to 1:
+       - Display (size − row) spaces, followed by the symbol repeated row times.
+   - Display "Happy Pongal! Your rangoli is ready!"
+7. Stop.
+
+**Note for students:** Pattern 1 uses a loop INSIDE a loop (a nested loop): the outer loop counts the rows, the inner loop draws each symbol in a row. Patterns 2 and 3 use a shortcut: `" " * 3` makes 3 spaces, and `"* " * 4` makes 4 stars. `range(size-1,0,-1)` counts DOWN.

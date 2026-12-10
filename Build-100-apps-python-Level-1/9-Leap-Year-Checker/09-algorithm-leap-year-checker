@@ -1,0 +1,15 @@
+## Algorithm – Check Whether a Year is a Leap Year
+
+1. Start.
+2. Display the title "Leap Year Checker".
+3. Get a year from the user. Convert it into an integer.
+4. Display the year.
+5. If the year is 0 or less:
+   - Display "Invalid year!"
+6. Otherwise, if (the year is divisible by 4 AND NOT divisible by 100) OR the year is divisible by 400:
+   - Display that it is a leap year and February has 29 days.
+7. Otherwise:
+   - Display that it is NOT a leap year and February has 28 days.
+8. Stop.
+
+**Note for students:** "Divisible by 4" means `year % 4 == 0` (nothing left over). This program joins conditions with `and` and `or`. The brackets ( ) tell the computer which conditions to check together first.

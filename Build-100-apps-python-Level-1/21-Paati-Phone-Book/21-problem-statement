@@ -1,0 +1,47 @@
+Problem Statement: Paati's Phone Book 📞
+
+1. Paati keeps everyone's phone numbers in a small, old notebook. The pages
+ are torn, some numbers are crossed out, and she can't read the small
+ writing without her glasses.
+
+2. Yesterday, Paati wanted to call Aarav, but it took her 10 minutes to
+ find his number! Diya says, "Paati, I'll make you a phone book on the
+ computer. Just type the name, and the number will appear!"
+
+3. In a list, we have to search item by item. A DICTIONARY is better for
+ a phone book: it stores PAIRS of name → number.
+   contacts = {"Amma": "9876500001", "Appa": "9876500002"}
+   contacts["Amma"] gives "9876500001" straight away!
+
+4. Create a menu-driven Python program. Start the phone book with a few
+ contacts (use made-up numbers). Show this menu, using a while loop so it
+ keeps coming back until the user chooses 5:
+     1. Find a number
+     2. Add a new contact
+     3. Delete a contact
+     4. Show all contacts
+     5. Exit
+
+5. Use .title() on every name, so "aarav", "AARAV" and "Aarav" are the same.
+
+6. For each choice:
+   - Find:   Show "___'s number is ___", or "Sorry, ___ is not in the
+             phone book."
+   - Add:    Check the name is not empty, and the number has EXACTLY 10
+             digits (use len() and .isdigit()). If the name is already in
+             the phone book, UPDATE the number. Otherwise add it.
+   - Delete: Remove the contact using del, if the name is in the phone book.
+   - Show:   Show every contact in A to Z order using sorted(), and the
+             total number of contacts.
+   - Exit:   "Bye, Paati! Call us soon!"
+   - Any other choice: "Invalid choice! Please enter 1, 2, 3, 4 or 5."
+
+Your challenge: Build a Phone Book for your own grandparents using Python! 👵🚀
+
+Think about it:
+- In the Grocery List, we used a list. Why is a dictionary better for a
+  phone book?
+- Why do we store the phone number as text ("9876500001") and not as a
+  number? (Hint: what happens to a number that starts with 0?)
+- Can two contacts have the same name in a dictionary? What happens if
+  you add "Amma" again with a new number?

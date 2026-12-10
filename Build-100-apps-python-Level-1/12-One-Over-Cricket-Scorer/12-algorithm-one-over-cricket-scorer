@@ -1,0 +1,31 @@
+## Algorithm – Score One Over of Cricket
+
+1. Start.
+2. Display the title "One Over Cricket Scorer".
+3. Get the batsman's name and the bowler's name.
+4. Set total_runs = 0, fours = 0, sixes = 0 and dot_balls = 0.
+5. Repeat for ball 1 to ball 6:
+   - Get the runs scored on this ball. Convert it into an integer.
+   - If the runs are less than 0 or more than 6:
+     - Display "Invalid runs!" and set runs = 0.
+   - Add the runs to total_runs.
+   - If the runs are 0:
+     - Add 1 to dot_balls. Display "Dot ball!"
+   - Otherwise, if the runs are 4:
+     - Add 1 to fours. Display "FOUR!"
+   - Otherwise, if the runs are 6:
+     - Add 1 to sixes. Display "SIX!"
+   - Otherwise:
+     - Display the runs taken.
+   - Display the score after this ball.
+6. Display the Over Summary: batsman, bowler, total runs, fours, sixes,
+   dot balls, and runs from boundaries (fours × 4 + sixes × 6).
+7. If the total runs are 0:
+   - Display "MAIDEN OVER!"
+8. Otherwise, if the total runs are 15 or more:
+   - Display "BIG OVER!"
+9. Otherwise:
+   - Display "A good, steady over."
+10. Stop.
+
+**Note for students:** This program uses FOUR counters inside one `for` loop. Every counter starts at 0 BEFORE the loop, and grows by 1 (or by the runs) INSIDE the loop. `or` is used to catch any runs that are less than 0 or more than 6.

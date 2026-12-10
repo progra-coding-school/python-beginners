@@ -1,0 +1,46 @@
+Problem Statement: Weekly Screen Time Tracker 📱
+
+1. Amma is worried. "Aarav, you are ALWAYS watching TV or playing games on
+ the mobile!" Aarav says, "No Amma, only a little bit!"
+
+2. Appa says, "Let's not argue. Let's MEASURE it. For one week, write down
+ how many minutes you spend on screens every day."
+
+3. At the end of the week, Aarav has seven numbers. Now he wants a program
+ to tell him the truth!
+
+4. Create a Python program that asks for the user's name.
+
+5. Make a list of the 7 days: ["Monday", "Tuesday", ... , "Sunday"]
+ and an empty list for the minutes: minutes = []
+
+6. Use a for loop to ask for the screen time on each day (in minutes).
+ Convert it into an integer. If it is less than 0: "Screen time cannot
+ be less than 0. Counting it as 0." Add it to the list using .append().
+
+7. Calculate:
+   - Total minutes for the week.
+   - Average per day = total // 7
+   - The total in hours and minutes: hours = total // 60,
+     minutes left = total % 60
+   - The day with the MOST screen time and the day with the LEAST.
+     (Start by guessing the first day, then check if any day beats it.)
+
+8. Display a Screen Time Report with every day's minutes, the total, the
+ average, and the most and least days.
+
+9. Give advice based on the average:
+   - 60 minutes or less:    "Great job! Your screen time is healthy."
+   - 61 to 120 minutes:     "Try to cut down a little. Read a book or
+                             play outside!"
+   - More than 120 minutes: "Too much screen time! Time to go out and play!"
+
+Your challenge: Build your own Screen Time Tracker using Python! ⏱️🚀
+
+Think about it:
+- days[0] is "Monday". What is days[6]? What happens if you ask for
+  days[7]?
+- Why do we start highest with the first day's minutes, and not with 0?
+  What would go wrong for lowest if we started it at 0?
+- If two days have the same highest time, which day does the program
+  show? Why?

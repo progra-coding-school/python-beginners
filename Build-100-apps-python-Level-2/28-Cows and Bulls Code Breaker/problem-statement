@@ -1,0 +1,44 @@
+Problem Statement: Cows and Bulls – Code Breaker 🐄🐂
+
+1. Aarav has locked his treasure box with a secret 3-digit code.
+ Diya wants to open it, but Aarav will only give clues!
+
+2. The clue rules are:
+   - BULL 🐂 : a digit that is correct AND in the correct place.
+   - COW  🐄 : a digit that is in the code, but in the WRONG place.
+
+   Example: Secret code = 427
+     Guess 724 → 1 Bull (2), 2 Cows (7 and 4)
+     Guess 481 → 1 Bull (4), 0 Cows
+     Guess 427 → 3 Bulls → Box opened!
+
+3. Create a Python program where the COMPUTER makes the secret code:
+   - 3 digits, all DIFFERENT (use random.sample()).
+   - The code is a string, so "042" is allowed.
+
+4. The player gets 10 attempts. For each guess:
+   - Type Q to give up.
+   - The guess must be exactly 3 characters, all digits, and all different.
+     Otherwise show the problem and ask again. (A wrong format does NOT use up an attempt.)
+   - Count the bulls and cows using a loop over the 3 positions.
+   - Save "guess → bulls, cows" in a history list and display it.
+
+5. The game ends when:
+   - 3 Bulls → "CODE CRACKED!"
+   - 10 attempts are used → "Out of attempts!" and reveal the code.
+   - The player types Q → "You gave up!" and reveal the code.
+
+6. Give the player a rank (only if the code is cracked):
+   - 1 to 3 attempts:  "Genius Codebreaker!"
+   - 4 to 6 attempts:  "Sharp Detective!"
+   - 7 to 10 attempts: "Codebreaker!"
+
+7. Display a Game Report: name, secret code, result, attempts used, rank,
+ and the full guess history.
+
+Your challenge: Build your own Code Breaker using Python! 🔐🚀
+
+Think about it:
+- If a guess gets "0 Bulls, 0 Cows", what does that tell you? Is that a bad guess?
+- Why must all 3 digits be different? What would go wrong with a code like 112?
+- How many different secret codes are possible? (Hint: 10 × 9 × 8)

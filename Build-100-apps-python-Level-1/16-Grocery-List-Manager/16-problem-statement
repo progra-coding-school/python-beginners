@@ -1,0 +1,47 @@
+Problem Statement: Amma's Grocery List Manager 🛒
+
+1. Every Sunday, Amma writes a grocery list on a small piece of paper:
+ rice, dal, milk, tomatoes, onions ... During the week, she keeps adding
+ and crossing out items.
+
+2. By Saturday, the paper is full of scribbles. Some items are written
+ twice. Last week, Appa came home WITHOUT the milk because he couldn't
+ read it!
+
+3. Diya says, "Amma, let me make you a grocery list on the computer!"
+
+4. Create a menu-driven Python program with this menu:
+     1. Add an item
+     2. Remove an item
+     3. Show the list
+     4. Check if an item is on the list
+     5. Exit
+ Use a while loop so the menu keeps coming back until the user chooses 5.
+
+5. Store the items in a LIST. Start with an empty list: grocery_list = []
+
+6. Change every item to small letters using .lower(), so "Milk" and
+ "milk" are the same item.
+
+7. For each choice:
+   - Add:    If nothing was typed: "You did not type anything!"
+             If it is already in the list: "___ is already on the list."
+             Otherwise add it with .append(), and show how many items
+             are on the list using len().
+   - Remove: If it is in the list, take it out with .remove().
+             Otherwise: "___ is not on the list."
+   - Show:   If the list is empty: "The list is empty. Add some items first!"
+             Otherwise show each item with a number (1. rice, 2. dal ...)
+             using a for loop, and the total number of items.
+   - Check:  "Yes! ___ is on the list." or "No, ___ is not on the list."
+   - Exit:   "Happy shopping, Amma! Bye!"
+   - Any other choice: "Invalid choice! Please enter 1, 2, 3, 4 or 5."
+
+Your challenge: Build your own Grocery List Manager using Python! 🥕🚀
+
+Think about it:
+- Without a list, how many variables would you need for 20 grocery items?
+- Remove the "already on the list" check, and add "milk" twice. Then
+  remove "milk" once. Is milk still on the list? Why?
+- Can you add a 6th option: "Clear the whole list"?
+  (Hint: grocery_list = [] or grocery_list.clear())

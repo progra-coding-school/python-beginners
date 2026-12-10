@@ -1,0 +1,40 @@
+Problem Statement: Shape Calculator 📐
+
+1. Kabir's school is making a new garden. Meena ma'am asks the Grade 4
+ class to help plan it.
+
+2. The garden has flower beds of different shapes: squares, rectangles and
+ triangles. For each flower bed, ma'am needs to know:
+   - AREA: how much space is inside (to buy the right amount of grass)
+   - PERIMETER: the length all the way around (to buy the right length
+     of fence)
+
+3. Kabir says, "There are so many flower beds! Let's build ONE program
+ that can calculate any shape, again and again."
+
+4. Create a menu-driven Python program. Show this menu:
+     1. Square    (area and perimeter)
+     2. Rectangle (area and perimeter)
+     3. Triangle  (perimeter)
+     4. Exit
+
+5. Use a while loop so the menu keeps coming back until the user
+ chooses 4.
+
+6. For each choice, ask for the measurements (in cm), convert them into
+ integers and calculate:
+   - Square:    Area = side × side,          Perimeter = 4 × side
+   - Rectangle: Area = length × breadth,     Perimeter = 2 × (length + breadth)
+   - Triangle:  Perimeter = side 1 + side 2 + side 3
+
+7. Choice 4: "Thank you for using the Shape Calculator. Bye!"
+ Any other choice: "Invalid choice! Please enter 1, 2, 3 or 4."
+
+Your challenge: Build your own Shape Calculator using Python! 🌻🚀
+
+Think about it:
+- What is the difference between a for loop (Times Table Quiz) and a
+  while loop (this program)? When do we know how many times to repeat?
+- Type "a" as your choice. Why doesn't the program crash? What would
+  happen if we wrote choice=int(choice)?
+- Can you add a 5th option: Circle? (Hint: perimeter = 2 × 3.14 × radius)

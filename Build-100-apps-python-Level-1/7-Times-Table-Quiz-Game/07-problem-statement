@@ -1,0 +1,36 @@
+Problem Statement: Times Table Quiz Game ✖️
+
+1. Diya has a tables test tomorrow. Every evening, Paati sits with her and
+ asks, "What is 7 x 8? What is 7 x 6?"
+
+2. But today Paati is busy making dinner. Diya says, "I will make the
+ computer ask me the questions instead!"
+
+3. Create a Python program that asks for the player's name and which
+ table they want to practise. Convert the table into an integer.
+
+4. Start the score at 0.
+
+5. Ask 10 questions using a for loop. For each question:
+   - Pick a random number from 1 to 10 using random.randint(1,10).
+     (Remember to write "import random" at the top of the program!)
+   - Correct answer = table × random number.
+   - Ask: "Q1. What is 7 x 8 ? : " and get the answer as an integer.
+   - If the answer is correct: "Correct! Well done!" and add 1 to the score.
+   - Otherwise: "Oops! The correct answer is ___"
+
+6. After 10 questions, display the name and the score out of 10.
+
+7. Give a badge:
+   - Score 10:        "TABLES CHAMPION! A perfect score!"
+   - Score 7 to 9:    "GOOD TRY! Just a little more practice."
+   - Score below 7:   "KEEP PRACTISING! You can do it!"
+
+Your challenge: Build your own Times Table Quiz Game using Python! 🎮🚀
+
+Think about it:
+- Without a for loop, how many lines would you need to ask 10 questions?
+  How about 100 questions?
+- Why must score = 0 be written BEFORE the loop and not inside it?
+  Move it inside the loop and see what happens to the score!
+- Can you make the game harder by picking random numbers from 1 to 20?

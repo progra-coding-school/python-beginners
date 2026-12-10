@@ -1,0 +1,45 @@
+Problem Statement: GK Quiz Champ 🧠
+
+1. Every Friday, Diya's class teacher conducts a GK quiz. She writes the
+ questions on the board and checks every answer by hand. It takes a lot of time!
+
+2. Aarav says: "Let's make the COMPUTER the quiz master! It can ask the
+ questions, check the answers and keep the score."
+
+3. Store 5 questions in a LIST. Each question is a DICTIONARY with:
+   - "question" : the question text
+   - "options"  : a list of 4 options (shown as A, B, C, D)
+   - "answer"   : the correct letter
+   - "hint"     : a small clue
+
+4. Shuffle the questions (random.shuffle()) so the order is different every game.
+
+5. For each question, the player can type:
+   - A, B, C or D  → to answer
+   - H → HINT lifeline: shows the clue, then asks the same question again
+   - S → SKIP lifeline: skips the question (0 points)
+   - Each lifeline can be used only ONCE in the whole game.
+   - Anything else → "Please type A, B, C or D." and ask again (use a while loop).
+
+6. Scoring:
+   - Correct answer: +10 points
+   - Wrong answer:   0 points, and show the correct answer
+   - STREAK BONUS: every 3 correct answers in a row gives +5 extra points!
+     (A wrong answer or a skip breaks the streak.)
+
+7. At the end, find the player's title (percentage = correct ÷ 5 × 100):
+   - All correct:          "QUIZ CHAMP!"
+   - 60% or more:          "Smart Thinker!"
+   - 40% or more:          "Good Try!"
+   - Otherwise:            "Keep Learning!"
+
+8. Display a Quiz Report: name, score, correct / wrong / skipped counts,
+ percentage, title, lifelines used, and a "Learn from your mistakes" list
+ showing each question answered wrongly with its correct answer.
+
+Your challenge: Build your own Quiz Champ using Python! 🏆🚀
+
+Think about it:
+- Why is a list of dictionaries better than 5 separate sets of variables?
+- To add 10 more questions, which part of the program do you need to change?
+- What is the highest score possible with 5 questions? (Hint: think about the streak!)

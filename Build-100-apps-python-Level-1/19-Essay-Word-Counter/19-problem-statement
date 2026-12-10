@@ -1,0 +1,42 @@
+Problem Statement: Essay Word Counter 📝
+
+1. Meena ma'am gives Diya's class homework: "Write an essay of 50 words
+ on 'My Favourite Festival'."
+
+2. Diya writes her essay and starts counting the words with her pencil:
+ 1, 2, 3 ... 37, 38 ... she loses count and has to start again!
+
+3. Create a Python program that asks for the essay (typed in one line)
+ and the number of words the teacher asked for (the target). Convert
+ the target into an integer.
+
+4. Use .split() to break the essay into a LIST of words. The number of
+ words is len(words).
+
+5. If there are no words: "You did not type anything! Please write your
+ essay first."
+
+6. Otherwise, find:
+   - Number of sentences: count the . ! and ? marks using .count()
+   - Number of letters and the LONGEST word, using a for loop.
+     Use .strip(".,!?") to remove punctuation from each word first.
+   - Average word length = letters // words
+
+7. Display an Essay Report, and check the target:
+   - Target reached: "Target reached! You wrote ___ words more than ___.
+     Well done!"
+   - Otherwise:      "Keep writing! You need ___ more words to reach ___."
+
+8. Finally, ask for one word and count how many times it appears in the
+ essay. Ignore capital letters and punctuation, so "Diwali", "diwali"
+ and "Diwali." all count.
+
+Your challenge: Build your own Essay Word Counter using Python! ✍️🚀
+
+Think about it:
+- Type "I  love   Diwali" with extra spaces. Does .split() still find
+  3 words? Why is that useful?
+- Why don't we just count the spaces to find the number of words, like
+  we did in Name Magic?
+- An essay says "Mr. Sharma came home." How many sentences does the
+  program count? Is that correct? Can a computer always be right?

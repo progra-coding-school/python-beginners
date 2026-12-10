@@ -1,0 +1,25 @@
+## Algorithm – Two-Player Dice Race Game
+
+1. Start.
+2. Bring in the random module.
+3. Display the title and the rules: first to square 30 wins; a 6 gives 2 bonus squares.
+4. Get the names of player 1 and player 2.
+5. Set position1 = 0, position2 = 0 and winner = empty.
+6. Repeat while there is no winner:
+   - Ask player 1 to press Enter.
+   - Roll the dice: a random number from 1 to 6. Display it.
+   - Add the dice to position1.
+   - If the dice is 6:
+     - Display "Bonus jump!" and add 2 more to position1.
+   - Display player 1's square.
+   - If position1 is 30 or more:
+     - winner = player 1.
+   - Otherwise:
+     - Do the same steps for player 2 (Enter, roll, add, bonus, display).
+     - If position2 is 30 or more:
+       - winner = player 2.
+   - Display the score board.
+7. Display "GAME OVER" and the name of the winner.
+8. Stop.
+
+**Note for students:** The `while` loop keeps the game going until the `winner` variable is no longer empty. Player 2 only rolls if player 1 has NOT already won, which is why player 2's turn is inside the `else`.

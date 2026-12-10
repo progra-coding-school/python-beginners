@@ -1,0 +1,29 @@
+## Algorithm – Two-Player Tic-Tac-Toe
+
+1. Start.
+2. Display the title "Tic-Tac-Toe".
+3. Get the names of player X and player O.
+4. Create the board: a list of 3 rows, each row a list of 3 empty boxes (" ").
+5. Set current_symbol = "X", current_name = player X, moves = 0 and winner = empty.
+6. Repeat while there is no winner AND moves are less than 9:
+   - Display the board with row and column numbers.
+   - Display whose turn it is.
+   - Get the row and the column.
+   - If the row or column is not "1", "2" or "3":
+     - Display "Invalid!"
+   - Otherwise:
+     - Convert the row and column into integers and subtract 1 (because list positions start at 0).
+     - If that box is not empty:
+       - Display "That box is already taken!"
+     - Otherwise:
+       - Put the current symbol in the box. Add 1 to moves.
+       - Check for a win: for each row, each column, and both diagonals, if all three boxes have the current symbol, the winner is the current player.
+       - Switch players: X becomes O, or O becomes X.
+7. Display the final board.
+8. If there is a winner:
+   - Display "___ WINS!"
+9. Otherwise:
+   - Display "It's a DRAW!"
+10. Stop.
+
+**Note for students:** The board is a list of lists (a 2D list): `board[0][2]` means row 0, column 2 (the top-right box). There are only 8 ways to win: 3 rows, 3 columns and 2 diagonals. If all 9 boxes are filled and no one has won, it is a draw. A player only loses their turn after a CORRECT move, so a mistake gives them another try.

@@ -1,0 +1,50 @@
+Problem Statement: Tic-Tac-Toe ❌⭕
+
+1. Aarav and Diya love playing Tic-Tac-Toe in the back of their notebooks.
+ But Amma is not happy: "Your notebooks are full of X's and O's!"
+
+2. Also, they keep arguing: "That was MY box!" "No, I drew there first!"
+ Diya says, "Let's play on the computer. It will draw the board, check
+ the moves AND find the winner!"
+
+3. Create a Python program that asks for the names of player X and
+ player O.
+
+4. Make the board as a LIST OF LISTS (3 rows, 3 boxes in each row), all
+ starting empty:
+   board = [[" "," "," "],
+            [" "," "," "],
+            [" "," "," "]]
+ board[0][2] is row 0, column 2: the top-right box.
+
+5. Use a while loop that keeps going as long as there is no winner AND
+ fewer than 9 moves have been played. In each turn:
+   - Display the board with row and column numbers, like this:
+         1   2   3
+     1   X | O |
+        ---+---+---
+     2     | X |
+        ---+---+---
+     3     |   | O
+   - Ask the current player for a row and a column (1 to 3).
+   - If either is not 1, 2 or 3: "Invalid! Row and column must be 1, 2
+     or 3. Try again."
+   - Subtract 1 from each (list positions start at 0!).
+   - If the box is already taken: "That box is already taken! Try again."
+   - Otherwise, put the player's symbol in the box and count the move.
+   - Check all 8 ways to win (3 rows, 3 columns, 2 diagonals).
+   - Switch to the other player.
+
+6. When the game ends, display the final board and:
+   - "*** ___ WINS! ***", or
+   - "*** It's a DRAW! Well played, both of you! ***"
+
+Your challenge: Build your own Tic-Tac-Toe game using Python! 🎮🚀
+
+Think about it:
+- Why do we subtract 1 from the row and column the player types?
+- What is the LEAST number of moves needed for someone to win? So when do
+  we really need to start checking for a winner?
+- The board-drawing code is written twice (inside and after the loop).
+  Is there a way to avoid writing it twice? (You will learn this soon!)
+- Play 5 games. Does the player who goes first win more often?

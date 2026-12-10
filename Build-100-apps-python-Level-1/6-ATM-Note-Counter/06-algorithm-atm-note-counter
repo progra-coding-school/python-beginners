@@ -1,0 +1,22 @@
+## Algorithm – Count the Fewest Notes for an ATM Withdrawal
+
+1. Start.
+2. Display the title "ATM Note Counter".
+3. Get the amount from the user. Convert it into an integer.
+4. If the amount is 0 or less:
+   - Display "Invalid amount!"
+5. Otherwise, if the amount is not a multiple of 10 (amount % 10 is not 0):
+   - Display "This ATM only gives amounts in multiples of 10."
+6. Otherwise:
+   - Set remaining = amount.
+   - Rs. 500 notes = remaining // 500. Then remaining = remaining % 500.
+   - Rs. 200 notes = remaining // 200. Then remaining = remaining % 200.
+   - Rs. 100 notes = remaining // 100. Then remaining = remaining % 100.
+   - Rs. 50 notes  = remaining // 50.  Then remaining = remaining % 50.
+   - Rs. 20 notes  = remaining // 20.  Then remaining = remaining % 20.
+   - Rs. 10 notes  = remaining // 10.  Then remaining = remaining % 10.
+   - Total notes = add up all the notes.
+   - Display the number of each note and the total number of notes.
+7. Stop.
+
+**Note for students:** We always start with the BIGGEST note, so the ATM gives the fewest notes. After each note, `%` tells us how much money is still left to pay. We keep the original `amount` safe and use a new variable `remaining` for the working.

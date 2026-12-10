@@ -1,0 +1,29 @@
+## Algorithm – Word Scramble Game
+
+1. Start.
+2. Bring in the random module.
+3. Display the title and the points rules.
+4. Create a dictionary of words, with a hint for each word.
+5. Get the player's name. Set total_score = 0.
+6. Pick 5 different words at random from the dictionary.
+7. Repeat for round 1 to round 5:
+   - Take this round's word.
+   - Break the word into a list of letters, shuffle the letters, and join them back into a scrambled word.
+   - While the scrambled word is the same as the real word, shuffle again.
+   - Display the round number and the scrambled word in capitals.
+   - Set attempts = 0 and solved = False.
+   - Repeat while attempts are less than 3 AND the word is not solved:
+     - Get the player's answer in small letters. Add 1 to attempts.
+     - If the answer is correct:
+       - solved = True. Points = 10 (1st try), 5 (2nd try) or 2 (3rd try).
+       - Add the points to total_score and display them.
+     - Otherwise, if this was the 1st attempt: display the hint.
+     - Otherwise, if this was the 2nd attempt: display the first letter.
+   - If the word was not solved: display the word.
+8. Display the player's name and total score out of 50.
+9. If the score is 40 or more: display "WORD WIZARD!"
+10. Otherwise, if the score is 20 or more: display "WORD EXPLORER!"
+11. Otherwise: display "WORD LEARNER!"
+12. Stop.
+
+**Note for students:** `list("tiger")` gives ["t","i","g","e","r"]. `random.shuffle()` mixes up a list, and `"".join()` glues the letters back into one word. `random.sample(list, 5)` picks 5 DIFFERENT items, so no word comes twice. The `while scrambled==word` loop makes sure the player never gets an "already solved" word.

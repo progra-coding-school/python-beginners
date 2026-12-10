@@ -1,0 +1,38 @@
+Problem Statement: Dice Race Game 🎲
+
+1. It's raining, and Aarav and Diya can't go out to play. They want to
+ play a board game, but they can't find the dice! Only the board is left.
+
+2. Diya says, "The computer can roll a dice for us. And it can keep track
+ of where we are, so nobody can cheat!"
+
+3. The rules of the Dice Race:
+   - Both players start on square 0.
+   - Players take turns to roll a dice (1 to 6) and move forward.
+   - If you roll a 6, you get a BONUS jump of 2 extra squares!
+   - The first player to reach square 30 (or more) WINS.
+
+4. Create a Python program that asks for the names of the two players.
+ Write "import random" at the top of the program.
+
+5. Start both positions at 0, and set winner = "" (empty).
+
+6. Use a while loop that keeps going as long as winner is empty:
+   - Player 1: "press Enter to roll", roll with random.randint(1,6),
+     move forward, add the bonus for a 6, and show the new square.
+   - If player 1 has reached 30, they are the winner.
+   - Otherwise, player 2 takes a turn in the same way, and wins if they
+     reach 30.
+   - Display a score board with both players' squares.
+
+7. When the loop ends: "*** GAME OVER *** ___ reached square 30 first
+ and WINS the Dice Race!"
+
+Your challenge: Build your own Dice Race Game using Python! 🏁🚀
+
+Think about it:
+- Why does player 2's turn go inside the else? What would happen if
+  player 1 reached 30 and player 2 still got a turn?
+- Play the game 5 times. Does player 1 win more often? Is the game fair?
+- Can you add a SNAKE: if a player lands exactly on square 17, they slide
+  back to square 8?
