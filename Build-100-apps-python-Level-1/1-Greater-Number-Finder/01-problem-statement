@@ -1,0 +1,30 @@
+Problem Statement: Greater Number Finder 🔢
+
+1. Aarav and Diya played a cricket match in the street with their friends.
+ Aarav scored some runs, and Diya scored some runs.
+
+2. Both of them shout, "I scored more!" Amma says, "Stop fighting!
+ Let the computer decide who scored more."
+
+3. Create a Python program that asks for two numbers, one at a time.
+ Use input() to get each number from the user.
+
+4. input() always gives us text, not a number. Convert each number into
+ an integer using int(), so the computer can compare them.
+
+5. Display both numbers so the user can check what was entered:
+   - "Number 1: ___"
+   - "Number 2: ___"
+
+6. Compare the two numbers using an if-elif-else statement:
+   - If Number 1 is bigger than Number 2: "Number 1 is greater ___"
+   - If both numbers are the same:        "Both numbers are equal ___"
+   - Otherwise:                           "Number 2 is greater ___"
+
+Your challenge: Build your own Greater Number Finder using Python! 🏏🚀
+
+Think about it:
+- What happens if you forget to use int() and compare "9" and "10" as text?
+  Try it and see which one the computer says is bigger!
+- What if Aarav and Diya both scored 25 runs? Remove the elif part and
+  try again. What does the program say now? Why do we need elif?

@@ -22,6 +22,9 @@ Problem Statement: Birthday Countdown and Age Calculator 🎂
 6. Find the next birthday:
    - Make the birthday for THIS year.
    - If that date has already passed, use NEXT year instead.
+   - Special case: someone born on 29 February! 29 February only comes in a
+     leap year (a year where year % 4 == 0). In other years, there is no
+     29 February, so the birthday is celebrated on 28 February.
 
 7. Calculate:
    - Days until the next birthday = next birthday − today
@@ -43,4 +46,5 @@ Your challenge: Build your own Birthday Countdown using Python! 🎉🚀
 
 Think about it:
 - Why can't we just do "this year − birth year" to find the age?
-- What happens if someone was born on 29 February? (Try it!)
+- Someone born on 29 February 2016 has had only a few "real" birthdays.
+  How many? (Hint: count the leap years since 2016.)

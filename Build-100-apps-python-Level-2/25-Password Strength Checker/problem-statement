@@ -1,0 +1,48 @@
+Problem Statement: Password Strength Checker 🔐
+
+1. Diya just got her first email account for online classes. She sets her
+ password as "diya2014", her name and birth year, so she won't forget it!
+
+2. Her computer teacher warns her: "That's the FIRST thing a hacker would try!
+ A strong password is long, mixes different kinds of characters, and never
+ contains your name."
+
+3. Create a Python program that asks for the user's name and a password, and
+ checks how strong the password is.
+
+   ⚠️ Safety rule: NEVER type your real password into a practice program.
+   Always use made-up passwords for testing!
+
+4. Check these 5 rules (each one is True or False):
+   1. At least 8 characters long         → len(password) >= 8
+   2. Has a CAPITAL letter               → password != password.lower()
+   3. Has a small letter                 → password != password.upper()
+   4. Has a number or symbol             → not password.isalpha()
+   5. Has a special symbol (like @ # $)  → not password.isalnum()
+
+   Think: why does password != password.lower() tell us there is a capital
+   letter? (Hint: what does .lower() change?)
+
+5. Check whether the password contains the user's name (in small letters):
+   name.lower() in password.lower()
+
+6. Calculate the score: start at 0 and add 1 for every rule that is True.
+
+7. Decide the strength:
+   - Contains the name: "WEAK - Never use your name in a password!"
+   - Score is 5:        "VERY STRONG"
+   - Score is 4:        "STRONG"
+   - Score is 3:        "MEDIUM"
+   - Score is 2 or less: "WEAK"
+
+8. Build a list of tips, one for every rule that failed (for example
+ "Use at least 8 characters."), by joining text together with +.
+
+9. Display the result of each rule, the score, the strength and the tips as a
+ Password Report. (Do not print the password itself!)
+
+Your challenge: Build your own Password Strength Checker using Python! 🔐🚀
+
+Think about it:
+- Why is "diya2014" a weak password even though it has letters and numbers?
+- Which is stronger: "Sunflower" or "Sun#fl0wer"? Why?

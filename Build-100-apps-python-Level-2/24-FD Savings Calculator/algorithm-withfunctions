@@ -1,0 +1,64 @@
+FD Savings Calculator – Program 24
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the senior citizen bonus in a constant: SENIOR_BONUS = 0.5.
+
+Step 3: Define a function get_fd_details():
+- Get the depositor's name.
+- Get the depositor's age.
+- Get the principal (amount to deposit).
+- Get the number of years.
+- Get the savings goal.
+- Return the name, age, principal, years and goal.
+
+Step 4: Define a function get_interest_rate(years, age):
+- Check whether years is less than 1: rate is 0.
+- Otherwise, check whether years is greater than or equal to 5: rate is 7.5.
+- Otherwise, check whether years is greater than or equal to 3: rate is 7.0.
+- Otherwise: rate is 6.5.
+- If years is at least 1 AND age is greater than or equal to 60, rate = rate + SENIOR_BONUS.
+- Return the rate.
+
+Step 5: Define a function calculate_interest(principal, rate, years):
+- Calculate the interest ((principal × rate × years) ÷ 100), rounded to 2 decimal places.
+- Return the interest.
+
+Step 6: Define a function calculate_monthly_interest(interest, years):
+- Check whether years is at least 1.
+  - Interest per month = interest ÷ (years × 12), rounded to 2 decimal places.
+- Otherwise:
+  - Interest per month = 0.
+- Return the interest per month.
+
+Step 7: Define a function check_goal(years, maturity, goal):
+- Check whether years is less than 1: status is "Invalid! An FD must be for at least 1 year."
+- Otherwise, check whether maturity is greater than or equal to goal:
+  status is "Goal reached! You will have Rs. (maturity − goal, rounded to 2 decimal places) more than your goal."
+- Otherwise: status is "Short by Rs. (goal − maturity, rounded to 2 decimal places). Try a bigger deposit or more years."
+- Return the status.
+
+Step 8: Define a function display_receipt(name, age, principal, years, rate,
+ interest, monthly_interest, maturity, goal, status):
+- Display the depositor's name and age.
+- Display the principal, years and interest rate.
+- Display the interest and interest per month.
+- Display the maturity amount and goal.
+- Display the status.
+
+Step 9: Call get_fd_details() to get the FD details.
+
+Step 10: Pass the years and age to get_interest_rate() and get the rate.
+
+Step 11: Pass the principal, rate and years to calculate_interest() and get the interest.
+
+Step 12: Calculate the maturity amount (principal + interest), rounded to 2 decimal places.
+
+Step 13: Pass the interest and years to calculate_monthly_interest() and get the interest per month.
+
+Step 14: Pass the years, maturity and goal to check_goal() and get the status.
+
+Step 15: Call display_receipt() to display the FD receipt.
+
+Step 16: Stop the program.

@@ -12,17 +12,29 @@ year = int(input("  Year (e.g. 2014): "))
 birth_date = date(year, month, day)
 today = date.today()
 
+# Born on 29 February? In a year with no 29 February
+# (year % 4 is not 0), the birthday is celebrated on 28 February.
+birthday_day = birth_date.day
+
+if birth_date.month == 2 and birth_date.day == 29 and today.year % 4 != 0:
+    birthday_day = 28
+
 # Calculate the age (subtract 1 if the birthday has not come yet this year)
 age = today.year - birth_date.year
 
-if today.month < birth_date.month or (today.month == birth_date.month and today.day < birth_date.day):
+if today.month < birth_date.month or (today.month == birth_date.month and today.day < birthday_day):
     age = age - 1
 
 # Find the next birthday (this year, or next year if it has already passed)
-next_birthday = date(today.year, birth_date.month, birth_date.day)
+next_birthday = date(today.year, birth_date.month, birthday_day)
 
 if next_birthday < today:
-    next_birthday = date(today.year + 1, birth_date.month, birth_date.day)
+    birthday_day = birth_date.day
+
+    if birth_date.month == 2 and birth_date.day == 29 and (today.year + 1) % 4 != 0:
+        birthday_day = 28
+
+    next_birthday = date(today.year + 1, birth_date.month, birthday_day)
 
 # Days until the birthday, and days lived so far
 days_until = (next_birthday - today).days

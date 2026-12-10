@@ -1,0 +1,78 @@
+Algorithm: Password Strength Checker (Without Functions)
+
+1. Start the program.
+2. Store the minimum length in a constant: MIN_LENGTH = 8.
+3. Get the user's name.
+4. Get the password.
+5. Check the 5 rules (each answer is True or False):
+   - Rule 1: has_length = len(password) >= MIN_LENGTH
+   - Rule 2: has_capital = password != password.lower()
+   - Rule 3: has_small = password != password.upper()
+   - Rule 4: has_number_or_symbol = not password.isalpha()
+   - Rule 5: has_symbol = not password.isalnum()
+6. Check whether the password contains the name:
+   - name_used = name.lower() in password.lower()
+7. Calculate the score:
+   - Start with score = 0.
+   - If has_length is True, score = score + 1.
+   - If has_capital is True, score = score + 1.
+   - If has_small is True, score = score + 1.
+   - If has_number_or_symbol is True, score = score + 1.
+   - If has_symbol is True, score = score + 1.
+8. Decide the strength:
+   - If name_used is True, strength is "WEAK - Never use your name in a password!"
+   - Otherwise, if score is 5, strength is "VERY STRONG".
+   - Otherwise, if score is 4, strength is "STRONG".
+   - Otherwise, if score is 3, strength is "MEDIUM".
+   - Otherwise, strength is "WEAK".
+9. Build the tips (start with an empty text "" and join tips using +):
+   - If has_length is False, add "Use at least 8 characters. "
+   - If has_capital is False, add "Add a CAPITAL letter. "
+   - If has_small is False, add "Add a small letter. "
+   - If has_number_or_symbol is False, add "Add a number. "
+   - If has_symbol is False, add "Add a symbol like @ # $. "
+   - If name_used is True, add "Remove your name. "
+   - If tips is still empty, tips = "None. Great password!"
+10. Display the result of each rule (True / False).
+11. Display the name check.
+12. Display the score out of 5.
+13. Display the strength.
+14. Display the tips.
+15. Stop the program.
+
+
+Example 1
+Name: Diya
+Password: Diya@2014
+
+Rule	Check	Result
+1. At least 8 characters	len("Diya@2014") = 9, 9 >= 8	True
+2. Has a capital letter	"Diya@2014" != "diya@2014"	True
+3. Has a small letter	"Diya@2014" != "DIYA@2014"	True
+4. Has a number or symbol	"Diya@2014".isalpha() is False, not False	True
+5. Has a special symbol	"Diya@2014".isalnum() is False, not False	True
+Name used?	"diya" in "diya@2014"	True
+
+Score = 5, BUT the name is used!
+
+Strength
+WEAK - Never use your name in a password!
+
+
+Example 2
+Name: Aarav
+Password: Sunflower
+
+Rule	Check	Result
+1. At least 8 characters	len = 9	True
+2. Has a capital letter	"Sunflower" != "sunflower"	True
+3. Has a small letter	"Sunflower" != "SUNFLOWER"	True
+4. Has a number or symbol	"Sunflower".isalpha() is True, not True	False
+5. Has a special symbol	"Sunflower".isalnum() is True, not True	False
+Name used?	"aarav" in "sunflower"	False
+
+Score = 3
+
+Strength
+MEDIUM
+Tips: Add a number. Add a symbol like @ # $.

@@ -1,0 +1,67 @@
+Algorithm: FD Savings Calculator (Without Functions)
+
+1. Start the program.
+2. Store the senior citizen bonus in a constant: SENIOR_BONUS = 0.5.
+3. Get the depositor's name.
+4. Get the depositor's age.
+5. Get the principal (amount to deposit).
+6. Get the number of years.
+7. Get the savings goal.
+8. Find the interest rate based on years:
+   - If years is less than 1, rate is 0 (invalid FD).
+   - Otherwise, if years is greater than or equal to 5, rate is 7.5.
+   - Otherwise, if years is greater than or equal to 3, rate is 7.0.
+   - Otherwise, rate is 6.5.
+9. Add the senior citizen bonus:
+   - If years is at least 1 AND age is greater than or equal to 60, rate = rate + SENIOR_BONUS.
+10. Calculate the interest ((principal × rate × years) ÷ 100), rounded to 2 decimal places.
+11. Calculate the maturity amount (principal + interest), rounded to 2 decimal places.
+12. Calculate the interest per month:
+    - If years is at least 1, interest per month = interest ÷ (years × 12), rounded to 2 decimal places.
+    - Otherwise, interest per month = 0.
+13. Check the savings goal:
+    - If years is less than 1, status is "Invalid! An FD must be for at least 1 year."
+    - Otherwise, if maturity amount is greater than or equal to goal, status is
+      "Goal reached! You will have Rs. (maturity − goal, rounded to 2 decimal places) more than your goal."
+    - Otherwise, status is "Short by Rs. (goal − maturity, rounded to 2 decimal places). Try a bigger deposit or more years."
+14. Display the depositor's name and age.
+15. Display the principal, years and interest rate.
+16. Display the interest and interest per month.
+17. Display the maturity amount and the goal.
+18. Display the status.
+19. Stop the program.
+
+
+Example calculation
+Depositor: Thatha (for Diya)
+Age: 65
+Principal: ₹10,000
+Years: 5
+Goal: ₹15,000
+
+Calculation	Value
+Rate for 5 years	7.5 %
+Senior bonus (65 ≥ 60)	7.5 + 0.5 = 8.0 %
+Interest = (10000 × 8.0 × 5) ÷ 100	₹4000
+Maturity = 10000 + 4000	₹14000
+Interest per month = 4000 ÷ (5 × 12)	₹66.67
+14000 is less than 15000	Short by ₹1000
+
+Status
+Short by Rs. 1000.0. Try a bigger deposit or more years.
+
+
+Example 2
+Depositor: Appa
+Age: 40
+Principal: ₹20,000
+Years: 3
+Goal: ₹24,000
+
+Rate for 3 years (no senior bonus)	7.0 %
+Interest = (20000 × 7.0 × 3) ÷ 100	₹4200
+Maturity = 20000 + 4200	₹24200
+24200 ≥ 24000	Goal reached, ₹200 extra
+
+Status
+Goal reached! You will have Rs. 200.0 more than your goal.

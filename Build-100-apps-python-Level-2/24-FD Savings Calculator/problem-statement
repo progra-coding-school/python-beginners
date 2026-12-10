@@ -1,0 +1,42 @@
+Problem Statement: FD Savings Calculator 🏦
+
+1. Diya received ₹10,000 as gifts from relatives on her birthday.
+ Thatha says, "Don't keep it in the piggy bank. Let's put it in a
+ Fixed Deposit (FD) at the bank. The bank will PAY you extra money,
+ called interest, for keeping it there!"
+
+2. Diya wants to know: "How much will I get back? Will it be enough to buy
+ a bicycle when I'm older?"
+
+3. The bank's FD interest rates (per year):
+   - 1 to 2 years:     6.5%
+   - 3 to 4 years:     7.0%
+   - 5 years or more:  7.5%
+   - Senior citizens (age 60 or more) get 0.5% EXTRA.
+   - An FD must be for at least 1 year.
+
+4. Create a Python program that asks for the depositor's name, age, the
+ amount to deposit (principal), the number of years and the savings goal.
+
+5. Find the interest rate using the rules above.
+
+6. Calculate (Simple Interest, just like in your Maths book!):
+   - Interest = (Principal × Rate × Years) ÷ 100
+   - Maturity amount = Principal + Interest
+   - Interest per month = Interest ÷ (Years × 12), rounded to 2 decimal places
+
+7. Check the savings goal:
+   - Years less than 1: "Invalid! An FD must be for at least 1 year."
+   - Maturity amount ≥ goal: "Goal reached! You will have Rs. ___ more than your goal."
+   - Otherwise: "Short by Rs. ___. Try a bigger deposit or more years."
+
+8. Display the depositor's name, age, principal, years, interest rate,
+ interest, interest per month, maturity amount, goal and status as an
+ FD Receipt.
+
+Your challenge: Build your own Bank FD Calculator using Python! 🚀
+
+Think about it:
+- Money in a piggy bank stays the same. Money in an FD grows. Why does the
+  bank pay you to keep money with them?
+- Why do you think banks give senior citizens a higher rate?

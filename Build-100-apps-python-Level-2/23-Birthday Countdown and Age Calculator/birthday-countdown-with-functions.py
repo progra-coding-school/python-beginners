@@ -15,22 +15,36 @@ def get_birth_details():
     return name, birth_date
 
 
+def get_birthday_day(birth_date, year):
+    birthday_day = birth_date.day
+
+    # Born on 29 February? In a year with no 29 February
+    # (year % 4 is not 0), the birthday is celebrated on 28 February.
+    if birth_date.month == 2 and birth_date.day == 29 and year % 4 != 0:
+        birthday_day = 28
+
+    return birthday_day
+
+
 def calculate_age(birth_date, today):
     age = today.year - birth_date.year
+    birthday_day = get_birthday_day(birth_date, today.year)
 
     # Subtract 1 if the birthday has not come yet this year
-    if today.month < birth_date.month or (today.month == birth_date.month and today.day < birth_date.day):
+    if today.month < birth_date.month or (today.month == birth_date.month and today.day < birthday_day):
         age = age - 1
 
     return age
 
 
 def get_next_birthday(birth_date, today):
-    next_birthday = date(today.year, birth_date.month, birth_date.day)
+    birthday_day = get_birthday_day(birth_date, today.year)
+    next_birthday = date(today.year, birth_date.month, birthday_day)
 
     # If this year's birthday has passed, use next year
     if next_birthday < today:
-        next_birthday = date(today.year + 1, birth_date.month, birth_date.day)
+        birthday_day = get_birthday_day(birth_date, today.year + 1)
+        next_birthday = date(today.year + 1, birth_date.month, birthday_day)
 
     return next_birthday
 

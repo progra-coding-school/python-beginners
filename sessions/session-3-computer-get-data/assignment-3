@@ -1,12 +1,12 @@
-📅 06-Jun-2026
+📘 Assignment – 3 (Input Version)
 
-What Kids Learned Today:
-✅ Data Types in Python
-✅ Major Data Types (int, float, str, bool)
-✅ Static Typing vs Dynamic Typing
-✅ Hands-on programs using variables and data types
-✅ Practiced displaying data type using type()
+🎯 Objective:
 
-💻 Students explored how computers store different kinds of
- data and how Python handles data types automatically. 🚀
+Write a Python program to collect information about your favourite leader using the input() function and display 10 lines of information using variables.
 
+📝 Instructions:
+1. Choose your favourite leader.
+2. Create variables to store information about the leader.
+3. Use the input() function to get information from the user.
+4. Use print() statements to display the collected information.
+5. Display at least 10 lines of information.

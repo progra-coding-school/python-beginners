@@ -6,32 +6,38 @@ Algorithm: Birthday Countdown and Age Calculator (Without Functions)
 4. Get the date of birth: day, month and year.
 5. Make the birth date using date(year, month, day).
 6. Get today's date using date.today().
-7. Calculate the age:
+7. Find this year's birthday day (the 29 February rule):
+   - Birthday day = birth day.
+   - If the birth month is 2 AND the birth day is 29 AND today's year % 4 is not 0
+     (not a leap year), birthday day = 28.
+8. Calculate the age:
    - Age = today's year − birth year.
    - If today's month is less than the birth month, OR (today's month is equal to the
-     birth month AND today's day is less than the birth day), age = age − 1.
-8. Find the next birthday:
-   - Next birthday = date(today's year, birth month, birth day).
-   - If next birthday is less than today, next birthday = date(today's year + 1, birth month, birth day).
-9. Calculate the days until the birthday ((next birthday − today).days).
-10. Calculate the days lived ((today − birth date).days).
-11. Find the day of the week of the next birthday (next birthday.strftime("%A")).
-12. Find the age they will turn:
+     birth month AND today's day is less than the birthday day), age = age − 1.
+9. Find the next birthday:
+   - Next birthday = date(today's year, birth month, birthday day).
+   - If next birthday is less than today:
+     - Find the birthday day again for next year (the same 29 February rule, using today's year + 1).
+     - Next birthday = date(today's year + 1, birth month, birthday day).
+10. Calculate the days until the birthday ((next birthday − today).days).
+11. Calculate the days lived ((today − birth date).days).
+12. Find the day of the week of the next birthday (next birthday.strftime("%A")).
+13. Find the age they will turn:
     - If days until birthday is 0, turning age = age.
     - Otherwise, turning age = age + 1.
-13. Decide the birthday message:
+14. Decide the birthday message:
     - If days until birthday is 0, message is "HAPPY BIRTHDAY, (name)! You are (age) today!"
     - Otherwise, if days until birthday is less than or equal to 7, message is
       "It's birthday week! Only (days) days to go!"
     - Otherwise, if days until birthday is less than or equal to 30, message is
       "Less than a month to go. Start planning the party!"
     - Otherwise, message is "(days) days to go. Keep waiting!"
-14. Display the name, date of birth and today's date.
-15. Display the age and days lived.
-16. Display the next birthday, its day of the week and the turning age.
-17. Display the days until the birthday.
-18. Display the birthday message.
-19. Stop the program.
+15. Display the name, date of birth and today's date.
+16. Display the age and days lived.
+17. Display the next birthday, its day of the week and the turning age.
+18. Display the days until the birthday.
+19. Display the birthday message.
+20. Stop the program.
 
 
 Example calculation (suppose today is 8 December 2026)
