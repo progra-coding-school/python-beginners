@@ -1,0 +1,64 @@
+Cricket Tournament Points Table – Program 38
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the settings in constants: MIN_TEAMS = 3, MAX_TEAMS = 6, WIN_POINTS = 2 and TIE_POINTS = 1.
+
+Step 3: Define a function get_team_count():
+- Repeat until a whole number from 3 to 6 is entered. Return it.
+
+Step 4: Define a function get_teams(count):
+- Get each team name (repeat if empty or already added). Return the list.
+
+Step 5: Define a function create_table(teams):
+- Return a dictionary with a record for each team:
+  played, won, lost, tied, points = 0 and form = empty list.
+
+Step 6: Define a function make_fixtures(teams):
+- Nested loops: for i, and for j from i + 1, add (teams[i], teams[j]).
+- Return the fixtures list.
+
+Step 7: Define a function show_fixtures(fixtures):
+- Display each match with its number.
+
+Step 8: Define a function get_result(question, allowed, error):
+- Repeat until the answer is in the allowed list. Return it.
+
+Step 9: Define a function record_win(table, winner, loser):
+- Winner: +1 won, +2 points, "W" in form. Loser: +1 lost, "L" in form.
+
+Step 10: Define a function record_tie(table, team_a, team_b):
+- Both teams: +1 tied, +1 point, "T" in form.
+
+Step 11: Define a function play_league(table, fixtures):
+- For each match: get the result (1, 2 or 3), add 1 to "played" for both teams,
+  then call record_win() or record_tie(). Count the ties.
+- Return the number of ties.
+
+Step 12: Define a function get_standings(teams, table):
+- Sort the teams: more points first, then more wins, then name A to Z.
+- Return the sorted list.
+
+Step 13: Define a function show_points_table(standings, table):
+- Display the table in columns using ljust() and rjust().
+
+Step 14: Define a function find_most_wins(teams, table):
+- Find the biggest number of wins and ALL teams with that many. Return both.
+
+Step 15: Define a function play_final(finalist_1, finalist_2):
+- Get the result (1 or 2 only). Return the champion and the runner-up.
+
+Step 16: Call get_team_count(), get_teams() and create_table().
+
+Step 17: Call make_fixtures() and show_fixtures().
+
+Step 18: Call play_league() to get the number of ties.
+
+Step 19: Call get_standings() and show_points_table().
+
+Step 20: Call find_most_wins() and display the matches played, ties and most wins.
+
+Step 21: Call play_final() with the top 2 teams. Display the champion and runners-up.
+
+Step 22: Stop the program.

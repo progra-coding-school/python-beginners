@@ -1,0 +1,45 @@
+Problem Statement: Tea Stall Order & Bill App ☕
+
+1. Murugan Anna runs a busy tea stall near Diya's school. Every evening,
+ parents and teachers crowd around for tea and snacks.
+ He writes the bills on paper, makes mistakes while giving change, and at
+ night he cannot tell how much he sold or what sold the most!
+
+2. Help Murugan Anna with a Python billing app for the WHOLE DAY.
+
+3. Store the menu in a DICTIONARY: item code → {"name": ..., "price": ...}
+
+   Code  Item           Price (Rs.)
+    1    Tea               15
+    2    Coffee            20
+    3    Samosa            15
+    4    Vada              10
+    5    Bun Butter        25
+    6    Biscuit Packet    10
+
+4. For each customer (keep going until Anna types n for "no more customers"):
+   - Get the customer's name.
+   - Take the order in a loop: item code and quantity (1 to 20). Code 0 = order done.
+     Wrong code or quantity → show a message and ask again.
+   - Keep the order in a DICTIONARY: item code → quantity.
+
+5. Bill for each customer:
+   - Each item: name, quantity, amount
+   - Subtotal, GST 5%, Total (rounded to the nearest rupee: 52.5 → 53, 52.4 → 52)
+   - Cash given (must be at least the total, ask again if less)
+   - Change, and HOW to give the change using notes and coins:
+     500, 200, 100, 50, 20, 10, 5, 2, 1   (use // and %)
+       Example: change 85 → 50 x 1, 20 x 1, 10 x 1, 5 x 1
+
+6. End of the day summary:
+   - Number of customers served and total sales
+   - How many of each item were sold
+   - The BEST-SELLING item
+   - The BIGGEST bill of the day and the customer's name
+
+Your challenge: Build Murugan Anna's billing app using Python! 🫖🚀
+
+Think about it:
+- Why do we use one dictionary for each customer's order AND another for the whole day's sales?
+- Change of Rs. 388: which notes and coins? Try it with // and % on paper first.
+- Why do shops try to give change with the FEWEST notes and coins?

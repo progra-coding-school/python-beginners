@@ -1,0 +1,51 @@
+Problem Statement: Auto vs Bus vs Metro Chooser 🛺🚌🚇
+
+1. Every weekend, Appa takes the family to visit Paati's house across the city.
+ Every time, there is the same argument:
+   Amma: "Take the bus, it is cheaper!"
+   Aarav: "The metro is faster!"
+   Appa: "Let's just take an auto, door to door!"
+
+2. Diya decides to settle it with a Python program that compares all three
+ and recommends the BEST one.
+
+3. Get the details (check every input, ask again if wrong):
+   - Name
+   - Distance in km (more than 0, up to 50)
+   - Number of people (1 to 6)
+   - Rush hour? (y / n)
+   - Budget for the whole group in Rs. (more than 0)
+
+4. Fare rules:
+   AUTO  (one auto carries up to 3 people, fare is per auto)
+     - Rs. 30 for the first 2 km, then Rs. 15 for every km after that
+     - Number of autos = (people + 2) // 3
+   BUS   (fare per person)
+     - Up to 5 km: Rs. 10 | Up to 15 km: Rs. 20 | More: Rs. 30
+   METRO (fare per person)
+     - Up to 2 km: Rs. 10 | Up to 5 km: Rs. 20 | Up to 12 km: Rs. 30
+       Up to 21 km: Rs. 40 | More: Rs. 50
+
+5. Time rules (time = distance ÷ speed × 60 + waiting + walking, in minutes):
+   Mode     Speed (km/h)          Waiting   Walking to stop/station
+   Auto     25 (15 in rush hour)    5          0
+   Bus      20 (12 in rush hour)   10          5
+   Metro    35 (same in rush hour)  5         10
+
+6. Store the three modes in a LIST of DICTIONARIES, and use a loop to
+ calculate the cost and time for each.
+
+7. Find:
+   - The CHEAPEST mode
+   - The FASTEST mode
+   - The RECOMMENDED mode: the fastest one that fits in the budget.
+     If none fits: "Nothing fits your budget. The cheapest is ..."
+
+8. Display a comparison table and the recommendation.
+
+Your challenge: Build your own Travel Chooser using Python! 🗺️🚀
+
+Think about it:
+- For 1 person, the bus is usually cheapest. For 3 people, is the auto still costly?
+- Why does rush hour change the auto and bus time, but not the metro?
+- Why is (people + 2) // 3 the number of autos needed? Try it for 1 to 6 people.

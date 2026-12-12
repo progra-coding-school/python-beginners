@@ -1,0 +1,51 @@
+Problem Statement: Mall Parking Manager 🚗🏍️🅿️
+
+1. On weekends, the parking at Express Avenue Mall is full of confusion.
+ Ravi Anna, the parking attendant, writes vehicle numbers in a notebook:
+ "Which slot is free?" "Where is TN09 AB 1234 parked?" "How much should he pay?"
+ Customers wait in a long queue while he flips the pages.
+
+2. Build a Python program that works like the mall's parking computer.
+
+3. The parking has 3 FLOORS with 4 SLOTS on each floor.
+   Store it as a 2D LIST (a list of lists): parking[floor][slot]
+     "--"           → the slot is empty
+     vehicle number → the slot is taken
+
+        Floor 1:  [ "--", "--", "--", "--" ]
+        Floor 2:  [ "--", "--", "--", "--" ]
+        Floor 3:  [ "--", "--", "--", "--" ]
+
+4. Parking rates (per hour):
+     Bike = Rs. 20     Car = Rs. 40
+   - Less than 1 hour is charged as 1 hour.
+   - Day maximum: Bike Rs. 100, Car Rs. 200 (the fee never goes above this).
+   - The mall is open from 9 to 22 hours (9 AM to 10 PM).
+
+5. Keep a DICTIONARY of parked vehicles:
+     vehicle number → {"type": ..., "floor": ..., "slot": ..., "entry": ...}
+
+6. Show a MENU again and again until the attendant closes the day:
+   1. Park a vehicle  → vehicle number (not empty, not already parked; store it in CAPITALS),
+                        type (B = bike, C = car), entry hour (9 to 21).
+                        Find the FIRST free slot using NESTED LOOPS (floor by floor).
+                        Show the ticket: "Park at Floor 2, Slot 3".
+                        If no slot is free: "Sorry, parking is FULL!"
+   2. Exit a vehicle  → vehicle number (must be parked), exit hour (entry hour to 22).
+                        Calculate the fee, print the receipt and make the slot empty again.
+   3. Show the parking map → show every floor with every slot, and the number of free slots.
+   4. Find my vehicle → type a vehicle number and show its floor and slot.
+   5. Close the day   → show the day's summary and stop.
+   Any wrong input → show a message and show the menu again.
+
+7. The day's summary:
+   - Total money collected
+   - Number of bikes and cars that exited
+   - Vehicles still parked (with their floor and slot)
+
+Your challenge: Build your own parking computer using Python! 🅿️🚀
+
+Think about it:
+- Why is parking[1][2] Floor 2, Slot 3 and not Floor 1, Slot 2?
+- A car stays from 10 to 18 hours. The fee is 8 x 40 = 320, but it pays only 200. Why?
+- Why do we need BOTH the 2D list AND the dictionary? What does each one answer quickly?

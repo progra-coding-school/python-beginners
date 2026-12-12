@@ -1,0 +1,38 @@
+Problem Statement: Memory Number Game 🧠🔢
+
+1. Aarav always forgets Appa's mobile number, the bus number and even his
+ locker code! His teacher says: "Memory is like a muscle. Train it every day!"
+
+2. Diya decides to build a game to train memory. The computer shows a number
+ for a few seconds, hides it, and the player must type it back.
+
+3. How the game works:
+   - Level 1 starts with a 3-digit number.
+   - The number is shown for 3 seconds (use time.sleep()), then hidden
+     by printing many blank lines.
+   - The player types the number (spaces are ignored).
+
+4. Check the answer:
+   - Correct → "Correct!" Score + (digits × 10). Next level has ONE MORE digit.
+   - Wrong   → lose 1 life (you have 2 lives). Show the correct number and how
+     many digits were in the correct place. Try the SAME length again with a new number.
+
+5. The game ends when:
+   - Lives become 0, or
+   - The player clears 10 digits → "You beat every level!"
+
+6. Rank (based on the longest number remembered):
+   - 8 digits or more: "Memory Master!"
+   - 6 or 7 digits:    "Super Memory!"
+   - 4 or 5 digits:    "Good Memory!"
+   - Less than 4:      "Keep Practising!"
+
+7. Display a Game Report: name, score, longest number remembered, rank,
+ and the history of every round.
+
+Your challenge: Build your own Memory Game using Python! 🧠🚀
+
+Think about it:
+- Do you remember "4 8 2 9 1 7" better as "482 917"? Why? (This is called chunking!)
+- Why do we make the random number one digit at a time, using a loop?
+- Why do we store the number as a STRING and not as an int? (Try a number starting with 0!)

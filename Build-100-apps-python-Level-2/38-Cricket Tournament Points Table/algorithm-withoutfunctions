@@ -1,0 +1,59 @@
+Algorithm: Cricket Tournament Points Table (Without Functions)
+
+1. Start the program.
+2. Store the settings in constants: MIN_TEAMS = 3, MAX_TEAMS = 6, WIN_POINTS = 2 and TIE_POINTS = 1.
+3. Get the number of teams (repeat until it is a whole number from 3 to 6).
+4. Get each team's name (repeat if it is empty or already added) and add it to the teams list.
+5. Create the table dictionary: for each team,
+   {"played": 0, "won": 0, "lost": 0, "tied": 0, "points": 0, "form": []}.
+6. Make the fixtures (nested loops):
+   - For i from 0 to the number of teams − 1:
+     - For j from i + 1 to the number of teams − 1:
+       - Add (teams[i], teams[j]) to the fixtures list.
+7. Display all the fixtures with match numbers.
+8. Set ties = 0. For each match (team A vs team B):
+   a. Get the result (repeat until it is 1, 2 or 3).
+   b. Add 1 to "played" for both teams.
+   c. If the result is 1, team A is the winner. If 2, team B is the winner.
+   d. If it is a win: winner gets +1 won, +2 points and "W" in form;
+      loser gets +1 lost and "L" in form.
+   e. If it is a tie (3): add 1 to ties. Both teams get +1 tied, +1 point and "T" in form.
+9. Sort the teams into standings:
+   - More points first, then more wins, then the name from A to Z.
+10. Display the points table with columns: position, team, P, W, L, T, Pts and form
+    (use ljust() and rjust() to line up the columns).
+11. Find the most wins: the biggest "won" value, and ALL teams with that many wins.
+12. Display matches played, ties, and the team(s) with the most wins.
+13. The final: standings[0] vs standings[1].
+    Get the result (repeat until it is 1 or 2, because a final cannot be a tie).
+14. Display the champion and the runners-up.
+15. Stop the program.
+
+
+Example (4 teams)
+
+Teams: Anna Nagar Tigers (ANT), Velachery Lions (VL), Adyar Eagles (AE), T Nagar Titans (TNT)
+
+Fixtures with nested loops:
+i = 0 (ANT): j = 1 → ANT vs VL, j = 2 → ANT vs AE, j = 3 → ANT vs TNT
+i = 1 (VL):  j = 2 → VL vs AE,  j = 3 → VL vs TNT
+i = 2 (AE):  j = 3 → AE vs TNT
+i = 3 (TNT): no j left
+Total = 4 × 3 ÷ 2 = 6 matches
+
+Match	Result	Points
+ANT vs VL	1 → ANT won	ANT +2
+ANT vs AE	2 → AE won	AE +2
+ANT vs TNT	1 → ANT won	ANT +2
+VL vs AE	3 → Tie	VL +1, AE +1
+VL vs TNT	2 → TNT won	TNT +2
+AE vs TNT	1 → AE won	AE +2
+
+Pos	Team	P	W	L	T	Pts	Form
+1	Adyar Eagles	3	2	0	1	5	W T W
+2	Anna Nagar Tigers	3	2	1	0	4	W L W
+3	T Nagar Titans	3	1	2	0	2	L W L
+4	Velachery Lions	3	0	2	1	1	L T L
+
+Most Wins: Anna Nagar Tigers, Adyar Eagles (2 wins)
+Final: Adyar Eagles vs Anna Nagar Tigers → 1 → CHAMPIONS: ADYAR EAGLES

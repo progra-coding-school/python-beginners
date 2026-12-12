@@ -1,0 +1,54 @@
+Flatmates Electricity Bill Splitter – Program 34
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the settings in constants: MIN_FLATMATES = 2, MAX_FLATMATES = 6 and HIGH_USE_FACTOR = 1.5.
+
+Step 3: Define a function get_count():
+- Repeat until a whole number from 2 to 6 is entered. Return it.
+
+Step 4: Define a function get_readings():
+- Repeat until current reading > previous reading. Return both.
+
+Step 5: Define a function get_money(question, allow_zero, error):
+- Repeat until the value is more than 0 (or 0 when allow_zero is True). Return it.
+
+Step 6: Define a function get_flatmates(count):
+- For each flatmate, get a name (repeat if empty or already used).
+- Return a list of dictionaries: {"name": name}.
+
+Step 7: Define a function get_units(person_name):
+- Repeat until a number 0 or more is entered. Return it.
+
+Step 8: Define a function get_room_units(flatmates, total_units):
+- Repeat:
+  - For each flatmate, call get_units() and store "room_units". Add them to room_total.
+  - If room_total ≤ total units, return room_total.
+  - Otherwise display an error and enter again.
+
+Step 9: Define a function split_bill(flatmates, common_units, rate, fixed_charge):
+- common share = common units ÷ number of flatmates, fixed share = fixed charge ÷ number of flatmates.
+- For each flatmate: units = room units + common share, pay = units × rate + fixed share.
+
+Step 10: Define a function find_top_user(flatmates):
+- Return the flatmate with the most units.
+
+Step 11: Define a function display_report(flatmates, total_units, room_total,
+         common_units, rate, fixed_charge):
+- Calculate the total bill and the average room units.
+- Display the totals and each flatmate's line. Add up the payments.
+- Display whether the sum matches the bill, the top user, and power tips
+  for anyone above HIGH_USE_FACTOR × average room units.
+
+Step 12: Call get_count(), get_readings() and get_money() (rate and fixed charge).
+
+Step 13: total units = current − previous.
+
+Step 14: Call get_flatmates() and get_room_units().
+
+Step 15: common units = total units − room total.
+
+Step 16: Call split_bill() and then display_report().
+
+Step 17: Stop the program.

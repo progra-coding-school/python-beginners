@@ -1,0 +1,40 @@
+Problem Statement: Delivery Route Planner 🚐🗺️
+
+1. FreshMart has a warehouse at KM 0 on the NH 44 highway. Every morning
+ Selvam drives the grocery van to shops along the same straight highway.
+ Each shop has a KM marker stone in front of it, like "KM 18".
+
+2. Selvam visits the shops in whatever order the list is written. One
+ day he drove KM 0 → 30 → 5 → 25 → 10: up and down, up and down! He
+ drove 90 km when 30 km was enough. Delivery companies use ROUTE
+ PLANNING software to save fuel and time. Let's build a mini one.
+
+3. Ask how many shops (2 to 8). For each shop, ask its name and its KM
+ marker (0 to 100). Store each shop as [name, km] in a list called stops.
+
+4. Create these functions:
+   - get_km(message): keep asking until the user types a whole number
+     from 0 to 100.
+   - route_distance(start, stop_list): add up the distance from each
+     stop to the next. The distance between two KM markers is
+     abs(a - b). For example abs(5 - 30) = 25.
+
+5. Plan the route with the NEAREST SHOP NEXT idea:
+   - Start at KM 0.
+   - Look at all the shops not visited yet and pick the closest one.
+   - Drive there, remove it from the "not visited" list, and repeat
+     until no shops are left.
+
+6. Display the planned route, step by step, with the km for each step.
+ Then display the total distance in the typed order and with the
+ planned route, and how many km (and how much diesel money at Rs. 12
+ per km) are saved.
+
+Your challenge: Build your own Route Planner using Python! 🛣️🚀
+
+Think about it:
+- Try shops at KM 30, 5, 25 and 10. How much does the planner save?
+- Apps like Google Maps, Swiggy and Amazon plan routes for thousands of
+  drivers. Why does saving even 5 km per van matter for a big company?
+- Real roads are not one straight line. Can "nearest next" ever give a
+  route that is NOT the shortest?

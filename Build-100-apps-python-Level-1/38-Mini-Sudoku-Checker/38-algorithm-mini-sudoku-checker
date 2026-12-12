@@ -1,0 +1,19 @@
+## Algorithm – Mini Sudoku Checker (4 × 4)
+
+1. Start.
+2. Define the functions:
+   - get_row(row_number): keep asking until the user types exactly 4 numbers, each from 1 to 4. Then give back the row as a list of integers.
+   - show_grid(grid): display the 4 rows, with a line in the middle and a | between the columns, to show the four 2 × 2 boxes.
+3. Display the title and the rules.
+4. Make an empty grid. For row 1 to row 4, get the row and add it to the grid.
+5. Show the grid. Make an empty list called problems.
+6. Check the rows: for each row, if the SET of its numbers does not have 4 items, add "Row ___ has a repeated number." to problems.
+7. Check the columns: for each column, collect the 4 numbers going DOWN the grid. If their set does not have 4 items, add a problem.
+8. Check the boxes: for each box (starting at rows 0 and 2, and columns 0 and 2), collect its 4 numbers. If their set does not have 4 items, add a problem.
+9. If there are no problems:
+   - Display "SOLVED!"
+10. Otherwise:
+    - Display the number of problems, and each problem.
+11. Stop.
+
+**Note for students:** A SET keeps only DIFFERENT values: `set([1, 2, 2, 4])` gives {1, 2, 4}, which has only 3 items. So if a row's set has fewer than 4 items, a number was repeated. `grid[r][c]` is row r, column c. To get a column, we keep c the same and change r.

@@ -1,0 +1,23 @@
+## Algorithm – Delivery Route Planner
+
+1. Start.
+2. Define the functions:
+   - get_km(message): keep asking until the user types a whole number from 0 to 100. Give it back as an integer.
+   - route_distance(start, stop_list): set total = 0 and current = start. For each stop, add abs(stop's km - current) to total, then current = stop's km. Give back total.
+3. Display the title.
+4. Ask how many shops, until the answer is from 2 to 8.
+5. Make an empty list called stops. For each shop, ask its name (use "Shop 1", "Shop 2" ... if it is empty) and get its km. Add [name, km] to stops.
+6. typed_distance = route_distance(0, stops).
+7. Make remaining = a copy of stops, an empty list called planned, and current = 0.
+8. While remaining is not empty:
+   - nearest = the first shop in remaining.
+   - For each shop in remaining, if it is closer to current than nearest is, nearest = that shop.
+   - Add nearest to planned, remove it from remaining, and current = nearest's km.
+9. planned_distance = route_distance(0, planned).
+10. Display the planned route: for each stop, display the km to drive from the last place and the shop's name.
+11. Display typed_distance and planned_distance.
+12. If planned_distance is less than typed_distance, display the km saved and the money saved = km saved × 12.
+13. Otherwise, display "Your order was already a good route!"
+14. Stop.
+
+**Note for students:** `abs()` gives the distance without a minus sign: `abs(5 - 30)` is 25, not -25. We use `stops.copy()` so that removing shops from remaining does NOT remove them from stops. "Nearest next" is called a GREEDY method: it always takes the best step it can see right now.

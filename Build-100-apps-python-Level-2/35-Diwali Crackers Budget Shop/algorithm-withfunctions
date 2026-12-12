@@ -1,0 +1,58 @@
+Diwali Crackers Budget Shop – Program 35
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the settings in constants: MAX_QUANTITY = 10, DISCOUNT_LIMIT = 500 and DISCOUNT_PERCENT = 10.
+
+Step 3: Define a function get_items():
+- Return the items dictionary: code → {"name", "price"}.
+
+Step 4: Define a function get_safety_tips():
+- Return the list of fire safety tips.
+
+Step 5: Define a function get_budget():
+- Repeat until a whole number more than 0 is entered. Return it.
+
+Step 6: Define a function show_menu(cart_total, budget):
+- Display the menu with the cart total and budget left. Return the choice.
+
+Step 7: Define a function get_code_and_quantity(code_question, quantity_question):
+- Get the code and quantity. If they are not numbers, display an error and return None, None.
+
+Step 8: Define a function add_item(items, cart, cart_total, budget):
+- Display the items. Get the code and quantity.
+- Check the code (must be in items) and quantity (1 to 10).
+- If cart_total + cost > budget, display how many boxes can be afforded.
+- Otherwise add to the cart and display "Added".
+- Return the new cart total.
+
+Step 9: Define a function remove_item(items, cart, cart_total):
+- If the cart is empty, display a message.
+- Otherwise get the code and quantity, check them, subtract from the cart
+  (delete the item if it becomes 0) and display "Removed".
+- Return the new cart total.
+
+Step 10: Define a function view_cart(items, cart, cart_total, budget):
+- Display each item, quantity and amount, the total and the budget left.
+
+Step 11: Define a function get_discount(subtotal):
+- Return subtotal × 10 ÷ 100 if subtotal ≥ 500, otherwise 0.
+
+Step 12: Define a function print_bill(name, items, cart, cart_total, budget, safety_tips):
+- If the cart is empty, display "No crackers bought. Happy and quiet Diwali!"
+- Otherwise display each item, the subtotal, discount, total and money left.
+- Display the safety tips and a Happy Diwali message.
+
+Step 13: Call get_items() and get_safety_tips(). Get the name and call get_budget().
+
+Step 14: Set cart = empty dictionary and cart_total = 0.
+
+Step 15: Repeat:
+- Call show_menu() to get the choice.
+- 1 → add_item(), 2 → remove_item(), 3 → view_cart(), 4 → stop the loop,
+  anything else → "Please choose 1, 2, 3 or 4."
+
+Step 16: Call print_bill() to print the Diwali Bill.
+
+Step 17: Stop the program.

@@ -1,0 +1,24 @@
+## Algorithm – Warehouse Stock Manager
+
+1. Start.
+2. Define the functions:
+   - get_quantity(message): keep asking until the user types a whole number bigger than 0. Give it back as an integer.
+   - get_item(stock): keep asking until the user types an item name that is in the stock. Give back the name.
+   - show_stock(stock): display each item and its quantity as a table.
+3. Set REORDER_LEVEL = 20.
+4. Make the stock dictionary with notebook, pen, pencil, eraser and scale, and their quantities.
+5. Display the title.
+6. Repeat:
+   - Display the menu and ask for a choice.
+   - If choice is 1: show the stock.
+   - If choice is 2 (Stock IN): get the item and the quantity. Add the quantity to the stock of that item. Display the new quantity.
+   - If choice is 3 (Stock OUT): get the item and the quantity.
+     - If the quantity is more than the stock, display "Order NOT sent."
+     - Otherwise subtract it and display what is left. If what is left is below REORDER_LEVEL, display a WARNING.
+   - If choice is 4: make a list of items whose stock is below REORDER_LEVEL. If the list is empty, display "All items have enough stock." Otherwise display each item.
+   - If choice is 5: ask for the new item name. If it is empty or already in the stock, display a message. Otherwise get the starting quantity and add it to the dictionary.
+   - If choice is 6: display "Goodbye!" and stop repeating.
+   - Otherwise: display "Please choose a number from 1 to 6."
+7. Stop.
+
+**Note for students:** A DICTIONARY links a key to a value: `stock["pen"]` gives 300. To change it, write `stock["pen"] = stock["pen"] + 50`. To add a new item, just write `stock["stapler"] = 30`. `item in stock` checks whether the key exists. Real companies call this an INVENTORY system.

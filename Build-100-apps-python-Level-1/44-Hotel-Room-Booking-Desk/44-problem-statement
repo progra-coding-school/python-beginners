@@ -1,0 +1,41 @@
+Problem Statement: Hotel Room Booking Desk 🏨🛏️
+
+1. Hotel Sea Breeze in Puducherry has 3 floors with 4 rooms on each
+ floor. The room number tells you where the room is:
+      304  →  floor 3, room 4
+ Mr. Joseph at the front desk keeps a big chart on the wall and crosses
+ out rooms with a pencil. One day he gave room 203 to TWO families!
+
+2. Real hotels use a PROPERTY MANAGEMENT SYSTEM. Let's build a mini one.
+ Store the rooms as a LIST OF LISTS: one list for each floor, and ""
+ means the room is free.
+      rooms = [["", "Gupta", "", ""],         ← floor 1
+               ["", "", "", ""],              ← floor 2
+               ["", "", "", "Sharma"]]        ← floor 3
+ So rooms[0][1] is floor 1, room 2 → room 102.
+
+3. Create these functions:
+   - show_rooms(rooms): display a map, top floor first, like
+       Floor 3 : 301[--]  302[--]  303[--]  304[SH]
+   - get_room(): ask for a room number. Use // and % to find the floor
+     and room:   304 // 100 = 3      304 % 100 = 4
+     If the room exists, return [floor - 1, room - 1]. Otherwise display
+     "There is no such room" and return [].
+   - count_free(rooms): count the free rooms.
+
+4. Show a menu until the user chooses Exit:
+   1. Show room map, and how many rooms are free.
+   2. Check in : if the hotel is full, say so. If the room is taken, say
+      who has it. Otherwise save the guest's name.
+   3. Check out : ask how many nights. Bill = nights × Rs. 2500. Then
+      make the room free again.
+   4. Find a guest : show which room they are in.
+   5. Exit
+
+Your challenge: Build your own Hotel Booking Desk using Python! 🗝️🚀
+
+Think about it:
+- How does the program make sure two guests never get the same room?
+- Why do we subtract 1 from the floor and room before using them in the
+  list?
+- How would you charge Rs. 4000 a night for the top floor (sea view!)?

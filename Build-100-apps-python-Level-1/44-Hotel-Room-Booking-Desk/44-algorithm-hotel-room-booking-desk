@@ -1,0 +1,27 @@
+## Algorithm – Hotel Room Booking Desk
+
+1. Start.
+2. Define the functions:
+   - show_rooms(rooms): for each floor from the top floor down, display every room number with [--] if it is free, or the first 2 letters of the guest's name if it is taken.
+   - get_room(): ask for a room number. If it is a number, floor = number // 100 and room = number % 100. If the floor is from 1 to FLOORS and the room is from 1 to ROOMS_PER_FLOOR, give back [floor - 1, room - 1]. Otherwise display "There is no such room" and give back [].
+   - count_free(rooms): count the rooms that are "" and give back the count.
+3. Set FLOORS = 3, ROOMS_PER_FLOOR = 4 and RATE_PER_NIGHT = 2500.
+4. Make rooms: a list with one list of 4 empty names for each floor. Put Gupta in room 102 and Sharma in room 304.
+5. Display the title.
+6. Repeat:
+   - Display the menu and ask for a choice.
+   - If choice is 1: show the rooms and the number of free rooms.
+   - If choice is 2:
+     - If there are no free rooms, display "The hotel is FULL" and go back to the menu.
+     - Show the rooms and get a room. If the room is valid:
+       - If it is taken, display who has it.
+       - Otherwise ask for the guest name. If it is not empty, save it in that room and display a welcome message.
+   - If choice is 3: get a room. If the room is valid:
+     - If it is empty, display "That room is already empty."
+     - Otherwise ask for the nights (a whole number bigger than 0), display the bill = nights × RATE_PER_NIGHT, and make the room "" again.
+   - If choice is 4: ask for a name. Look in every room on every floor. Display the room number if the name matches, or "No guest with that name."
+   - If choice is 5: display "Goodbye!" and stop repeating.
+   - Otherwise: display "Please choose a number from 1 to 5."
+7. Stop.
+
+**Note for students:** `rooms[floor][room]` means: go to that floor's list, then to that room inside it. `//` divides and keeps only the whole number (304 // 100 = 3), and `%` gives the remainder (304 % 100 = 4). `[""] * 4` makes a list of 4 empty names.

@@ -1,0 +1,23 @@
+## Algorithm – GK Quiz with a 50-50 Lifeline
+
+1. Start.
+2. Bring in the random module.
+3. Make a list of questions. Each question is a dictionary with: the question, a list of 4 options, and the correct letter.
+4. Make a list of the points for each question, and the list of letters A, B, C, D.
+5. Display the title and the rules. Get the player's name. Set points = 0 and lifeline_used = False.
+6. For each question number:
+   - Display the question number, its points, the question and the 4 options.
+   - Get the answer in capitals.
+   - If the answer is "L":
+     - If the lifeline was already used: display "already used".
+     - Otherwise: set lifeline_used = True. Make a list of the wrong letters, pick ONE at random to keep, and display only the correct option and that one.
+     - Get the answer again.
+   - While the answer is not A, B, C, D or Q: ask again.
+   - If the answer is "Q": display "You decided to quit." and BREAK (keep the points).
+   - Otherwise, if the answer is correct: points = this question's points. Display "CORRECT!"
+   - Otherwise: display the correct answer, set points = 0 and BREAK.
+7. If points equal the last (biggest) prize: display "GK CHAMPION!"
+8. Otherwise: display the points the player leaves with.
+9. Stop.
+
+**Note for students:** Each question is a dictionary, and all the questions are kept in a list: a LIST OF DICTIONARIES. `q["options"][1]` means "the options of this question, item 1". This is how real apps store data: a list of records, each with named fields. `prizes[-1]` is the LAST item of the list.

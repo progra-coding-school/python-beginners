@@ -1,0 +1,25 @@
+## Algorithm – Factory Quality Checker
+
+1. Start.
+2. Define the functions:
+   - get_number(message, lowest, highest): keep asking until the user types a whole number from lowest to highest. Give it back as an integer.
+   - get_yes_no(message): keep asking until the user types y or n. Give back the answer.
+3. Set MIN_WEIGHT = 495, MAX_WEIGHT = 505 and TARGET_PERCENT = 90.
+4. Display the title and the rules for a good bottle.
+5. Get total, the number of bottles in the batch (1 to 50).
+6. Set passed, underweight, overweight and cap_open to 0. Make an empty list called failed_bottles.
+7. For each bottle from 1 to total:
+   - Get the weight and whether the cap is sealed.
+   - Make an empty list called problems.
+   - If the weight is less than MIN_WEIGHT, add "underweight" to problems and add 1 to underweight.
+   - Otherwise, if the weight is more than MAX_WEIGHT, add "overweight" to problems and add 1 to overweight.
+   - If the cap is not sealed, add "cap open" to problems and add 1 to cap_open.
+   - If problems is empty, display "PASS" and add 1 to passed.
+   - Otherwise, display "FAIL" with the problems, and add the bottle number to failed_bottles.
+8. Calculate failed = total - passed, and pass_percent = passed × 100 ÷ total.
+9. Display the batch report: all the counts, the failed bottle numbers and the pass percentage.
+10. If pass_percent is TARGET_PERCENT or more, display "GOOD BATCH!".
+11. Otherwise, display "ALERT! Stop the machine and call the engineer."
+12. Stop.
+
+**Note for students:** `lowest <= int(text) <= highest` checks both limits in one line. Notice that the weight check uses if/elif (a bottle cannot be underweight AND overweight), but the cap check is a separate if, because a bottle CAN be underweight AND have its cap open.

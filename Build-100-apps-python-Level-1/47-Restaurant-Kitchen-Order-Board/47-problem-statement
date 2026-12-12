@@ -1,0 +1,42 @@
+Problem Statement: Restaurant Kitchen Order Board 🍽️👨‍🍳
+
+1. Annapoorna Tiffin Centre in Coimbatore is full every morning. Waiters
+ shout orders into the kitchen: "Table 4, two dosa!" "Table 7, pongal!"
+ The chef forgets some orders, and sometimes table 7 gets table 4's food.
+
+2. Big restaurants and food apps use a KITCHEN DISPLAY SYSTEM. Every
+ order is a ticket that moves along a board:
+      COOKING  →  READY TO SERVE  →  served (gone from the board)
+ Let's build a mini one.
+
+3. The menu card is a dictionary: code → [dish name, price].
+      MENU = {"1": ["Masala Dosa", 80], "2": ["Idli (2)", 40], ...}
+ Each order is a dictionary:
+      {"number": 1, "table": "4", "dishes": ["Masala Dosa"], "bill": 80}
+ Keep two LISTS: pending (cooking) and ready.
+
+4. Create these functions:
+   - show_menu_card(): display the codes, dishes and prices.
+   - show_board(pending, ready): display both lists like a board in the
+     kitchen. Show "(nothing)" for an empty list.
+
+5. Show a menu until the restaurant closes:
+   1. Take a new order : ask the table (1 to 10), then keep asking for
+      dish codes until the waiter presses Enter. Add up the bill. Add the
+      order to the END of pending.
+   2. Order cooked : move the OLDEST pending order (the first one) to
+      ready, and display "DING! Order ___ is READY."
+   3. Serve a ready order : ask the order number, find it in ready and
+      remove it. Add its bill to today's sales.
+   4. Show kitchen board.
+   5. Close : only if both lists are empty. Display the orders served and
+      the total sales.
+
+Your challenge: Build your own Kitchen Order Board using Python! 🥘🚀
+
+Think about it:
+- Why does the chef cook the OLDEST order first, but the waiter can serve
+  ANY ready order?
+- Swiggy and Zomato show "Preparing → Out for delivery". How is that
+  like this board?
+- How would you add a "Cancel order" option?

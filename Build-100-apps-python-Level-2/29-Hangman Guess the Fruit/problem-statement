@@ -1,0 +1,36 @@
+Problem Statement: Hangman – Guess the Fruit 🍉
+
+1. During the summer holidays, Amma brings home a basket of fruits every week.
+ Diya and Aarav play a game: one thinks of a fruit, the other guesses it
+ letter by letter.
+
+2. Now they want the COMPUTER to pick the secret fruit, so the game is fair!
+
+3. Store the fruits in a DICTIONARY: fruit name → a small hint.
+   Example: "guava" → "Green outside, eaten with salt and chilli powder."
+   Use random.choice() to pick one fruit.
+
+4. Show the word as blanks, one "_" for each letter.  Example: guava → _ _ _ _ _
+
+5. The player has 6 lives. In each turn:
+   - The player types ONE letter.
+   - It must be a single alphabet letter, and not guessed before.
+     Otherwise show a message and ask again (no life is lost).
+   - If the letter is in the fruit: show it in ALL its places
+     ("Yes! 'a' appears 2 time(s).")
+   - If not: lose 1 life and add the letter to the "Wrong letters" list.
+
+6. When lives drop to 3 or less, show the HINT to help the player.
+
+7. The game ends when:
+   - All letters are found → "You guessed it!"   Score = lives left × 10
+   - Lives become 0       → "Out of lives!" and reveal the fruit. Score = 0
+
+8. Display a Game Report: name, fruit, result, lives left, wrong letters and score.
+
+Your challenge: Build your own Hangman game using Python! 🍍🚀
+
+Think about it:
+- Which letters are the smartest to guess first? (Hint: vowels a, e, i, o, u)
+- Why do we keep a list of letters already guessed?
+- How would you add 5 more fruits? Which line(s) of code change?

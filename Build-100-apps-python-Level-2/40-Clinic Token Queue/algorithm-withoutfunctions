@@ -1,0 +1,74 @@
+Algorithm: Clinic Token Queue (Without Functions)
+
+1. Start the program.
+2. Store the settings in constants: MAX_TOKENS = 20, SENIOR_AGE = 60, CONSULT_MINUTES = 10
+   and PRIORITY = {"Emergency": 1, "Senior": 2, "Normal": 3} (smaller number goes first).
+3. Create an empty list queue (waiting patients) and an empty list seen. Set next_token = 1.
+4. Repeat (menu loop):
+   a. Display the menu with the number waiting and the tokens left (MAX_TOKENS − next_token + 1).
+      Get the choice.
+
+   b. If the choice is 1 (New patient):
+      - If next_token is more than MAX_TOKENS, display "Sorry, today's tokens are over."
+        and go back to the menu.
+      - Get the name. If it is empty → message, back to the menu.
+      - Get the age. If it is not a whole number from 1 to 120 → message, back to the menu.
+      - Ask "Emergency? (Y / N)":
+          Y → type = "Emergency"
+          N → type = "Senior" if age is 60 or more, otherwise "Normal"
+          anything else → message, back to the menu.
+      - Make the patient dictionary {"token", "name", "age", "type"}.
+      - Find the position: start with position = length of queue (the back).
+        For i from 0: if the priority of queue[i] is BIGGER than the new patient's,
+        set position = i and stop the loop.
+      - Insert the patient at that position. Add 1 to next_token.
+      - Display the token, name, type, position (position + 1)
+        and waiting time (position × 10 minutes).
+
+   c. If the choice is 2 (Call next patient):
+      - If the queue is empty, display "No patients waiting."
+      - Otherwise take out the FRONT patient (pop(0)), add them to seen and display
+        "Token __ - name, please go to the doctor's room."
+
+   d. If the choice is 3 (Show the queue):
+      - If the queue is empty, display "No patients waiting."
+      - Otherwise for each patient at position i: display i + 1, token, name, age, type
+        and waiting time (i × 10 minutes), lined up with ljust() and rjust().
+
+   e. If the choice is 4 (Check my token):
+      - Get the token number (whole number, else message).
+      - Look for it in the queue: if found, display its position and waiting time.
+      - If not found, look for it in seen: if found, display "Already seen by the doctor."
+      - If still not found, display "No such token."
+
+   f. If the choice is 5 (Close the clinic):
+      - Count the Emergency, Senior and Normal patients in seen.
+      - Display tokens given (next_token − 1), patients seen and the three counts.
+      - Display how many are still waiting and their tokens and names.
+      - Stop the menu loop.
+
+   g. Any other choice: display "Please choose 1 to 5."
+5. Stop the program.
+
+
+Example
+
+Action	Patient	Type	Queue after (front → back)
+New	T1 Aarav, 10	Normal	[T1]
+New	T2 Diya, 12	Normal	[T1, T2]
+New	T3 Raman, 65	Senior	[T3, T1, T2]              (goes before the first Normal)
+New	T4 Ravi, 30, Y	Emergency	[T4, T3, T1, T2]          (goes before everyone)
+New	T5 Lakshmi Amma, 70	Senior	[T4, T3, T5, T1, T2]      (after T3: same type, came later)
+
+Pos	Token	Name	Type	Wait
+1	4	Ravi	Emergency	0 min
+2	3	Raman	Senior	10 min
+3	5	Lakshmi Amma	Senior	20 min
+4	1	Aarav	Normal	30 min
+5	2	Diya	Normal	40 min
+
+Call next → T4 Ravi goes in.  Call next → T3 Raman goes in.
+Queue now: [T5, T1, T2]. Check token 1 → position 2, waiting 10 minutes.
+Check token 4 → Already seen by the doctor.
+
+Summary: Tokens given = 5, Seen = 2 (Emergency 1, Senior 1, Normal 0), Still waiting = 3

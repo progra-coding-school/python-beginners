@@ -1,0 +1,42 @@
+Problem Statement: Factor and Prime Finder 🔢
+
+1. Kabir's Grade 4 maths chapter is "Factors and Multiples". Meena ma'am
+ asks: "Find all the factors of 36. Then list all the prime numbers up
+ to 50."
+
+2. Kabir finds the factors of 36 easily: 1, 2, 3, 4, 6, 9, 12, 18, 36.
+ But checking every number up to 50 for primes takes him the whole
+ evening, and he still misses 47!
+
+3. Create a Python program that asks for a number from 2 to 500. If it
+ is outside this range: "Invalid! Please enter a number from 2 to 500."
+
+4. Find all the FACTORS of the number. A factor divides the number with
+ no remainder:
+   - Loop through every divisor from 1 to the number.
+   - If number % divisor == 0, add it to a list of factors.
+ Display the factors and how many there are.
+
+5. A PRIME number has exactly 2 factors: 1 and itself (like 7: 1, 7).
+ Any other number is a COMPOSITE number (like 6: 1, 2, 3, 6).
+   - 2 factors: "___ is a PRIME number. Only 1 and itself can divide it."
+   - Otherwise: "___ is NOT a prime number. It is a COMPOSITE number."
+
+6. Find ALL the prime numbers from 2 up to the number, using a loop
+ INSIDE a loop:
+   - The outer loop picks each candidate number.
+   - Start with is_prime = True.
+   - The inner loop tries dividing the candidate by 2, 3, 4 ... up to
+     candidate − 1. If any of them divides it, set is_prime = False.
+   - If is_prime is still True, add the candidate to the list of primes.
+
+7. Display the list of primes and how many there are.
+
+Your challenge: Build your own Factor and Prime Finder using Python! 🧮🚀
+
+Think about it:
+- Why is 1 NOT a prime number? (Hint: count its factors.)
+- Is 2 the only EVEN prime number? Why?
+- For 97, the inner loop tries 95 divisors. Do we really need to try all
+  of them? When could we stop early?
+- How many primes are there from 2 to 100? Guess first, then check!

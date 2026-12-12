@@ -1,0 +1,59 @@
+Pocket Money Splitter – Program 31
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the constant SAVINGS = "Savings".
+
+Step 3: Define a function get_plan():
+- Create and return the plan dictionary: category → percentage.
+
+Step 4: Define a function is_plan_valid(plan):
+- Add up all the percentages.
+- If the total is not 100, display an error and return False. Otherwise return True.
+
+Step 5: Define a function get_amount(question, allow_zero):
+- Repeat (while loop) with try/except:
+  - Get a number using the question.
+  - If it is more than 0 (or 0 when allow_zero is True), return it.
+  - Otherwise display an error message. If it is not a number, display "Please enter a number."
+
+Step 6: Define a function calculate_budgets(plan, pocket_money):
+- For each category, budget = pocket money × percentage ÷ 100. Display it.
+- Return the budgets dictionary.
+
+Step 7: Define a function get_actuals(plan):
+- For each category, ask how much was saved (Savings) or spent (others)
+  using get_amount(question, True).
+- Return the actuals dictionary.
+
+Step 8: Define a function get_status(category, budget, actual):
+- Savings: "Goal met!" if actual ≥ budget, otherwise "Saved Rs. X less". Overspend is 0.
+- Others: "OVER by Rs. X" (overspend = actual − budget), "Exactly on budget",
+  or "Under by Rs. X".
+- Return the status and the overspend amount.
+
+Step 9: Define a function get_rating(over_count, savings_goal_met):
+- No overspend and savings goal met: "Money Smart Star!"
+- 1 or fewer overspends: "Good Planner!"
+- Otherwise: "Make a better plan next month."
+
+Step 10: Define a function display_report(name, pocket_money, plan, budgets, actuals):
+- For each category, call get_status() and display the line.
+  Add spending to total_spent, count overspends and find the biggest overspend.
+- Display total spent, total saved and the left over (or the extra used).
+- Display the rating from get_rating() and the biggest overspend category.
+
+Step 11: Call get_plan(). If is_plan_valid() is False, stop the program.
+
+Step 12: Get the name.
+
+Step 13: Call get_amount() to get the pocket money (must be more than 0).
+
+Step 14: Call calculate_budgets() to get the budgets.
+
+Step 15: Call get_actuals() to get the actual amounts.
+
+Step 16: Call display_report() to display the Monthly Money Report.
+
+Step 17: Stop the program.

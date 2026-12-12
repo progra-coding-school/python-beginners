@@ -1,0 +1,49 @@
+Problem Statement: Pocket Money Splitter 💰
+
+1. Every month, Amma gives Aarav pocket money. By the 15th, it is all gone!
+ Most of it went on chips and ice creams, and nothing was saved.
+
+2. Amma suggests a plan: "Split your money into parts BEFORE you spend it."
+
+   Category              Share of pocket money
+   Savings                    30 %
+   Snacks                     20 %
+   Books & Stationery         20 %
+   Fun & Games                20 %
+   Gifts & Sharing            10 %
+
+3. Create a Python program that:
+   - Stores the plan in a DICTIONARY: category → percentage.
+   - Checks that the percentages add up to 100.
+   - Gets the name and the monthly pocket money.
+   - Budget for each category = pocket money × percentage ÷ 100.
+
+4. At the end of the month, ask how much was actually SPENT in each category
+ (for Savings, ask how much was actually SAVED).
+   - Amounts must be numbers and not negative. If not, ask again (use try/except).
+
+5. Status for each category:
+   - Savings:  saved ≥ budget → "Goal met!"   otherwise → "Saved Rs. X less"
+   - Others:   spent > budget → "OVER by Rs. X"
+               spent = budget → "Exactly on budget"
+               otherwise      → "Under by Rs. X"
+
+6. Totals:
+   - Money used = total spent + total saved
+   - If money used > pocket money: "You used more than you had!"
+   - Otherwise: Left over = pocket money − money used ("Add it to your savings!")
+
+7. Rating:
+   - No category over budget AND savings goal met: "Money Smart Star!"
+   - At most 1 category over budget:               "Good Planner!"
+   - Otherwise:                                    "Make a better plan next month."
+   Also show the category with the BIGGEST overspend (if any).
+
+8. Display a Monthly Money Report with all of the above.
+
+Your challenge: Build your own Pocket Money Splitter using Python! 💸🚀
+
+Think about it:
+- Why should savings be kept aside FIRST, before spending?
+- If Aarav gets Rs. 500, how much is his Snacks budget?
+- How would you change the plan if Diya wants 40% savings?

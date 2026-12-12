@@ -1,0 +1,58 @@
+Memory Number Game – Program 30
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Import the random and time modules.
+
+Step 3: Store the settings in constants: START_DIGITS = 3, MAX_DIGITS = 10, MAX_LIVES = 2,
+        SHOW_SECONDS = 3 and POINTS_PER_DIGIT = 10.
+
+Step 4: Define a function show_rules():
+- Display the game title and rules.
+
+Step 5: Define a function make_number(digits):
+- Start with an empty string.
+- Repeat digits times: add one random digit (0 to 9).
+- Return the number.
+
+Step 6: Define a function show_and_hide(level, number):
+- Display the level and the number with spaces between the digits.
+- Wait SHOW_SECONDS seconds using time.sleep().
+- Print 40 blank lines to hide the number.
+
+Step 7: Define a function count_matches(number, answer):
+- For each position i, if the answer has a digit there AND it is equal to
+  the number's digit, add 1 to matched.
+- Return matched.
+
+Step 8: Define a function get_rank(best):
+- 8 or more: "Memory Master!"; 6 or more: "Super Memory!";
+  4 or more: "Good Memory!"; otherwise: "Keep Practising!"
+
+Step 9: Define a function display_report(name, result, score, best, rank, history):
+- Display the Game Report and each entry of the round history.
+
+Step 10: Call show_rules(), get the player's name and wait for Enter.
+
+Step 11: Set digits = START_DIGITS, lives = MAX_LIVES, score = 0, best = 0,
+         history = empty list and level = 1.
+
+Step 12: While lives is greater than 0 AND digits is MAX_DIGITS or less:
+- Call make_number(digits) to get the number.
+- Call show_and_hide(level, number).
+- Get the answer and remove all spaces.
+- If the answer is correct: add digits × POINTS_PER_DIGIT to score, set best = digits,
+  add a "Correct" entry to history and add 1 to digits.
+- Otherwise: subtract 1 from lives, call count_matches(), display the correct
+  number, matched digits and lives left, and add a "Wrong" entry to history.
+- Add 1 to level.
+
+Step 13: If digits is more than MAX_DIGITS, result is "You beat every level!",
+         otherwise "Out of lives!"
+
+Step 14: Call get_rank(best) to get the rank.
+
+Step 15: Call display_report() to display the Game Report.
+
+Step 16: Stop the program.

@@ -1,0 +1,22 @@
+## Algorithm – Courier Parcel Tracker
+
+1. Start.
+2. Define the functions:
+   - get_tracking_id(parcels): ask for a Tracking ID and change it to capitals. If it is in parcels, give it back. Otherwise display "No parcel found" and give back "".
+   - show_parcel(tracking_id, parcel): display the receiver, city and status. Find the position of the status in STATUSES. Display each step with [X] if it is at or before that position, and [ ] if it is after.
+3. Make the list STATUSES = Booked, In Transit, Out for Delivery, Delivered.
+4. Make the parcels dictionary with two parcels. Set next_number = 1003.
+5. Display the title.
+6. Repeat:
+   - Display the menu and ask for a choice.
+   - If choice is 1: ask for the receiver and city. If either is empty, display a message. Otherwise make the ID "SWF" + next_number, add 1 to next_number, save the parcel with status "Booked" and display the ID.
+   - If choice is 2: get the Tracking ID. If it is found, show the parcel.
+   - If choice is 3: get the Tracking ID. If it is found:
+     - If the status is the last step, display "already Delivered".
+     - Otherwise change the status to the next step in STATUSES and display it.
+   - If choice is 4: display every parcel in a table. Count the delivered parcels and display the total, delivered and pending counts.
+   - If choice is 5: display "Goodbye!" and stop repeating.
+   - Otherwise: display "Please choose a number from 1 to 5."
+7. Stop.
+
+**Note for students:** This is a dictionary INSIDE a dictionary. `parcels["SWF1001"]` gives Meera's parcel, and `parcels["SWF1001"]["status"]` gives its status. `STATUSES.index("In Transit")` gives 1, so the next step is `STATUSES[2]`, "Out for Delivery".

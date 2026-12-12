@@ -1,0 +1,40 @@
+Problem Statement: Factory Quality Checker 🏭🍶
+
+1. "Neer Pure" is a water bottling plant in Hosur. A machine fills
+ thousands of 500 ml bottles every hour. Before the bottles go into
+ boxes, the QUALITY CONTROL (QC) team checks them.
+
+2. A bottle is GOOD only if:
+   - its weight is from 495 to 505 grams, AND
+   - its cap is sealed.
+ A bottle can fail for more than one reason, like "underweight, cap open".
+
+3. Ms. Kavya, the QC supervisor, checks a batch by hand and writes the
+ results in a notebook. At the end of the shift she adds everything up.
+ It is slow, and mistakes happen. Let the computer do the counting!
+
+4. Create these functions:
+   - get_number(message, lowest, highest): keep asking until the user
+     types a whole number from lowest to highest. Return it.
+   - get_yes_no(message): keep asking until the user types y or n.
+
+5. Ask how many bottles are in the batch (1 to 50). For each bottle,
+ ask its weight and whether the cap is sealed. Display PASS, or FAIL
+ with the reasons. Keep counts of passed, underweight, overweight and
+ cap-open bottles, and a list of the failed bottle numbers.
+
+6. Display a BATCH REPORT with all the counts and the pass percentage:
+      pass percentage = passed × 100 ÷ total
+
+7. If the pass percentage is 90 or more: "GOOD BATCH! Send it to the
+ packing section." Otherwise: "ALERT! Stop the machine and call the
+ engineer."
+
+Your challenge: Build your own Factory Quality Checker using Python! 🔍🚀
+
+Think about it:
+- Why does a factory stop the machine when too many bottles fail?
+- In real factories a SENSOR weighs every bottle and a camera checks the
+  cap. The computer program decides PASS or FAIL. Which part did you
+  write?
+- How would you add a third check, like "label stuck straight? (y/n)"?

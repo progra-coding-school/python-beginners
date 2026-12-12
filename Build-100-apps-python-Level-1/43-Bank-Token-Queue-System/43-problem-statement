@@ -1,0 +1,37 @@
+Problem Statement: Bank Token Queue System 🏦🎫
+
+1. Appa goes to the bank to deposit money. Many people are already
+ there. Earlier, everyone crowded around the counter and pushed. Now
+ there is a TOKEN MACHINE: you take a token, sit down, and wait until
+ your number is called. First come, first served!
+
+2. This "first come, first served" line is called a QUEUE. Banks,
+ hospitals, ration shops and even printers and websites use queues.
+ Let's build the token system for Bharat Co-operative Bank.
+
+3. Keep a LIST called queue. Each customer in the queue is a small list:
+      [token number, name, service]       e.g. [101, "Ramesh", "Deposit"]
+ Tokens start at 101. Services: 1. Deposit  2. Withdrawal
+ 3. Passbook update.
+
+4. Create a function show_queue(queue) that shows "Nobody is waiting."
+ or lists every waiting customer with their position.
+
+5. Show a menu until the counter is closed:
+   1. Take a token : ask the name and service. ADD the customer to the
+      END of the queue with .append(). Show the token number, the number
+      of people ahead, and the waiting time (5 minutes per person).
+   2. Call next customer : REMOVE the customer at the FRONT with
+      .pop(0) and display "TOKEN ___ PLEASE COME TO COUNTER 1". If the
+      queue is empty, say so.
+   3. Show waiting list.
+   4. Close the counter : display how many customers were served today,
+      and how many are still waiting.
+
+Your challenge: Build your own Token Queue System using Python! 🎟️🚀
+
+Think about it:
+- Why do we add at the END and remove from the FRONT? What would happen
+  if we removed from the end instead?
+- Where else have you seen a token or queue system?
+- How would you add a second counter, or let senior citizens go first?

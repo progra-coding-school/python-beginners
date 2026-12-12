@@ -1,0 +1,46 @@
+Problem Statement: Bookshelf Organiser 📚
+
+1. Diya is the class librarian this term. The class library has books
+ piled up everywhere. Meena ma'am says, "Diya, please arrange the books.
+ Sometimes we need them by TITLE, sometimes by AUTHOR, and sometimes we
+ want the NEWEST books first."
+
+2. Arranging the shelf three different ways, again and again, would take
+ forever! Diya decides to organise the books on the computer first.
+
+3. Store each book as a dictionary, in a list:
+   {"title": "Malgudi Days", "author": "R. K. Narayan", "year": 1943}
+ Add at least 5 books.
+
+4. Create small functions that tell Python WHAT to sort by:
+     def get_title(book):
+         return book["title"]
+ Make get_title, get_author and get_year.
+ Then: sorted(books, key=get_title) sorts the books by title.
+ Add reverse=True to sort from biggest to smallest.
+
+5. Create a function show_books(book_list) that displays the books in
+ neat columns (No., Title, Author, Year) using .ljust(), and the total.
+
+6. Create a menu that keeps coming back until the user chooses 7:
+     1. Show all books
+     2. Sort by title (A to Z)
+     3. Sort by author (A to Z)
+     4. Sort by year (newest first)
+     5. Find books by an author
+     6. Add a new book
+     7. Exit
+
+7. For Find: show every book whose author contains the search text
+ (ignore capitals), or "No books found by that author."
+ For Add: check the title and author are not empty, and the year has
+ only digits (use .isdigit()). Then add the new book to the list.
+
+Your challenge: Build your own Library Organiser using Python! 📖🚀
+
+Think about it:
+- After you sort by title (choice 2), choose 1 again. Are the books still
+  sorted? Why not? (Hint: sorted() makes a NEW list.)
+- Two books are by R. K. Narayan. When you sort by author, which one
+  comes first? Why?
+- Can you add "Sort by year (oldest first)"? What would you change?

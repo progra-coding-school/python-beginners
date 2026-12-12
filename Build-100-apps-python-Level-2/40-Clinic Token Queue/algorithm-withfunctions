@@ -1,0 +1,59 @@
+Clinic Token Queue – Program 40
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the settings in constants: MAX_TOKENS = 20, SENIOR_AGE = 60, CONSULT_MINUTES = 10
+and PRIORITY = {"Emergency": 1, "Senior": 2, "Normal": 3}.
+
+Step 3: Define a function show_menu(waiting, tokens_left):
+- Display the menu with the number waiting and tokens left. Return the choice.
+
+Step 4: Define a function get_whole_number(question):
+- Return the whole number entered, or None (with a message) if it is not one.
+
+Step 5: Define a function get_patient_type(age):
+- Ask "Emergency? (Y / N)". Y → "Emergency". N → "Senior" (age 60+) or "Normal".
+- Anything else → message and return "".
+
+Step 6: Define a function find_position(queue, kind):
+- For i from 0: if the priority of queue[i] is BIGGER than kind's priority, return i.
+- If no such patient, return the length of the queue (the back).
+
+Step 7: Define a function add_patient(queue, next_token):
+- If next_token is more than MAX_TOKENS → "tokens are over", return next_token.
+- Get the name (not empty), the age (1 to 120) and call get_patient_type().
+  If anything is wrong, return next_token (no token used).
+- Make the patient dictionary. Call find_position() and insert the patient there.
+- Display the token, position and waiting time. Return next_token + 1.
+
+Step 8: Define a function call_next(queue, seen):
+- If the queue is empty → "No patients waiting."
+- Otherwise pop(0) the front patient, add them to seen and call them to the doctor's room.
+
+Step 9: Define a function show_queue(queue):
+- Display position, token, name, age, type and waiting time (i × 10 minutes) for each patient.
+
+Step 10: Define a function check_token(queue, seen):
+- Get the token number. Search the queue (show position and wait), then seen
+  ("Already seen by the doctor"). If not found anywhere → "No such token."
+
+Step 11: Define a function count_types(seen):
+- Return a dictionary with how many Emergency, Senior and Normal patients were seen.
+
+Step 12: Define a function show_summary(tokens_given, queue, seen):
+- Call count_types(). Display tokens given, patients seen, the counts
+  and the patients still waiting.
+
+Step 13: Create queue = [], seen = [] and next_token = 1.
+
+Step 14: Repeat (menu loop):
+- Call show_menu() with len(queue) and MAX_TOKENS − next_token + 1.
+- 1 → next_token = add_patient(queue, next_token)
+- 2 → call_next()
+- 3 → show_queue()
+- 4 → check_token()
+- 5 → show_summary(next_token − 1, queue, seen) and stop the loop.
+- Anything else → "Please choose 1 to 5."
+
+Step 15: Stop the program.

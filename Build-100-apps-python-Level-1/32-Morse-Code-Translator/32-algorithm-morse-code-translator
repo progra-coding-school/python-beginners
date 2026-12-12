@@ -1,0 +1,28 @@
+## Algorithm – Morse Code Translator (Two-Way Dictionary)
+
+1. Start.
+2. Create a dictionary morse_code: each letter a–z and digit 0–9 → its Morse code.
+3. Create an empty dictionary letter_for_code. For each letter in morse_code, store the opposite pair: its code → the letter. (This turns the dictionary around.)
+4. Define the functions:
+   - to_morse(message):
+     - Make an empty list of Morse words.
+     - Split the message (in small letters) into words. For each word:
+       - For each letter, take its code from morse_code (or "?" if it has no code).
+       - Join the codes with a space, and add this to the list of Morse words.
+     - Give back the Morse words joined with " / ".
+   - from_morse(morse):
+     - Make an empty list of words.
+     - Split the Morse text at every "/". For each Morse word:
+       - Split it at the spaces. For each code, take its letter from letter_for_code (or "?" if not found).
+       - Add the word to the list.
+     - Give back the words joined with spaces.
+5. Display the title. Set choice to empty.
+6. Repeat while the choice is NOT "3":
+   - Display the menu and get the choice.
+   - If "1": get the message and display to_morse(message).
+   - Otherwise, if "2": get the Morse code and display from_morse(morse) in capitals.
+   - Otherwise, if "3": display "BYE" in Morse code.
+   - Otherwise: display "Invalid choice!"
+7. Stop.
+
+**Note for students:** A dictionary only looks things up ONE way: from key to value. To go back from value to key, we build a SECOND dictionary with the pairs turned around. Splitting twice (first at "/", then at spaces) breaks the Morse code into words, then into letters.

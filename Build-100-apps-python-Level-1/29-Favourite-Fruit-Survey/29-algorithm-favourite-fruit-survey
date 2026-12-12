@@ -1,0 +1,24 @@
+## Algorithm – Favourite Fruit Survey (Counting with a Dictionary)
+
+1. Start.
+2. Display the title and the instructions.
+3. Create an empty dictionary called counts. Set total = 0.
+4. Get the first fruit. Remove extra spaces and change it to small letters.
+5. Repeat while the fruit is NOT "done":
+   - If the fruit is empty: display "Please type a fruit name."
+   - Otherwise:
+     - Add 1 to this fruit's count in the dictionary (start from 0 if the fruit is new).
+     - Add 1 to total.
+   - Get the next fruit, remove extra spaces and change it to small letters.
+6. If total is 0:
+   - Display "No one answered the survey!"
+7. Otherwise:
+   - For each fruit in A to Z order: display the fruit, a bar of stars and its count.
+   - Highest = the biggest count in the dictionary.
+   - Make an empty list called winners. For each fruit, if its count equals highest, add it to winners.
+   - Display how many different fruits were named.
+   - If there is only one winner: display "The class favourite is ___".
+   - Otherwise: display "It's a tie between ___" with all the winners.
+8. Stop.
+
+**Note for students:** `counts.get(fruit, 0)` gives the fruit's count, or 0 if the fruit is not in the dictionary yet. So `counts[fruit] = counts.get(fruit, 0) + 1` works for both NEW and OLD fruits. We don't need to know the fruit names before the survey starts: the dictionary grows by itself!

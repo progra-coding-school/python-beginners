@@ -1,0 +1,26 @@
+## Algorithm – Factor and Prime Finder
+
+1. Start.
+2. Display the title "Factor and Prime Finder".
+3. Get a number from the user. Convert it into an integer.
+4. If the number is less than 2 or more than 500:
+   - Display "Invalid!"
+5. Otherwise:
+   - Make an empty list called factors.
+   - For each divisor from 1 to the number:
+     - If number % divisor is 0, add the divisor to factors.
+   - Display the factors and how many there are.
+   - If there are exactly 2 factors (1 and the number itself):
+     - Display that it is a PRIME number.
+   - Otherwise:
+     - Display that it is a COMPOSITE number.
+   - Make an empty list called primes.
+   - For each candidate from 2 to the number:
+     - Set is_prime = True.
+     - For each divisor from 2 to candidate − 1:
+       - If candidate % divisor is 0, set is_prime = False.
+     - If is_prime is still True, add the candidate to primes.
+   - Display all the primes and how many there are.
+6. Stop.
+
+**Note for students:** A factor divides a number with NO remainder (`% == 0`). A prime number has exactly 2 factors: 1 and itself. To find ALL the primes, we use a loop inside a loop: the outer loop picks each candidate number, and the inner loop tries to divide it. `is_prime` is a flag: it starts as True, and any divisor that works turns it False.

@@ -1,0 +1,61 @@
+Multiplication Table Tutor – Program 32
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Import the random and time modules.
+
+Step 3: Store the settings in constants: LOWEST_TABLE = 2, HIGHEST_TABLE = 20,
+        MAX_QUESTIONS = 20 and FAST_SECONDS = 5.
+
+Step 4: Define a function get_number_in_range(question, low, high):
+- Repeat (while loop) with try/except:
+  - Get a whole number. If it is from low to high, return it.
+  - Otherwise display "Please enter a number from low to high."
+  - If it is not a whole number, display "Please enter a whole number."
+
+Step 5: Define a function get_settings():
+- Get the name.
+- Use get_number_in_range() to get FROM (2–20), TO (FROM–20) and the number of questions (1–20).
+- Return all four.
+
+Step 6: Define a function ask_question(number, table, multiplier):
+- Note the start time.
+- Ask "table x multiplier = " (repeat until a whole number is typed).
+- Return the reply and the time taken.
+
+Step 7: Define a function add_mistake(table_mistakes, table):
+- If the table is already in the dictionary, add 1 to it, otherwise set it to 1.
+
+Step 8: Define a function get_rank(percentage, average_time):
+- 100% AND average under FAST_SECONDS: "Maths Wizard!"; 80% or more: "Table Star!";
+  50% or more: "Getting There!"; otherwise: "Practise Daily!"
+
+Step 9: Define a function find_weakest_table(table_mistakes):
+- Go through the dictionary and keep the table with the most mistakes.
+- Return the table and its number of mistakes.
+
+Step 10: Define a function print_table(table):
+- Print table x 1 to table x 10.
+
+Step 11: Define a function display_report(name, from_table, to_table, correct,
+         total_questions, total_time, mistakes, table_mistakes):
+- Calculate the percentage and average time.
+- Display the report and the rank from get_rank().
+- If there are no mistakes, display "No mistakes. Excellent work!"
+- Otherwise display each mistake, call find_weakest_table() and print_table().
+
+Step 12: Call get_settings() to get the name, FROM, TO and number of questions.
+
+Step 13: Set correct = 0, mistakes = empty list, table_mistakes = empty dictionary,
+         total_time = 0.
+
+Step 14: For each question number:
+- Pick a random table (FROM to TO) and multiplier (1 to 10). answer = table × multiplier.
+- Call ask_question() to get the reply and time taken. Add the time to total_time.
+- If correct, add 1 to correct.
+- Otherwise display the answer, add the mistake to the list and call add_mistake().
+
+Step 15: Call display_report() to display the Practice Report.
+
+Step 16: Stop the program.

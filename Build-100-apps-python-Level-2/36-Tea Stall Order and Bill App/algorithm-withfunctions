@@ -1,0 +1,57 @@
+Tea Stall Order & Bill App – Program 36
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the settings in constants: GST_PERCENT = 5, MAX_QUANTITY = 20
+        and NOTES = [500, 200, 100, 50, 20, 10, 5, 2, 1].
+
+Step 3: Define a function get_menu():
+- Return the menu dictionary: code → {"name", "price"}.
+
+Step 4: Define a function ask_new_customer():
+- Repeat until y or n is typed. Return True for y, False for n.
+
+Step 5: Define a function show_menu(menu):
+- Display each code, item and price.
+
+Step 6: Define a function add_to_count(counts, code, quantity):
+- If the code is in counts, add the quantity to it, otherwise set it to the quantity.
+  (Used for each customer's order AND the day's items_sold.)
+
+Step 7: Define a function take_order(menu):
+- Repeat: get the item code (0 = done → return the order), check it,
+  get the quantity (1 to 20), and call add_to_count(order, code, quantity).
+
+Step 8: Define a function print_bill(menu, customer, order):
+- Display each item and amount. Calculate subtotal, GST (5%) and total = int(subtotal + GST + 0.5).
+- Display them and return the total.
+
+Step 9: Define a function get_cash(total):
+- Repeat until the cash given is at least the total. Return it.
+
+Step 10: Define a function show_change(change):
+- Display the change. For each note in NOTES: count = remaining // note,
+  display it if count > 0, remaining = remaining % note.
+
+Step 11: Define a function find_best_seller(items_sold):
+- Return the code and quantity of the item with the biggest quantity.
+
+Step 12: Define a function display_summary(menu, customers_served, total_sales,
+         items_sold, biggest_bill, biggest_customer):
+- If no customers, display "No customers today."
+- Otherwise display customers served, total sales, items sold,
+  the best-selling item and the biggest bill.
+
+Step 13: Call get_menu() and set the day totals to 0 / empty.
+
+Step 14: While ask_new_customer() is True:
+- Get the customer's name and call show_menu().
+- Call take_order(). If the order is empty, display "No order taken." and continue.
+- Call print_bill() to get the total, get_cash() to get the cash,
+  and show_change(cash − total).
+- Update customers_served, total_sales, items_sold (add_to_count) and the biggest bill.
+
+Step 15: Call display_summary() to display the End of the Day Summary.
+
+Step 16: Stop the program.

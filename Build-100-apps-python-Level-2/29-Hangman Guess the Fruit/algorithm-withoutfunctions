@@ -1,0 +1,47 @@
+Algorithm: Hangman – Guess the Fruit (Without Functions)
+
+1. Start the program.
+2. Import the random module.
+3. Store the settings in constants: MAX_LIVES = 6, HINT_AT_LIVES = 3 and POINTS_PER_LIFE = 10.
+4. Create a dictionary of fruits: fruit name → hint.
+5. Pick a secret fruit using random.choice() and get its hint.
+6. Display the number of letters and the rules. Get the player's name.
+7. Set lives = MAX_LIVES, guessed = empty list, wrong_letters = empty list, won = False.
+8. While lives is greater than 0:
+   a. Build the display: for each letter of the fruit, show the letter if it is
+      in guessed, otherwise show "_".
+   b. Display the word, the lives (hearts) and the wrong letters.
+   c. If lives is HINT_AT_LIVES or less, display the hint.
+   d. Repeat (while loop) until a new letter is typed:
+      - Get a letter, remove spaces and change it to small letters.
+      - If it is not exactly 1 alphabet letter, display "Please type ONE letter".
+      - Otherwise, if it is already in guessed or wrong_letters, display "You already guessed".
+      - Otherwise, stop asking.
+   e. If the letter is in the fruit:
+      - Add it to guessed and display how many times it appears (word.count()).
+   f. Otherwise:
+      - Add it to wrong_letters, subtract 1 from lives.
+   g. Check whether every letter of the fruit is in guessed.
+      If yes, set won = True and stop the loop.
+9. Find the result:
+   - If won: result is "You guessed it! Well done!" and score = lives × POINTS_PER_LIFE.
+   - Otherwise: result is "Out of lives! Better luck next time." and score = 0.
+10. Display the Game Report: name, fruit, result, lives left, wrong letters and score.
+11. Stop the program.
+
+
+Example (suppose the computer picks "guava")
+
+Start: _ _ _ _ _   Lives: 6
+
+Letter	In "guava"?	Display after	Lives
+a	Yes (2 times)	_ _ a _ a	6
+e	No	_ _ a _ a	5
+u	Yes (1 time)	_ u a _ a	5
+t	No	_ u a _ a	4
+s	No	_ u a _ a	3   → Hint shown: "Green outside, eaten with salt and chilli powder."
+g	Yes	g u a _ a	3
+v	Yes	g u a v a	3   → All letters found!
+
+Result: You guessed it!   Score = 3 × 10 = 30
+Wrong Letters: e, t, s

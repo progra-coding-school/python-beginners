@@ -1,0 +1,57 @@
+Algorithm: Multiplication Table Tutor (Without Functions)
+
+1. Start the program.
+2. Import the random and time modules.
+3. Store the settings in constants: LOWEST_TABLE = 2, HIGHEST_TABLE = 20,
+   MAX_QUESTIONS = 20 and FAST_SECONDS = 5.
+4. Get the name.
+5. Get the FROM table (repeat until it is a whole number from 2 to 20).
+6. Get the TO table (repeat until it is a whole number from FROM to 20).
+7. Get the number of questions (repeat until it is a whole number from 1 to 20).
+8. Set correct = 0, mistakes = empty list, table_mistakes = empty dictionary
+   and total_time = 0.
+9. For each question number from 1 to the number of questions:
+   a. Pick table = random.randint(FROM, TO) and multiplier = random.randint(1, 10).
+   b. answer = table × multiplier.
+   c. Note the start time using time.time().
+   d. Ask "table x multiplier = " (repeat until a whole number is typed).
+   e. time taken = time.time() − start time. Add it to total_time.
+   f. If the reply is equal to the answer:
+      - Add 1 to correct and display "Correct!" with the time taken.
+   g. Otherwise:
+      - Display the correct answer.
+      - Add the question, answer and reply to the mistakes list.
+      - If the table is already in table_mistakes, add 1 to it, otherwise set it to 1.
+10. percentage = correct ÷ number of questions × 100.
+    average time = total_time ÷ number of questions.
+11. Find the rank:
+    - If percentage is 100 AND average time is less than FAST_SECONDS: "Maths Wizard!"
+    - Otherwise, if percentage is 80 or more: "Table Star!"
+    - Otherwise, if percentage is 50 or more: "Getting There!"
+    - Otherwise: "Practise Daily!"
+12. Display the name, tables practised, score, percentage, total time,
+    average time and rank.
+13. If there are no mistakes, display "No mistakes. Excellent work!"
+14. Otherwise:
+    - Display each mistake.
+    - Find the weakest table: go through table_mistakes and keep the table
+      with the most mistakes.
+    - Display the weakest table and print it from x1 to x10.
+15. Stop the program.
+
+
+Example
+
+Name: Aarav   Tables: 6 to 9   Questions: 5
+
+Q	Question	Reply	Result	Time
+1	7 x 8	56	Correct	3.1 sec
+2	9 x 6	56	Wrong (54)	6.0 sec
+3	6 x 7	42	Correct	2.4 sec
+4	9 x 7	72	Wrong (63)	5.5 sec
+5	8 x 4	32	Correct	3.0 sec
+
+table_mistakes = {9: 2}
+Score = 3 / 5 = 60%   → "Getting There!"
+Total time = 20.0 sec, Average = 20.0 ÷ 5 = 4.0 sec
+Weakest Table: 9 (2 mistakes) → print 9 x 1 = 9 ... 9 x 10 = 90

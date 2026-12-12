@@ -1,0 +1,64 @@
+Mall Parking Manager – Program 39
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the settings in constants: FLOORS = 3, SLOTS = 4, OPEN_HOUR = 9, CLOSE_HOUR = 22,
+RATES = {"Bike": 20, "Car": 40}, DAY_MAX = {"Bike": 100, "Car": 200} and EMPTY = "--".
+
+Step 3: Define a function create_parking():
+- Nested loops: make FLOORS rows, each with SLOTS "--". Return the 2D list.
+
+Step 4: Define a function count_free(parking):
+- Nested loops: count every "--". Return the count.
+
+Step 5: Define a function find_free_slot(parking):
+- Nested loops: return the floor and slot of the FIRST "--".
+- If there is none, return None, None.
+
+Step 6: Define a function show_menu(free):
+- Display the menu with the free slots. Return the choice.
+
+Step 7: Define a function get_hour(question, lowest, highest):
+- Get a whole number from lowest to highest. Return it, or None if it is wrong.
+
+Step 8: Define a function place(floor, slot):
+- Return "Floor (floor + 1), Slot (slot + 1)" (people count from 1, Python counts from 0).
+
+Step 9: Define a function park_vehicle(parking, parked):
+- Call find_free_slot(). If it is None, display "Sorry, parking is FULL!" and return.
+- Get the vehicle number in CAPITALS (not empty, not already parked) and the type (B or C).
+- Call get_hour() for the entry hour (9 to 21).
+- Put the number in parking[floor][slot], add the details to parked and display the ticket.
+
+Step 10: Define a function calculate_fee(kind, entry, exit_hour):
+- hours = exit − entry (at least 1). fee = hours × rate (never more than the day maximum).
+- Return hours and fee.
+
+Step 11: Define a function exit_vehicle(parking, parked):
+- Get the vehicle number (must be parked). Call get_hour() for the exit hour (entry to 22).
+- Call calculate_fee() and display the receipt.
+- Put "--" back in the slot and delete the vehicle from parked.
+- Return the fee and the type (or 0 and "" if nothing exited).
+
+Step 12: Define a function show_map(parking):
+- Display every floor and slot using center(), then call count_free().
+
+Step 13: Define a function find_vehicle(parked):
+- Get the vehicle number and display its place, or "not parked here".
+
+Step 14: Define a function show_summary(collection, bikes_exited, cars_exited, parked):
+- Display the collection, bikes and cars exited, and the vehicles still parked.
+
+Step 15: Call create_parking(). Make parked = {} and collection, bikes_exited, cars_exited = 0.
+
+Step 16: Repeat (menu loop):
+- Call show_menu() with count_free().
+- 1 → park_vehicle()
+- 2 → exit_vehicle(). Add the fee to collection and add 1 to bikes_exited or cars_exited.
+- 3 → show_map()
+- 4 → find_vehicle()
+- 5 → show_summary() and stop the loop.
+- Anything else → "Please choose 1 to 5."
+
+Step 17: Stop the program.

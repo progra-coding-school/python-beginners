@@ -1,0 +1,44 @@
+Problem Statement: Morse Code Translator 📡
+
+1. On a school trip to the Chennai port, the guide shows the class an old
+ ship's radio. "Before phones, ships talked using MORSE CODE: short beeps
+ (dots) and long beeps (dashes)."
+
+2. The guide taps: · · ·   – – –   · · ·  "That is SOS: help!" The whole
+ class is excited. Aarav and Diya want to send Morse messages to each
+ other. But they need a translator!
+
+3. Create a dictionary with the Morse code for every letter and digit:
+   "a": ".-",  "b": "-...",  "c": "-.-.",  ...  "9": "----."
+
+4. A dictionary only looks up ONE way: letter → code. To translate back,
+ build a SECOND dictionary with every pair turned around: code → letter.
+ Use a for loop to fill it.
+
+5. Write a function to_morse(message):
+   - Split the message into words. For each letter, find its code.
+   - Put a space between letters and " / " between words.
+   - A character with no Morse code (like !) becomes "?".
+   "sos help" → "... --- ... / .... . .-.. .--."
+
+6. Write a function from_morse(morse):
+   - Split the Morse code at "/" to get the words.
+   - Split each word at the spaces to get the codes.
+   - Find each code's letter in the turned-around dictionary ("?" if not
+     found).
+
+7. Create a menu that keeps coming back until the user chooses 3:
+     1. Message to Morse code
+     2. Morse code to message
+     3. Exit
+ When the user exits, say "bye" in Morse code!
+
+Your challenge: Build your own Morse Code Translator using Python! 🚢🚀
+
+Think about it:
+- Look at the codes for E and T. Why do you think the most common letters
+  in English got the SHORTEST codes?
+- What does this say? ".--. -.-- - .... --- -. / .. ... / ..-. ..- -."
+- Why do we need a / between words? What would happen without it?
+- Can you make the computer actually BEEP the code? (Hint: print("\a")
+  makes a beep on some computers.)

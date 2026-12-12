@@ -1,0 +1,49 @@
+Problem Statement: Crash-Proof Calculator 🛡️
+
+1. Remember the Times Table Quiz and the Cricket Scorer? If you typed
+ "abc" instead of a number, the program CRASHED with a long red error
+ message!
+
+2. Aarav showed his program to Thatha. Thatha typed "ten" by mistake, and
+ the program crashed. Thatha said, "A good program should never crash
+ just because someone made a small mistake!"
+
+3. Python has a way to catch mistakes BEFORE they crash the program:
+     try:
+         number = float(text)
+     except ValueError:
+         print("That is not a number!")
+ "try" means: try this, it might go wrong. "except" means: if this kind
+ of error happens, do THIS instead of crashing.
+
+4. Create a function get_number(question) that keeps asking until the
+ user types a real number:
+   - Use while True to keep asking.
+   - TRY to convert the text using float() and return it.
+   - If a ValueError happens: "Oops! '___' is not a number. Please try
+     again."
+
+5. Create a calculator with a menu that keeps coming back until the user
+ types q:
+     Operations:  +  -  x  /  //  %     (q to quit)
+ If the choice is not in the list: "Invalid operation! Please choose one
+ from the list."
+
+6. Get two numbers using get_number(), and calculate the answer.
+ Dividing by 0 causes a ZeroDivisionError. Catch it with try / except:
+ "Error! You cannot divide by 0. Nobody can, not even a computer!"
+
+7. Display the answer neatly, like "Answer: 7 / 2 = 3.5". (Use the tidy()
+ function from the Measurement Converter.)
+
+8. When the user types q: "Bye! I did not crash even once!"
+
+Your challenge: Build a calculator that NEVER crashes, using Python! 💪🚀
+
+Think about it:
+- Give your calculator to a friend and ask them to try to crash it. Can
+  they?
+- Which earlier programs in this course could crash? Pick one and fix it
+  using try / except.
+- What is the difference between ValueError and ZeroDivisionError? Can
+  you think of another kind of mistake a user could make?

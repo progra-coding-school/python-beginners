@@ -1,0 +1,26 @@
+## Algorithm – Memory Master (Number Memory Game)
+
+1. Start.
+2. Bring in the random and time modules.
+3. Define clear_screen(): print 60 empty lines to push the numbers off the screen.
+4. Display the title and the rules. Get the player's name.
+5. Set length = 3 and best = 0.
+6. Repeat forever:
+   - Wait for the player to press Enter.
+   - Make the sequence: start with empty text, and add one random digit (0–9) for each count up to length.
+   - Display the sequence with spaces between the digits.
+   - Wait for "length" seconds (more numbers = more time). Then clear the screen.
+   - Get the player's answer and remove any spaces.
+   - If the answer matches the sequence:
+     - best = length. Display "Perfect!"
+     - If length is 10: display "MEMORY MASTER!" and BREAK.
+     - Add 1 to length.
+   - Otherwise:
+     - Display the real sequence and BREAK.
+7. Display the player's best length.
+8. If best is 8 or more: display "MEMORY MASTER!"
+9. Otherwise, if best is 5 or more: display "SHARP MIND!"
+10. Otherwise: display "KEEP TRAINING!"
+11. Stop.
+
+**Note for students:** `time.sleep(3)` pauses the program for 3 seconds. Printing many empty lines is a simple way to "clear" the screen, so the player cannot look back at the numbers (no scrolling up!). The game gets harder every round, because the sequence grows by one number each time.

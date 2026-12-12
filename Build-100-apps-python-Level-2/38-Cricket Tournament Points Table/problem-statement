@@ -1,0 +1,42 @@
+Problem Statement: Cricket Tournament Points Table 🏏🏆
+
+1. Every summer holiday, the colony runs a cricket tournament. Aarav is the
+ scorer. He keeps the points table on a chart paper, and every evening there
+ is an argument: "Who plays whom next?" "Who is on top?" "Who goes to the final?"
+
+2. Build a Python program to run the whole tournament.
+
+3. Get the number of teams (3 to 6) and each team's name
+ (not empty, not repeated). Example: Anna Nagar Tigers, Velachery Lions...
+
+4. Make the FIXTURES: every team plays every other team ONCE.
+   Use NESTED LOOPS: team i plays team j only when j comes after i.
+     4 teams → 6 matches   (A-B, A-C, A-D, B-C, B-D, C-D)
+
+5. For each match, enter the result:
+     1 = first team won   2 = second team won   3 = tie / no result
+   Points: Win = 2, Tie / No result = 1, Loss = 0
+
+6. Keep a DICTIONARY for each team:
+   played, won, lost, tied, points, and "form" (a list like W, L, T)
+
+7. Sort the POINTS TABLE:
+   - More points first
+   - If points are equal: more wins first
+   - If still equal: alphabetical order of the name
+   Display it neatly in columns (use ljust() / rjust()).
+
+8. The TOP 2 teams play the FINAL. Enter the final's result
+ (1 or 2 only; a final cannot end in a tie — they play a Super Over!)
+ and announce the CHAMPION.
+
+9. Also show:
+   - Total matches played, and how many were ties / no results
+   - The team with the most wins in the league
+
+Your challenge: Run your own colony tournament using Python! 🏏🚀
+
+Think about it:
+- How many matches for 5 teams? For 6? Can you find the pattern? (Hint: n × (n − 1) ÷ 2)
+- Why does the inner loop start from i + 1 and not from 0?
+- Two teams have 6 points each. Who should be ranked higher, and why?

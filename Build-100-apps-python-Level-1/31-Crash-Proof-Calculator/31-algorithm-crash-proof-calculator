@@ -1,0 +1,24 @@
+## Algorithm – Crash-Proof Calculator (Using try and except)
+
+1. Start.
+2. Define the functions:
+   - get_number(question): keep repeating:
+     - Ask the question and get the text.
+     - TRY to convert the text into a decimal number. If it is a normal (finite) number, give it back; otherwise display "Please type a normal number."
+     - If that fails (a ValueError): display "Oops! ... is not a number." and ask again.
+   - tidy(number): if the number is too big to be normal, give it back unchanged; otherwise, if the number has no decimal part, give it back as a whole number; otherwise round it to 3 decimal places.
+3. Display the title. Set choice to empty.
+4. Repeat while the choice is NOT "q":
+   - Display the operations and get the choice (remove spaces, small letters).
+   - If the choice is "q": display "Bye!"
+   - Otherwise, if the choice is not one of + - x / // %: display "Invalid operation!"
+   - Otherwise:
+     - Get the first number and the second number using get_number().
+     - TRY:
+       - Calculate the answer using the chosen operation.
+       - Display the answer.
+     - If dividing by 0 fails (a ZeroDivisionError):
+       - Display "You cannot divide by 0."
+5. Stop.
+
+**Note for students:** `try` means "try this, it might go wrong". `except` means "if THIS kind of error happens, do this instead of crashing". `ValueError` happens when `float("abc")` fails. `ZeroDivisionError` happens when we divide by 0. `while True` repeats forever, until `return` gives back a good number and leaves the function.

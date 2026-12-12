@@ -1,0 +1,41 @@
+Problem Statement: Warehouse Stock Manager 🏭📦
+
+1. Mr. Ravi runs "Sri Ganesh Stationery Wholesale", a big warehouse in
+ Chennai. Every day, lorries bring boxes of notebooks, pens and pencils
+ from the factory, and every day he sends orders to small shops.
+
+2. Ravi writes everything in a thick register. Last week a shop ordered
+ 50 scales, he promised them, and then found only 15 on the shelf! Real
+ companies use STOCK (inventory) software so this never happens. Let's
+ build a mini version.
+
+3. Store the stock in a DICTIONARY: item name → quantity.
+      stock = {"notebook": 120, "pen": 300, "pencil": 250,
+               "eraser": 40, "scale": 15}
+ Keep a REORDER_LEVEL of 20. Below this, the item is "running low".
+
+4. Create these functions:
+   - get_quantity(message): keep asking until the user types a whole
+     number bigger than 0. Return it as an integer.
+   - get_item(stock): keep asking until the user types an item that is
+     in the stock. Return the item name.
+   - show_stock(stock): display every item and its quantity in a table.
+
+5. Show a menu again and again until the user chooses Exit:
+   1. View stock
+   2. Stock IN  : goods arrive. Add the quantity to the item.
+   3. Stock OUT : an order goes to a shop. If there is not enough stock,
+                  say "Order NOT sent." Otherwise subtract it. If the item
+                  drops below the reorder level, show a WARNING.
+   4. Low stock report : list every item below the reorder level.
+   5. Add a new item : only if it is not already in the stock.
+   6. Exit
+
+Your challenge: Build your own Warehouse Stock Manager using Python! 🚚🚀
+
+Think about it:
+- Why must the program check the stock BEFORE sending an order?
+- Supermarkets like DMart and online stores like Amazon have millions of
+  items. How does a computer help them know what to reorder?
+- How could you also store the PRICE of each item and show the total
+  value of the warehouse?

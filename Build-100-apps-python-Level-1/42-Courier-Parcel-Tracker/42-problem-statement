@@ -1,0 +1,40 @@
+Problem Statement: Courier Parcel Tracker 📦🚚
+
+1. Amma ordered a saree online. The website gave her a TRACKING ID, and
+ every day she checks where the parcel is: Booked → In Transit → Out for
+ Delivery → Delivered. How does the courier company know?
+
+2. At the SwiftParcel Couriers hub in Chennai, every parcel gets a
+ unique Tracking ID like SWF1001. As the parcel moves, workers update
+ its status. Let's build a mini tracking system.
+
+3. Keep the steps in a list, in order:
+      STATUSES = ["Booked", "In Transit", "Out for Delivery", "Delivered"]
+ Store the parcels in a DICTIONARY: Tracking ID → details of the parcel.
+      "SWF1001": {"receiver": "Meera", "city": "Madurai",
+                  "status": "In Transit"}
+
+4. Create these functions:
+   - get_tracking_id(parcels): ask for an ID (change it to CAPITALS). If
+     it is in parcels, return it. Otherwise display "No parcel found"
+     and return "".
+   - show_parcel(tracking_id, parcel): display the details and a
+     progress line like:
+       [X] Booked  [X] In Transit  [ ] Out for Delivery  [ ] Delivered
+
+5. Show a menu until the user chooses Exit:
+   1. Book a new parcel : make the next ID (SWF1003, SWF1004 ...) and
+      save the parcel with status "Booked".
+   2. Track a parcel.
+   3. Update status : move the parcel to the NEXT step. A delivered
+      parcel cannot move any further.
+   4. Show all parcels, with the count of delivered and pending.
+   5. Exit
+
+Your challenge: Build your own Parcel Tracker using Python! 🔍🚀
+
+Think about it:
+- Why must every Tracking ID be DIFFERENT? What would go wrong if two
+  parcels had the same ID?
+- Why does STATUSES.index(...) help us find the next step?
+- How would you add a "Returned" status for when nobody is at home?

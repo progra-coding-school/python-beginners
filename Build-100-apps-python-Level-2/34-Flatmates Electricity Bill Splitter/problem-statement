@@ -1,0 +1,45 @@
+Problem Statement: Flatmates Electricity Bill Splitter ⚡🏠
+
+1. Aarav's elder cousin Karthik shares a flat in Bengaluru with 3 friends.
+ Every month, they fight over the electricity bill!
+   "I was away for 10 days!"   "But YOUR room has the AC!"
+
+2. To be fair, each room has its own small SUB-METER. Only the common area
+ (kitchen, fridge, hall fan, geyser) is shared equally.
+
+3. Get the details (check every input, ask again if wrong):
+   - Number of flatmates (2 to 6)
+   - Main meter: previous reading and current reading (current must be bigger)
+   - Rate per unit in Rs. (more than 0) and the fixed monthly charge in Rs. (0 or more)
+   - For each flatmate: name (not empty, not repeated) and units on their room sub-meter
+
+4. Calculate:
+   - Total units  = current reading − previous reading
+   - Room units   = sum of all the sub-meter units
+     (If room units are MORE than total units, the readings are wrong:
+      show an error and enter the room units again.)
+   - Common units = total units − room units
+   - Common share = common units ÷ number of flatmates
+
+5. For each flatmate:
+   - Units used    = room units + common share
+   - Energy cost   = units used × rate
+   - Fixed share   = fixed charge ÷ number of flatmates
+   - Amount to pay = energy cost + fixed share
+
+6. Store each flatmate as a DICTIONARY in a LIST.
+
+7. Display a Bill Split Report:
+   - Total units, room units, common units and the total bill
+     (total units × rate + fixed charge)
+   - For each flatmate: room units, share of common, total units and amount to pay
+   - Check: the sum of all payments must equal the total bill
+   - Who used the MOST power
+   - A power tip for anyone whose room units are more than 1.5 × the average room units
+
+Your challenge: Build your own Bill Splitter using Python! 💡🚀
+
+Think about it:
+- Why is splitting the bill equally unfair when one room has an AC?
+- Why do we share the COMMON units equally, but not the room units?
+- If the sum of payments is Rs. 0.01 different from the bill, why might that happen?

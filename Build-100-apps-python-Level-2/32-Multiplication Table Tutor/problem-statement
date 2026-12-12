@@ -1,0 +1,41 @@
+Problem Statement: Multiplication Table Tutor ✖️
+
+1. Diya's maths teacher says: "If you know your tables by heart, maths becomes
+ super easy!" But reading tables again and again is boring.
+
+2. Aarav has an idea: "Let the computer ask RANDOM table questions, like a
+ quiz. It can also tell us which tables we still need to practise!"
+
+3. Create a Python program that asks:
+   - The player's name.
+   - Which tables to practise: FROM table and TO table (between 2 and 20,
+     and FROM must not be bigger than TO).
+   - How many questions (1 to 20).
+   All numbers must be checked. If wrong, ask again (use try/except).
+
+4. For each question:
+   - Pick a table using random.randint(FROM, TO) and a multiplier from 1 to 10.
+   - Ask: "7 x 8 = ?"
+   - Measure how long the player takes to answer (use time.time()).
+   - Correct → "Correct!"   Wrong → show the right answer and remember the mistake.
+
+5. Count the mistakes for each table using a DICTIONARY (table → mistakes).
+
+6. At the end, show:
+   - Score (correct out of total) and percentage
+   - Total time and average time per question
+   - Rank:
+       100% and average under 5 seconds: "Maths Wizard!"
+       80% or more:                      "Table Star!"
+       50% or more:                      "Getting There!"
+       Otherwise:                        "Practise Daily!"
+   - The list of mistakes with the correct answers
+   - The WEAKEST table (most mistakes), and print that full table (x1 to x10)
+     so the player can revise it.
+
+Your challenge: Build your own Table Tutor using Python! 🔢🚀
+
+Think about it:
+- Why do we pick the questions RANDOMLY instead of in order (7x1, 7x2, 7x3...)?
+- How does a dictionary help us count mistakes for each table?
+- How would you add a "Speed Round" where each answer must come in 3 seconds?

@@ -1,0 +1,45 @@
+Problem Statement: Diwali Crackers Budget Shop 🎆🪔
+
+1. Diwali is coming! Appa gives Aarav and Diya a budget for crackers and says:
+ "Buy what you like, but do NOT go over the budget, and only GREEN crackers!"
+
+2. At the shop, they keep adding boxes and lose track of the total.
+ They need a program that works like a shop counter with a budget check.
+
+3. Store the items in a DICTIONARY: item code → {"name": ..., "price": ...}
+
+   Code  Item (green crackers)          Price (Rs.)
+    1    Sparklers (box of 10)              60
+    2    Flower Pots (box of 5)            120
+    3    Ground Chakkar (box of 10)        100
+    4    Pencil Crackers (box of 10)        80
+    5    Twinkling Star (box of 10)         70
+    6    Colour Matches (pack)              30
+
+4. Get the name and the budget (a number more than 0).
+
+5. Show a MENU again and again (loop) until the customer checks out:
+   1. Add an item     → choose a code and quantity (1 to 10).
+                        If it goes over the budget, do NOT add it. Instead show:
+                        "Not enough budget! You can afford at most N box(es)."
+   2. Remove an item  → choose a code that is in the cart and how many to remove.
+   3. View cart       → show the items, quantities, amounts, total and budget left.
+   4. Checkout        → print the bill and stop.
+   Any wrong input → show a message and show the menu again.
+
+6. Keep the cart in a DICTIONARY: item code → quantity.
+
+7. The bill:
+   - Each item: name, quantity, price, amount
+   - Subtotal
+   - Diwali discount: 10% if the subtotal is Rs. 500 or more
+   - Total to pay, and money left from the budget
+   - Fire safety tips (always!)
+   - If the cart is empty at checkout: "No crackers bought. Happy and quiet Diwali!"
+
+Your challenge: Build your own Diwali Shop using Python! 🪔🚀
+
+Think about it:
+- Why do we check the budget BEFORE adding an item, not after?
+- With Rs. 250 left, how many Flower Pots can you afford? (Use //)
+- The discount is given AFTER shopping. Can the total after discount be used to buy more?

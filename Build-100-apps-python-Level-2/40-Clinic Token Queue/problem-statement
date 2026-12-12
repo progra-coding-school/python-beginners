@@ -1,0 +1,53 @@
+Problem Statement: Clinic Token Queue 🏥🎫
+
+1. Dr. Meena's clinic in Madurai is crowded every morning. Selvi Akka at the
+ reception writes names on paper slips. Patients keep asking:
+ "When is my turn?" "Why did he go before me?"
+ And when an emergency patient comes in, nobody knows where to put them.
+
+2. Build a Python program that works like a hospital token machine.
+
+3. Every new patient gets a TOKEN NUMBER: 1, 2, 3, ... (the next number each time).
+   The clinic gives only 20 tokens a day.
+
+4. Keep the waiting patients in a LIST used as a QUEUE:
+   - The patient at the FRONT (position 0) goes to the doctor next.
+   - Each patient is a DICTIONARY: {"token": ..., "name": ..., "age": ..., "type": ...}
+
+5. Who goes first? (PRIORITY)
+     1. Emergency     → goes ahead of everyone else
+     2. Senior (60+)  → goes ahead of Normal patients
+     3. Normal        → joins at the back
+   Patients of the SAME type keep their order (first come, first served).
+   Use insert() to put a patient in the right place, not just append().
+
+        Queue: [T1 Normal, T2 Normal]
+        T3 Senior comes    → [T3 Senior, T1 Normal, T2 Normal]
+        T4 Emergency comes → [T4 Emergency, T3 Senior, T1 Normal, T2 Normal]
+        T5 Senior comes    → [T4 Emergency, T3 Senior, T5 Senior, T1 Normal, T2 Normal]
+
+6. Show a MENU again and again until the clinic closes:
+   1. New patient       → name (not empty), age (1 to 120), emergency? (Y / N).
+                          Age 60 or more → Senior. Give the token and show the position in the queue.
+                          After 20 tokens: "Sorry, today's tokens are over. Please come tomorrow."
+   2. Call next patient → take the FRONT patient out of the queue (pop(0)) and show:
+                          "Token 4 - Ravi, please go to the doctor's room."
+                          If no one is waiting: "No patients waiting."
+   3. Show the queue    → position, token, name, age, type and waiting time.
+                          The doctor takes 10 minutes per patient:
+                          waiting time = number of people ahead x 10 minutes.
+   4. Check my token    → type a token number. Show the position and waiting time,
+                          or "Already seen by the doctor", or "No such token".
+   5. Close the clinic  → show the day's summary and stop.
+   Any wrong input → show a message and show the menu again.
+
+7. The day's summary:
+   - Tokens given, patients seen, patients still waiting
+   - How many Emergency, Senior and Normal patients were seen
+
+Your challenge: Build your own clinic token machine using Python! 🏥🚀
+
+Think about it:
+- Why do we take patients from position 0 and not from the end of the list?
+- Two Senior patients are waiting. A third Senior comes. Where should they go, and why?
+- Token 2 is now at position 1, after an emergency patient joined. Is that fair? Why?

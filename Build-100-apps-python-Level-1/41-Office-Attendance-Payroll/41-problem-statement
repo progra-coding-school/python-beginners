@@ -1,0 +1,41 @@
+Problem Statement: Office Attendance and Payroll 🏢💰
+
+1. Kaveri Textiles in Tiruppur makes T-shirts. Mrs. Lakshmi in the HR
+ (Human Resources) department pays every employee at the end of the
+ month. Each employee is paid a fixed amount for every day they come
+ to work (a DAILY WAGE).
+
+2. Every company has PAYROLL software that turns attendance into
+ salaries. Lakshmi still does it with a calculator, and last month she
+ paid Dinesh for 24 days instead of 21! Let's build a mini payroll.
+
+3. Store the employees in a DICTIONARY: name → daily wage.
+      employees = {"Anitha": 800, "Bharath": 750, "Chitra": 900,
+                   "Dinesh": 700, "Farhan": 850}
+ There are 26 working days this month.
+
+4. Create a function get_days(name) that asks how many days the
+ employee was present. Keep asking until the answer is a whole number
+ from 0 to 26. Save each answer in another dictionary: attendance.
+
+5. For each employee:
+      salary = days present × daily wage
+ If they came all 26 days, add a FULL ATTENDANCE BONUS of Rs. 1000.
+
+6. Display a SALARY SHEET as a table with Name, Days, Per day, Bonus
+ and Salary. At the bottom, display the total salary the company must
+ pay this month.
+
+7. Then list:
+   - the employees who got the full attendance bonus, and
+   - the employees who came less than half the days ("HR will talk to
+     them").
+
+Your challenge: Build your own Payroll System using Python! 📋🚀
+
+Think about it:
+- Why did we use TWO dictionaries (employees and attendance) instead
+  of one?
+- A real company has 5000 employees. How long would the calculator take?
+  How long does your program take?
+- How would you take away Rs. 200 for every day someone was late?

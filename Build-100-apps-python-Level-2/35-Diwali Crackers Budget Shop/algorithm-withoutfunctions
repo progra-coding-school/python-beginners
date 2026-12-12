@@ -1,0 +1,57 @@
+Algorithm: Diwali Crackers Budget Shop (Without Functions)
+
+1. Start the program.
+2. Store the settings in constants: MAX_QUANTITY = 10, DISCOUNT_LIMIT = 500 and DISCOUNT_PERCENT = 10.
+3. Create the items dictionary: code → {"name", "price"}, and a list of safety tips.
+4. Get the name and the budget (repeat until it is a whole number more than 0).
+5. Set cart = empty dictionary and cart_total = 0.
+6. Repeat (menu loop):
+   a. Display the menu with the cart total and budget left. Get the choice.
+   b. If the choice is 1 (Add):
+      - Display all items. Get the item code and quantity (if not numbers, show the menu again).
+      - If the code is not in items, display an error.
+      - Otherwise, if the quantity is not 1 to 10, display an error.
+      - Otherwise, cost = price × quantity.
+        - If cart_total + cost > budget, display
+          "Not enough budget! You can afford at most (budget − cart_total) // price box(es)."
+        - Otherwise, add the quantity to the cart (new item or more of the same item),
+          add cost to cart_total and display "Added".
+   c. Otherwise, if the choice is 2 (Remove):
+      - If the cart is empty, display "Your cart is empty."
+      - Otherwise display the cart, get the code and quantity.
+      - If the code is not in the cart, or the quantity is not 1 to the quantity in the cart,
+        display an error.
+      - Otherwise subtract the quantity (delete the item if it becomes 0),
+        subtract price × quantity from cart_total and display "Removed".
+   d. Otherwise, if the choice is 3 (View cart):
+      - Display each item, quantity and amount, the total and the budget left
+        (or "Your cart is empty.").
+   e. Otherwise, if the choice is 4 (Checkout), stop the loop.
+   f. Otherwise, display "Please choose 1, 2, 3 or 4."
+7. Print the bill:
+   - If the cart is empty, display "No crackers bought. Happy and quiet Diwali!"
+   - Otherwise:
+     - Display each item, quantity, price and amount.
+     - discount = cart_total × 10 ÷ 100 if cart_total ≥ 500, otherwise 0.
+     - total = cart_total − discount.
+     - Display the subtotal, discount, total and money left from the budget.
+8. Display all the fire safety tips and a Happy Diwali message.
+9. Stop the program.
+
+
+Example
+
+Name: Diya   Budget: Rs. 600
+
+Choice	Input	What happens	Cart total
+1 Add	code 2, qty 3	3 × 120 = 360 → Added	360
+1 Add	code 3, qty 3	3 × 100 = 300 → 660 > 600!	360
+		"You can afford at most (600 − 360) // 100 = 2 box(es)."
+1 Add	code 3, qty 2	2 × 100 = 200 → Added	560
+2 Remove	code 2, qty 1	560 − 120	440
+1 Add	code 1, qty 1	60 → Added	500
+4 Checkout
+
+Subtotal = 500 → 500 ≥ 500, so Discount = 500 × 10 ÷ 100 = 50
+Total to Pay = 500 − 50 = 450
+Money Left = 600 − 450 = 150

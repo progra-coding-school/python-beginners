@@ -1,0 +1,42 @@
+Problem Statement: Hospital Patient Triage 🏥🚑
+
+1. In the bank (program 43), the first person in the line is served
+ first. But in a hospital EMERGENCY ward, that would be dangerous! If
+ Ravi comes at 10:00 with a cough and Mr. Iyer comes at 10:05 with chest
+ pain, the doctor must see Mr. Iyer FIRST.
+
+2. Nurses decide how serious each patient is. This is called TRIAGE.
+      Level 1 = CRITICAL   Level 2 = SERIOUS   Level 3 = NORMAL
+ The lowest level number is seen first. If two patients have the same
+ level, the one who came earlier goes first. Let's build a triage
+ system for City Care Hospital.
+
+3. Store each patient as a dictionary in a LIST called patients:
+      {"name": "Ravi", "problem": "cough", "level": 3}
+
+4. Create these functions:
+   - get_level(): show what each level means, and keep asking until the
+     nurse types 1, 2 or 3.
+   - find_next(patients): go through the list and return the patient
+     with the LOWEST level. (Use < not <=, so the earlier patient wins a
+     tie.)
+   - show_waiting(patients): display all level 1 patients, then level 2,
+     then level 3, in the order the doctor will see them.
+
+5. Show a menu until the shift ends:
+   1. Register a patient : ask name, problem and level. Add to the list.
+      For a CRITICAL patient, display an alert for the doctor.
+   2. Call next patient : find the next patient, remove them from the
+      list and display their details.
+   3. Show waiting list.
+   4. End shift : display how many patients were seen, and how many are
+      handed over to the next shift.
+
+Your challenge: Build your own Triage System using Python! 🩺🚀
+
+Think about it:
+- Why is "first come, first served" a bad idea in an emergency ward?
+- What if a NORMAL patient waits for 5 hours because critical patients
+  keep coming? How could the program help them?
+- Where else should the most urgent job go first? (Think of a fire
+  station, or a factory machine breaking down.)

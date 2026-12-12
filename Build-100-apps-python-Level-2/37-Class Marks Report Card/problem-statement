@@ -1,0 +1,43 @@
+Problem Statement: Class Marks Report Card 📝
+
+1. After the term exams, Diya's class teacher, Mrs. Rani, has to prepare
+ report cards for the whole class. She adds marks with a calculator,
+ finds grades, ranks and the topper by hand. It takes her two full days!
+
+2. Build a Python program that does all of this in seconds.
+
+3. Subjects (store them in a LIST):
+   English, Language, Maths, Science, Social
+
+4. Get:
+   - Number of students (1 to 40)
+   - For each student: name, and marks in each subject (0 to 100)
+   Check every input. If wrong, show a message and ask again.
+   Store each student as a DICTIONARY: {"name": ..., "marks": {subject: mark}}
+
+5. For each student, calculate:
+   - Total (out of 500) and Percentage
+   - Grade from the percentage:
+       90 and above: A+  |  75 and above: A  |  60 and above: B
+       50 and above: C   |  35 and above: D  |  below 35: E
+   - Result: PASS only if EVERY subject is 35 or more.
+     Otherwise FAIL, and list the subjects below 35.
+
+6. RANK the students by total (highest first, use sorted()).
+   Students with the SAME total get the SAME rank.
+     Example: totals 450, 430, 430, 400 → ranks 1, 2, 2, 4
+
+7. Class analysis:
+   - Class average percentage and pass percentage
+   - Topper(s)
+   - For each subject: the highest mark (and who got it) and the subject average
+   - Students who need extra help (those who failed)
+
+8. Display a report card for each student, the rank list and the class analysis.
+
+Your challenge: Build Mrs. Rani's Report Card program using Python! 🏫🚀
+
+Think about it:
+- Why is a student with 95 in four subjects and 30 in one subject marked FAIL?
+- Why do two students with the same total get the same rank, and why is the next rank 4, not 3?
+- How does storing marks in a dictionary make it easy to add a 6th subject?

@@ -1,0 +1,42 @@
+Problem Statement: Favourite Fruit Survey 🍌
+
+1. The school canteen wants to add ONE fruit to the lunch menu. Meena
+ ma'am asks the class, "Which fruit should it be? Let's do a survey!"
+
+2. In the Class Monitor Election, there were only 3 candidates, so we used
+ 3 counters. But in this survey, children can name ANY fruit: mango,
+ banana, guava, chikoo, jamun... We don't know them in advance! How many
+ counters do we need?
+
+3. The answer is a DICTIONARY that makes a new counter whenever a new
+ fruit appears:
+   counts[fruit] = counts.get(fruit, 0) + 1
+ counts.get(fruit, 0) means "the count of this fruit, or 0 if it is new".
+
+4. Create a Python program that keeps asking "Favourite fruit : " until
+ someone types "done". Use .strip().lower() so " Mango" and "mango" are
+ the same. If nothing is typed: "Please type a fruit name."
+
+5. When the survey is over:
+   - If no one answered: "No one answered the survey!"
+   - Otherwise, show each fruit in A to Z order with a bar of stars:
+       Banana       | * * 2
+       Guava        | * 1
+       Mango        | * * * * 4
+   - Show the total number of students and how many different fruits
+     were named.
+
+6. Find the class favourite using max(counts.values()). Watch out for
+ ties!
+   - One winner: "The class favourite is ___ with ___ votes!"
+   - A tie:      "It's a tie between ___, ___ with ___ votes each!"
+
+Your challenge: Run a real survey in your class using Python! 📊🚀
+
+Think about it:
+- What would go wrong if we wrote counts[fruit] = counts[fruit] + 1 for
+  a fruit that is not in the dictionary yet? Try it!
+- Someone types "Mango" and someone else types "mangoes". Are they
+  counted as the same fruit? How could you fix this?
+- Can you use this same program for a survey of favourite colours or
+  games? What would you need to change?

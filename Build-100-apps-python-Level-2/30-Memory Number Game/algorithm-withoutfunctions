@@ -1,0 +1,53 @@
+Algorithm: Memory Number Game (Without Functions)
+
+1. Start the program.
+2. Import the random and time modules.
+3. Store the settings in constants: START_DIGITS = 3, MAX_DIGITS = 10, MAX_LIVES = 2,
+   SHOW_SECONDS = 3 and POINTS_PER_DIGIT = 10.
+4. Display the rules, get the player's name and wait for Enter.
+5. Set digits = START_DIGITS, lives = MAX_LIVES, score = 0, best = 0,
+   history = empty list and level = 1.
+6. While lives is greater than 0 AND digits is MAX_DIGITS or less:
+   a. Make the number: start with an empty string and add one random digit
+      (0 to 9) for each position, digits times.
+   b. Display the level and the number (with spaces between digits).
+   c. Wait SHOW_SECONDS seconds using time.sleep().
+   d. Hide the number by printing 40 blank lines.
+   e. Get the player's answer and remove all spaces.
+   f. If the answer is equal to the number:
+      - Add digits × POINTS_PER_DIGIT to score.
+      - Set best = digits.
+      - Add a "Correct" entry to history.
+      - Add 1 to digits (the next number is longer).
+   g. Otherwise:
+      - Subtract 1 from lives.
+      - Count matched: for each position i, if the answer has a digit there
+        AND it is equal to the number's digit, add 1 to matched.
+      - Display the correct number, matched digits and lives left.
+      - Add a "Wrong" entry to history.
+   h. Add 1 to level.
+7. Find the rank:
+   - If best is 8 or more, rank is "Memory Master!"
+   - Otherwise, if best is 6 or more, rank is "Super Memory!"
+   - Otherwise, if best is 4 or more, rank is "Good Memory!"
+   - Otherwise, rank is "Keep Practising!"
+8. If digits is more than MAX_DIGITS, result is "You beat every level!",
+   otherwise result is "Out of lives!"
+9. Display the Game Report: name, result, score, longest number, rank and round history.
+10. Stop the program.
+
+
+Example
+
+Player: Diya
+
+Level	Digits	Shown	Typed	Result	Lives	Score
+1	3	482	482	Correct +30	2	30
+2	4	9105	9105	Correct +40	2	70
+3	5	73318	73381	Wrong (3 of 5 in place)	1	70
+4	5	26047	26047	Correct +50	1	120
+5	6	518293	518239	Wrong (4 of 6 in place)	0	120
+
+Lives = 0, so the game ends.
+Longest number remembered = 5 digits → "Good Memory!"
+Score: 120

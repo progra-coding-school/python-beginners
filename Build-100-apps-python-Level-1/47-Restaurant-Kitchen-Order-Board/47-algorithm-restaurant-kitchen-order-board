@@ -1,0 +1,24 @@
+## Algorithm – Restaurant Kitchen Order Board
+
+1. Start.
+2. Define the functions:
+   - show_menu_card(): display every code, dish name and price.
+   - show_board(pending, ready): display the COOKING orders, then the READY TO SERVE orders, with each order's number, table and dishes. Display "(nothing)" for an empty list.
+3. Make the MENU dictionary: code → [dish name, price].
+4. Make two empty lists: pending and ready. Set next_order = 1, served = 0 and sales = 0.
+5. Display the title.
+6. Repeat:
+   - Display the menu and ask for a choice.
+   - If choice is 1:
+     - Ask the table number. If it is not from 1 to 10, display a message and go back to the menu.
+     - Show the menu card. Make an empty list called dishes and set bill = 0.
+     - Repeat: ask for a dish code. If it is empty, stop. If it is in MENU, add the dish to dishes and its price to bill. Otherwise display "No such dish code."
+     - If dishes is empty, display "Order cancelled." Otherwise add the order to the end of pending, display the order number and bill, and add 1 to next_order.
+   - If choice is 2: if pending is empty, display "Nothing is cooking." Otherwise take out the first order in pending, add it to ready, and display "DING! ... is READY."
+   - If choice is 3: if ready is empty, display "No orders are ready yet." Otherwise ask the order number. Look for it in ready. If found, remove it, add 1 to served, add its bill to sales and display a message. If not found, display "That order is not ready."
+   - If choice is 4: show the board.
+   - If choice is 5: if pending or ready is not empty, display a warning and the board. Otherwise display served and sales, display "Restaurant closed." and stop repeating.
+   - Otherwise: display "Please choose a number from 1 to 5."
+7. Stop.
+
+**Note for students:** An order moves from one list to another: `pending.pop(0)` takes it out of the cooking list, and `ready.append(order)` puts it on the ready list. Each order is a dictionary, and `order["dishes"]` is a list INSIDE it. `", ".join(order["dishes"])` joins the dish names with commas.

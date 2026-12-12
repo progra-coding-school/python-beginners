@@ -1,0 +1,27 @@
+## Algorithm – Hand Cricket Game (Player vs Computer)
+
+1. Start.
+2. Bring in the random module.
+3. Define get_choice(question): keep asking until the user types 1 to 6, then give back that number.
+4. Display the title and the rules. Get the player's name.
+5. Innings 1 (the player bats): set player_score = 0 and balls = 0.
+   - Repeat forever:
+     - Get the player's shot. Pick a random number for the computer. Add 1 to balls.
+     - Display both numbers.
+     - If they are the same: display "OUT!" and BREAK out of the loop.
+     - Otherwise: add the player's number to player_score and display it.
+6. Target = player_score + 1. Display the player's score and the target.
+7. Innings 2 (the computer bats): set computer_score = 0.
+   - Repeat forever:
+     - Get the player's bowl. Pick a random number for the computer.
+     - Display both numbers.
+     - If they are the same: display "You got the computer out!" and BREAK.
+     - Otherwise: add the computer's number to computer_score and display how many it still needs.
+     - If computer_score has reached the target: BREAK.
+8. Display both scores.
+9. If computer_score is equal to or more than the target: display "The computer WINS!"
+10. Otherwise, if the scores are the same: display "It's a TIE!"
+11. Otherwise: display that the player wins and by how many runs.
+12. Stop.
+
+**Note for students:** `while True` repeats forever. `break` jumps OUT of the loop straight away. This is useful when the loop can end in more than one way: the computer's innings ends if it is OUT, or if it reaches the target.

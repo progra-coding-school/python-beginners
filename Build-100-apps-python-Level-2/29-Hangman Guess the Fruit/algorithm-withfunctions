@@ -1,0 +1,61 @@
+Hangman – Guess the Fruit – Program 29
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Import the random module.
+
+Step 3: Store the settings in constants: MAX_LIVES = 6, HINT_AT_LIVES = 3 and POINTS_PER_LIFE = 10.
+
+Step 4: Define a function get_fruits():
+- Create and return a dictionary: fruit name → hint.
+
+Step 5: Define a function pick_fruit(fruits):
+- Pick a fruit using random.choice() and get its hint.
+- Return the fruit and the hint.
+
+Step 6: Define a function build_display(word, guessed):
+- For each letter of the word, add the letter if it is in guessed, otherwise "_".
+- Return the display.
+
+Step 7: Define a function show_status(word, guessed, wrong_letters, lives, hint):
+- Display the word (using build_display()), the lives and the wrong letters.
+- If lives is HINT_AT_LIVES or less, display the hint.
+
+Step 8: Define a function get_letter(guessed, wrong_letters):
+- Repeat (while loop):
+  - Get a letter, remove spaces and change it to small letters.
+  - If it is not exactly 1 alphabet letter, display "Please type ONE letter".
+  - Otherwise, if it was already guessed, display "You already guessed".
+  - Otherwise, return the letter.
+
+Step 9: Define a function is_word_found(word, guessed):
+- If any letter of the word is not in guessed, return False.
+- Otherwise, return True.
+
+Step 10: Define a function get_result(won, lives):
+- If won: result is "You guessed it! Well done!" and score = lives × POINTS_PER_LIFE.
+- Otherwise: result is "Out of lives! Better luck next time." and score = 0.
+- Return the result and score.
+
+Step 11: Define a function display_report(name, word, result, lives, wrong_letters, score):
+- Display the Game Report.
+
+Step 12: Call get_fruits() and pick_fruit() to get the secret fruit and hint.
+
+Step 13: Display the number of letters and the rules. Get the player's name.
+
+Step 14: Set lives = MAX_LIVES, guessed and wrong_letters to empty lists, won = False.
+
+Step 15: While lives is greater than 0:
+- Call show_status().
+- Call get_letter() to get a new letter.
+- If the letter is in the word, add it to guessed and display how many times it appears.
+- Otherwise, add it to wrong_letters and subtract 1 from lives.
+- If is_word_found() is True, set won = True and stop the loop.
+
+Step 16: Call get_result() to get the result and score.
+
+Step 17: Call display_report() to display the Game Report.
+
+Step 18: Stop the program.

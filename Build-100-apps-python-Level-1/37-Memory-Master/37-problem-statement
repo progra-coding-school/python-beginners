@@ -1,0 +1,41 @@
+Problem Statement: Memory Master 🧠
+
+1. Meena ma'am tells the class an interesting fact: "Most grown-ups can
+ remember about 7 numbers at once. That's why phone numbers used to be
+ short!"
+
+2. Aarav says, "I bet I can remember MORE than 7!" Diya says, "Prove it!"
+ They need a fair game to test their memory.
+
+3. Create a function clear_screen() that prints 60 empty lines (print("\n"*60)),
+ so the numbers disappear from the screen.
+
+4. Ask for the player's name. Start with a sequence of 3 numbers.
+
+5. Use while True for the rounds. In each round:
+   - Wait for the player to press Enter.
+   - Make a random sequence: add one random digit (0 to 9) for each
+     position, using random.randint(0, 9).
+   - Show it with spaces:   REMEMBER:   4  7  1
+   - Wait using time.sleep(). Give 1 second for each number (3 numbers =
+     3 seconds). Write "import time" at the top!
+   - Clear the screen, and ask the player to type the numbers back.
+     Remove any spaces they type, using .replace(" ", "").
+   - Correct: "Perfect! You remembered ___ numbers!" Add one more number
+     for the next round. If they reach 10 numbers: "MEMORY MASTER!" and
+     break.
+   - Wrong:   "Oops! The numbers were ___" and break.
+
+6. At the end, show the best length and a badge:
+   - 8 or more:  "MEMORY MASTER!"
+   - 5 to 7:     "SHARP MIND! (Most adults remember about 7.)"
+   - Below 5:    "KEEP TRAINING! Your memory gets stronger with practice."
+
+Your challenge: Build your own Memory Master using Python! 🎯🚀
+
+Think about it:
+- What trick helps you remember long numbers? (Try grouping: 4 7 1 9 3 8
+  → 471 938.)
+- Why do we print 60 empty lines? What could a player do if we didn't?
+- Play 5 times. Does your score get better with practice?
+- Can you change the game to remember WORDS or COLOURS instead of numbers?

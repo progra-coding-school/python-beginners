@@ -1,0 +1,22 @@
+## Algorithm – Office Attendance and Payroll
+
+1. Start.
+2. Define the function get_days(name): keep asking until the user types a whole number from 0 to WORKING_DAYS. Give it back as an integer.
+3. Set WORKING_DAYS = 26 and FULL_ATTENDANCE_BONUS = 1000.
+4. Make the employees dictionary: each name with its daily wage.
+5. Display the title, the working days and the bonus.
+6. Make an empty dictionary called attendance. For each employee, get the days present and save it in attendance.
+7. Set total_payroll to 0. Make two empty lists: full_attendance and low_attendance.
+8. Display the heading of the salary sheet.
+9. For each employee:
+   - salary = days present × daily wage.
+   - If days present is WORKING_DAYS, bonus = FULL_ATTENDANCE_BONUS and add the name to full_attendance. Otherwise bonus = 0.
+   - If days present is less than half of WORKING_DAYS, add the name to low_attendance.
+   - Add the bonus to the salary, and add the salary to total_payroll.
+   - Display the name, days, daily wage, bonus and salary in one row.
+10. Display total_payroll.
+11. If full_attendance is not empty, display those names.
+12. If low_attendance is not empty, display those names.
+13. Stop.
+
+**Note for students:** Both dictionaries use the SAME keys (the names), so `employees[name]` gives the daily wage and `attendance[name]` gives the days present for the same person. `.ljust(10)` pads text with spaces to make it 10 characters wide, so the columns line up like a real salary sheet.

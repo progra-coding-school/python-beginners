@@ -1,0 +1,25 @@
+## Algorithm – Bank Token Queue System
+
+1. Start.
+2. Define the function show_queue(queue): if the queue is empty, display "Nobody is waiting." Otherwise display the count, and each customer's position, token, name and service.
+3. Make the SERVICES dictionary: 1 → Deposit, 2 → Withdrawal, 3 → Passbook update. Set MINUTES_PER_CUSTOMER = 5.
+4. Make an empty list called queue. Set next_token = 101 and served = 0.
+5. Display the title.
+6. Repeat:
+   - Display the menu and ask for a choice.
+   - If choice is 1:
+     - Ask for the name. If it is empty, display a message and go back to the menu.
+     - Ask for the service until it is 1, 2 or 3.
+     - people_ahead = length of the queue.
+     - Add [next_token, name, service] to the end of the queue.
+     - Display the token number, people_ahead, and the waiting time = people_ahead × MINUTES_PER_CUSTOMER.
+     - Add 1 to next_token.
+   - If choice is 2:
+     - If the queue is empty, display "No customers waiting."
+     - Otherwise remove the FIRST customer from the queue, add 1 to served, and call their token.
+   - If choice is 3: show the queue.
+   - If choice is 4: display served and the number still waiting. Display "Counter closed." and stop repeating.
+   - Otherwise: display "Please choose a number from 1 to 4."
+7. Stop.
+
+**Note for students:** `queue.append(x)` adds x at the END. `queue.pop(0)` takes out the item at position 0, the FRONT, and gives it back. Together they make a QUEUE: first in, first out. `continue` skips the rest of the loop and goes straight back to the menu.

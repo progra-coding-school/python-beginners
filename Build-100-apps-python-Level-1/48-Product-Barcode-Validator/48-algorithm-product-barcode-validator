@@ -1,0 +1,23 @@
+## Algorithm – Product Barcode Validator
+
+1. Start.
+2. Define the functions:
+   - find_check_digit(first_twelve): set total = 0. For each position from 0 to 11, if the position is even, add digit × 1 to total; otherwise add digit × 3. Give back (10 - total % 10) % 10.
+   - show_working(first_twelve): display each digit with its weight (×1 or ×3), the total, the last digit of the total and the check digit.
+   - get_digits(message, length): keep asking (removing spaces) until the user types only digits, exactly length of them. Give back the digits as a string.
+3. Display the title.
+4. Set scanned = 0 and good = 0.
+5. Repeat:
+   - Display the menu and ask for a choice.
+   - If choice is 1:
+     - Get 13 digits. Add 1 to scanned.
+     - first_twelve = the first 12 digits. last_digit = the 13th digit.
+     - Find the correct check digit and show the working.
+     - If last_digit is the correct check digit, add 1 to good and display "VALID". If the barcode starts with 890, display that it was registered in India.
+     - Otherwise, display "INVALID" with the last digit and the correct one.
+   - If choice is 2: get 12 digits, show the working and display the 12 digits followed by the check digit.
+   - If choice is 3: display scanned, good and scanned - good. Display "Goodbye!" and stop repeating.
+   - Otherwise: display "Please choose a number from 1 to 3."
+6. Stop.
+
+**Note for students:** In Python, positions start at 0. So the 1st, 3rd, 5th ... digits are at positions 0, 2, 4 ..., which are EVEN positions (`position % 2 == 0`). The last `% 10` in `(10 - total % 10) % 10` turns 10 into 0. `code[:12]` gives the first 12 characters and `code[12]` gives the 13th.

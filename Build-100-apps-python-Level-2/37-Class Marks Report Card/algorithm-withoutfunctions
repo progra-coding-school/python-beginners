@@ -1,0 +1,60 @@
+Algorithm: Class Marks Report Card (Without Functions)
+
+1. Start the program.
+2. Store the settings in constants: SUBJECTS = ["English", "Language", "Maths",
+   "Science", "Social"], MAX_MARK = 100, PASS_MARK = 35 and MAX_STUDENTS = 40.
+3. Get the number of students (repeat until it is a whole number from 1 to 40).
+4. Set students = empty list.
+5. For each student:
+   a. Get the name (repeat if empty).
+   b. For each subject, get the mark (repeat until it is a whole number from 0 to 100)
+      and store it in a marks dictionary.
+   c. Add {"name": name, "marks": marks} to the students list.
+6. For each student:
+   a. total = sum of all marks. failed = list of subjects with mark < PASS_MARK.
+   b. percentage = total ÷ (number of subjects × 100) × 100.
+   c. Grade: A+ (≥ 90), A (≥ 75), B (≥ 60), C (≥ 50), D (≥ 35), otherwise E.
+   d. Result: PASS if failed is empty, otherwise FAIL.
+   e. Store total, percentage, grade, failed and result in the student's dictionary.
+7. Rank the students:
+   a. ranked = students sorted by total, highest first.
+   b. Set position = 1, previous_total = None and previous_rank = 0.
+   c. For each student in ranked:
+      - If the total is equal to previous_total, rank = previous_rank (a tie).
+      - Otherwise rank = position.
+      - Save previous_total and previous_rank. Add 1 to position.
+8. For each student, display the report card: name, marks in each subject,
+   total, percentage, grade, rank and result (with failed subjects).
+9. Display the rank list: rank, name, total, percentage, grade and result.
+10. Class analysis:
+    a. Class average = sum of percentages ÷ number of students.
+       Pass percentage = number passed ÷ number of students × 100.
+    b. Toppers = all students with rank 1.
+    c. For each subject: find the highest mark (and everyone who got it)
+       and the subject average.
+    d. Need extra help = every student who failed, with their failed subjects.
+       If no one failed, display "Everyone passed. Well done, class!"
+11. Stop the program.
+
+
+Example (4 students)
+
+Name	English	Language	Maths	Science	Social	Total	%	Grade	Result
+Aarav	90	88	95	92	85	450	90.0	A+	PASS
+Diya	80	85	90	88	87	430	86.0	A	PASS
+Ravi	95	90	98	30	90	403	80.6	A	FAIL (Science)
+Meena	86	90	92	86	76	430	86.0	A	PASS
+
+Ranking (sorted by total): 450, 430, 430, 403
+position 1: Aarav 450              → rank 1
+position 2: Diya 430               → rank 2
+position 3: Meena 430 = previous   → rank 2 (tie)
+position 4: Ravi 403               → rank 4 (not 3!)
+
+Class Average = (90.0 + 86.0 + 80.6 + 86.0) ÷ 4 = 85.65 → 85.7 %
+Pass Percentage = 3 ÷ 4 × 100 = 75.0 %
+Topper: Aarav (450)
+Maths: Highest 98 by Ravi, Average (95 + 90 + 98 + 92) ÷ 4 = 93.75 → 93.8
+Need Extra Help: Ravi (Science)
+
+Notice: Ravi scored the highest in 3 subjects, but still FAILED because of Science!

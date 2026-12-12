@@ -1,0 +1,57 @@
+Class Marks Report Card – Program 37
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the settings in constants: SUBJECTS (list of 5), MAX_MARK = 100,
+        PASS_MARK = 35 and MAX_STUDENTS = 40.
+
+Step 3: Define a function get_whole_number(question, low, high, error):
+- Repeat until a whole number from low to high is entered. Return it.
+
+Step 4: Define a function get_name(number):
+- Repeat until the name is not empty. Return it.
+
+Step 5: Define a function get_students(count):
+- For each student, call get_name() and get_whole_number() for every subject.
+- Return a list of dictionaries: {"name": ..., "marks": {subject: mark}}.
+
+Step 6: Define a function get_grade(percentage):
+- Return A+ (≥ 90), A (≥ 75), B (≥ 60), C (≥ 50), D (≥ 35) or E.
+
+Step 7: Define a function calculate_results(students):
+- For each student: total, failed subjects (< PASS_MARK), percentage,
+  grade (get_grade()) and result (PASS if no failed subjects, otherwise FAIL).
+
+Step 8: Define a function get_total(student):
+- Return the student's total. (Used by sorted() as the key.)
+
+Step 9: Define a function rank_students(students):
+- ranked = sorted(students, key=get_total, reverse=True).
+- For each student in ranked: if the total equals the previous total, give the
+  previous rank (tie), otherwise give the position. Add 1 to position.
+- Return ranked.
+
+Step 10: Define a function print_report_card(student, count):
+- Display name, marks, total, percentage, grade, rank and result.
+
+Step 11: Define a function print_rank_list(ranked):
+- Display each student's rank, name, total, percentage, grade and result.
+
+Step 12: Define a function subject_analysis(students, subject):
+- Find the highest mark, all students who got it, and the average.
+- Return them.
+
+Step 13: Define a function print_class_analysis(students, ranked):
+- Display class average, pass percentage and topper(s).
+- For each subject, call subject_analysis() and display the result.
+- Display the students who need extra help (or "Everyone passed").
+
+Step 14: Call get_whole_number() to get the number of students.
+
+Step 15: Call get_students(), calculate_results() and rank_students().
+
+Step 16: Call print_report_card() for each student, then print_rank_list()
+         and print_class_analysis().
+
+Step 17: Stop the program.

@@ -1,0 +1,47 @@
+Problem Statement: Hand Cricket Game ✋🏏
+
+1. When it's too hot to play real cricket, Aarav and his friends play
+ HAND CRICKET in the classroom. No bat, no ball, just fingers!
+
+2. The rules:
+   - Both players show 1 to 6 fingers at the same time.
+   - The BATTER scores the number of fingers they show.
+   - If both show the SAME number, the batter is OUT.
+   - Then the other player bats, and tries to beat the score.
+
+3. Aarav wants to practise at home, but there is no one to play with.
+ "I'll play against the computer!"
+
+4. Create a function get_choice(question) that keeps asking until the
+ player types 1 to 6. If not: "Show only 1, 2, 3, 4, 5 or 6 fingers!"
+
+5. Innings 1: the player bats. Use while True to keep playing balls:
+   - Get the player's shot, and pick the computer's number with
+     random.randint(1, 6).
+   - Same number: "OUT! Same number!" and use break to leave the loop.
+   - Otherwise, add the player's number to their score.
+ Show the score, the number of balls, and the target (score + 1).
+
+6. Innings 2: the computer bats. Use while True again:
+   - The player bowls a number, and the computer picks a random number.
+   - Same number: "OUT! You got the computer out!" and break.
+   - Otherwise, add the COMPUTER's number to its score, and show how many
+     runs it still needs.
+   - If the computer reaches the target, break: the chase is over!
+
+7. Show the result:
+   - Computer reached the target: "The computer chased the target and WINS!"
+   - Same scores:                 "It's a TIE! What a match!"
+   - Otherwise:                   "___ WINS by ___ runs!"
+
+Your challenge: Build your own Hand Cricket Game using Python! 🏆🚀
+
+Think about it:
+- The computer's innings can end in TWO ways. What are they? Why is
+  break useful here?
+- What is your chance of getting out on any one ball? (Hint: there are 6
+  numbers.)
+- Should you always pick 6 to score fastest? What if the computer learned
+  your favourite number?
+- Can you add a rule: you can't pick the same number more than 3 times in
+  a row?

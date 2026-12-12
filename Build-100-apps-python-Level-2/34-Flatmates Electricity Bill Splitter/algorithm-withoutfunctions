@@ -1,0 +1,57 @@
+Algorithm: Flatmates Electricity Bill Splitter (Without Functions)
+
+1. Start the program.
+2. Store the settings in constants: MIN_FLATMATES = 2, MAX_FLATMATES = 6 and HIGH_USE_FACTOR = 1.5.
+3. Get the number of flatmates (repeat until it is a whole number from 2 to 6).
+4. Get the previous and current main meter readings
+   (repeat until current is bigger than previous).
+5. Get the rate per unit (repeat until it is more than 0).
+6. Get the fixed monthly charge (repeat until it is 0 or more).
+7. total units = current − previous.
+8. For each flatmate, get a name (repeat if it is empty or already used)
+   and add {"name": name} to the flatmates list.
+9. Repeat:
+   a. Set room_total = 0.
+   b. For each flatmate, get the room sub-meter units (0 or more),
+      store it as "room_units" and add it to room_total.
+   c. If room_total ≤ total units, stop repeating.
+   d. Otherwise, display an error and enter all the room units again.
+10. common units = total units − room_total.
+    common share = common units ÷ number of flatmates.
+    fixed share  = fixed charge ÷ number of flatmates.
+    total bill   = total units × rate + fixed charge.
+    average room = room_total ÷ number of flatmates.
+11. For each flatmate:
+    - units = room units + common share
+    - pay = units × rate + fixed share (rounded to 2 decimals)
+    - Add pay to total_paid.
+    - If units is more than the top user's units, this flatmate is the top user.
+12. Display total units, room units, common units, rate, fixed charge and total bill.
+13. For each flatmate, display room units, common share, total units and amount to pay.
+14. Display the sum of payments, and whether it matches the total bill.
+15. Display the top user.
+16. For each flatmate, if room units > HIGH_USE_FACTOR × average room, display a power tip.
+17. Stop the program.
+
+
+Example
+
+Flatmates: 4   Previous: 12450   Current: 12850   Rate: Rs. 7   Fixed: Rs. 120
+Total units = 12850 − 12450 = 400
+
+Name	Room units
+Karthik	140   (has AC)
+Ravi	60
+Sameer	50
+Joel	30
+Room total = 280 → Common units = 400 − 280 = 120 → Common share = 120 ÷ 4 = 30
+Fixed share = 120 ÷ 4 = 30
+
+Name	Units = room + 30	Pay = units × 7 + 30
+Karthik	170	1220.0
+Ravi	90	660.0
+Sameer	80	590.0
+Joel	60	450.0
+
+Total bill = 400 × 7 + 120 = 2920.0   Sum of payments = 2920.0 → Matches!
+Average room = 280 ÷ 4 = 70 → 1.5 × 70 = 105 → Karthik (140) gets a Power Tip.

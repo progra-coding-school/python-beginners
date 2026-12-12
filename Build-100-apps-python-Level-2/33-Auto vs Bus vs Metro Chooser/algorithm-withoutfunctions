@@ -1,0 +1,47 @@
+Algorithm: Auto vs Bus vs Metro Chooser (Without Functions)
+
+1. Start the program.
+2. Store the settings in constants: MAX_DISTANCE = 50, MAX_PEOPLE = 6 and PEOPLE_PER_AUTO = 3.
+3. Create a list of 3 dictionaries (Auto, Bus, Metro), each with
+   name, speed, rush_speed, wait and walk.
+4. Get the name.
+5. Get the distance (repeat until it is a number more than 0 and up to 50).
+6. Get the number of people (repeat until it is a whole number from 1 to 6).
+7. Get rush hour (repeat until it is y or n).
+8. Get the budget (repeat until it is a number more than 0).
+9. For each mode in the list:
+   a. Find the cost:
+      - Auto: autos = (people + 2) // 3.
+        If distance ≤ 2, fare per auto = 30, otherwise 30 + (distance − 2) × 15.
+        cost = fare per auto × autos.
+      - Bus: ticket = 10 (≤ 5 km), 20 (≤ 15 km) or 30. cost = ticket × people.
+      - Metro: ticket = 10 (≤ 2 km), 20 (≤ 5 km), 30 (≤ 12 km), 40 (≤ 21 km) or 50.
+        cost = ticket × people.
+   b. If rush hour, speed = rush_speed, otherwise speed = speed.
+   c. time = distance ÷ speed × 60 + wait + walk.
+   d. Store the rounded cost and time in the mode's dictionary.
+10. Find the cheapest and fastest: start with the first mode, and for each mode,
+    keep the one with the lower cost (cheapest) and lower time (fastest).
+11. Find the recommended mode: set recommended = None. For each mode whose cost
+    ≤ budget, if recommended is None OR this mode's time is lower, make it the
+    recommended mode.
+12. Display the details, and for each mode its cost, time and "Fits budget" or "Over budget".
+13. Display the cheapest and fastest modes.
+14. If recommended is None, display "Nothing fits your budget" and the cheapest mode.
+    Otherwise display "Take the <mode>" with its time and cost.
+15. Stop the program.
+
+
+Example
+
+Name: Diya   Distance: 10 km   People: 4   Rush hour: y   Budget: Rs. 200
+
+Mode	Cost calculation	Cost	Time calculation	Time
+Auto	2 autos × (30 + 8 × 15 = 150)	300	10 ÷ 15 × 60 + 5 + 0	45 min
+Bus	4 × Rs. 20	80	10 ÷ 12 × 60 + 10 + 5	65 min
+Metro	4 × Rs. 30	120	10 ÷ 35 × 60 + 5 + 10	32 min
+
+Cheapest: Bus (Rs. 80)
+Fastest : Metro (32 min)
+Within budget (Rs. 200): Bus and Metro. Faster of the two = Metro.
+Recommendation: Take the METRO - 32 min for Rs. 120

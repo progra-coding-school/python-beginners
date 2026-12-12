@@ -1,0 +1,49 @@
+Problem Statement: GK Quiz with 50-50 Lifeline 🏆
+
+1. Kabir's school is holding a General Knowledge quiz show. Each correct
+ answer wins more points, but ONE wrong answer and you lose everything!
+ Each player gets a 50-50 lifeline: it takes away two wrong answers.
+
+2. Kabir wants to practise at home, and he wants it to feel like the real
+ quiz show.
+
+3. Store each question as a DICTIONARY, and keep all the questions in a
+ LIST:
+   {"question": "What is the capital of India?",
+    "options": ["Mumbai", "New Delhi", "Chennai", "Kolkata"],
+    "answer": "B"}
+ Add at least 6 questions about India.
+
+4. The points for each question: 100, 200, 500, 1000, 5000, 10000.
+
+5. For each question, show the question number, its points, the question
+ and the options A to D. The player can type:
+   - A, B, C or D to answer.
+   - L to use the 50-50 lifeline (only once in the whole game): show only
+     the correct option and ONE random wrong option. Then ask again.
+     If already used: "You have already used your lifeline!"
+   - Q to quit and keep their points.
+   Anything else: "Please type A, B, C, D or Q : "
+
+6. Check the answer:
+   - Correct: points = this question's points. "CORRECT! You now have
+     ___ points."
+   - Wrong:   show the correct answer, points = 0, and the game ends
+     (use break).
+   - Quit:    "You decided to quit. Smart move!" and the game ends,
+     keeping the points.
+
+7. At the end:
+   - All questions correct: "AMAZING, ___! You are the GK CHAMPION with
+     ___ points!"
+   - Otherwise: "___, you leave with ___ points."
+
+Your challenge: Build your own Quiz Show using Python! 🎤🚀
+
+Think about it:
+- Why is a list of dictionaries better than 6 separate variables for the
+  questions?
+- When should a player use the lifeline: early or late? Why?
+- When is it smart to QUIT? Would you risk 1000 points to try for 5000?
+- Can you add more questions, and pick 6 at random each game, so it's
+  different every time?

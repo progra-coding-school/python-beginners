@@ -1,0 +1,67 @@
+Algorithm: Mall Parking Manager (Without Functions)
+
+1. Start the program.
+2. Store the settings in constants: FLOORS = 3, SLOTS = 4, OPEN_HOUR = 9, CLOSE_HOUR = 22,
+   RATES = {"Bike": 20, "Car": 40}, DAY_MAX = {"Bike": 100, "Car": 200} and EMPTY = "--".
+3. Create the 2D list (nested loops):
+   - For each floor: make a row with "--" for every slot, and add the row to parking.
+4. Create an empty dictionary parked. Set collection = 0, bikes_exited = 0, cars_exited = 0.
+5. Repeat (menu loop):
+   a. Count the free slots: go through every floor and every slot, and count the "--".
+   b. Display the menu with the free slots, and get the choice.
+
+   c. If the choice is 1 (Park a vehicle):
+      - If there are no free slots, display "Sorry, parking is FULL!" and go back to the menu.
+      - Get the vehicle number in CAPITALS. If it is empty or already in parked,
+        display a message and go back to the menu.
+      - Get the type: B → "Bike", C → "Car". Anything else → message, back to the menu.
+      - Get the entry hour. If it is not a whole number from 9 to 21 → message, back to the menu.
+      - Find the FIRST free slot (nested loops, floor by floor):
+        put the vehicle number in parking[floor][slot] and add
+        {"type", "floor", "slot", "entry"} to parked. Stop at the first one (found = True).
+      - Display the ticket: vehicle, Floor (floor + 1), Slot (slot + 1) and entry hour.
+
+   d. If the choice is 2 (Exit a vehicle):
+      - Get the vehicle number. If it is not in parked → message, back to the menu.
+      - Get the exit hour. If it is not a whole number from the entry hour to 22 → message, back to the menu.
+      - hours = exit hour − entry hour. If hours is less than 1, hours = 1.
+      - fee = hours × rate of the vehicle type. If fee is more than the day maximum, fee = day maximum.
+      - Display the receipt: vehicle, slot, time, hours, rate and fee.
+      - Put "--" back in its slot, add the fee to collection,
+        add 1 to bikes_exited or cars_exited, and delete the vehicle from parked.
+
+   e. If the choice is 3 (Show the parking map):
+      - For each floor, display every slot (use center() to line them up), then the free slots.
+
+   f. If the choice is 4 (Find my vehicle):
+      - Get the vehicle number. If it is in parked, display its floor and slot.
+        Otherwise display "This vehicle is not parked here."
+
+   g. If the choice is 5 (Close the day):
+      - Display the total collection, bikes exited and cars exited.
+      - If parked is empty, display "All vehicles have left."
+        Otherwise display each vehicle still parked with its floor and slot.
+      - Stop the menu loop.
+
+   h. Any other choice: display "Please choose 1 to 5."
+6. Stop the program.
+
+
+Example
+
+Parking map at the start (3 floors x 4 slots):
+Floor 1: [ -- ][ -- ][ -- ][ -- ]
+Floor 2: [ -- ][ -- ][ -- ][ -- ]
+Floor 3: [ -- ][ -- ][ -- ][ -- ]
+
+Action	Vehicle	Details	Result
+Park	TN09AB1234	Car, entry 10	Floor 1, Slot 1 (parking[0][0])
+Park	TN22CD5678	Bike, entry 11	Floor 1, Slot 2 (parking[0][1])
+Park	TN07EF9012	Car, entry 12	Floor 1, Slot 3 (parking[0][2])
+Exit	TN22CD5678	exit 11	0 hours → charged 1 hour → 1 x 20 = Rs. 20
+Park	TN10GH3456	Bike, entry 13	Floor 1, Slot 2 (the first free slot again!)
+Exit	TN09AB1234	exit 18	8 hours → 8 x 40 = 320 → day max → Rs. 200
+Exit	TN07EF9012	exit 14	2 hours → 2 x 40 = Rs. 80
+
+Day summary: Collection = 20 + 200 + 80 = Rs. 300, Bikes exited = 1, Cars exited = 2
+Still parked: TN10GH3456 (Bike) - Floor 1, Slot 2

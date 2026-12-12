@@ -1,0 +1,28 @@
+## Algorithm – Bookshelf Organiser (Sorting a List of Dictionaries)
+
+1. Start.
+2. Make a list of books. Each book is a dictionary with a title, an author and a year.
+3. Define the functions:
+   - get_title(book), get_author(book), get_year(book): give back that part of the book. (These tell sorted() WHAT to sort by.)
+   - show_books(book_list): display a heading, then each book's number, title, author and year in neat columns, and the total number of books.
+4. Display the title. Set choice to empty.
+5. Repeat while the choice is NOT "7":
+   - Display the menu and get the choice.
+   - If "1": show the books in their original order.
+   - Otherwise, if "2": show the books sorted by title.
+   - Otherwise, if "3": show the books sorted by author.
+   - Otherwise, if "4": show the books sorted by year, biggest (newest) first.
+   - Otherwise, if "5" (Find):
+     - Get part of an author's name in small letters. Make an empty list called found.
+     - For each book: if the search text is in the author's name (small letters), add the book to found.
+     - If found is empty: display "No books found." Otherwise: show the found books.
+   - Otherwise, if "6" (Add):
+     - Get the title, author and year.
+     - If the title or author is empty: display "cannot be empty".
+     - Otherwise, if the year is not all digits: display "Invalid year!"
+     - Otherwise: add the new book dictionary to the list and display the number of books.
+   - Otherwise, if "7": display "Happy reading!"
+   - Otherwise: display "Invalid choice!"
+6. Stop.
+
+**Note for students:** `sorted(books, key=get_title)` makes a NEW sorted list, using `get_title` to decide which part of each book to compare. `reverse=True` sorts from biggest to smallest. Because `sorted()` makes a new list, the original order of the books does not change.

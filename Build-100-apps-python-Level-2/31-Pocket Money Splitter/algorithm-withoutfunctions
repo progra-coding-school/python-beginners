@@ -1,0 +1,56 @@
+Algorithm: Pocket Money Splitter (Without Functions)
+
+1. Start the program.
+2. Create a dictionary called plan: category → percentage
+   (Savings 30, Snacks 20, Books & Stationery 20, Fun & Games 20, Gifts & Sharing 10).
+3. Add up all the percentages. If the total is not 100, display an error and stop.
+4. Get the name.
+5. Get the pocket money (repeat until it is a number greater than 0, using try/except).
+6. For each category, calculate budget = pocket money × percentage ÷ 100,
+   store it in a budgets dictionary and display it.
+7. For each category, get the actual amount (repeat until it is a number, 0 or more):
+   - For Savings, ask "How much did you SAVE?"
+   - For others, ask "How much did you spend on <category>?"
+   Store it in an actuals dictionary.
+8. Set total_spent = 0, over_count = 0, savings_goal_met = False,
+   biggest_over = "" and biggest_over_amount = 0.
+9. For each category:
+   - If it is Savings:
+     - If actual ≥ budget, status is "Goal met!" and savings_goal_met = True.
+     - Otherwise, status is "Saved Rs. (budget − actual) less".
+   - Otherwise:
+     - Add actual to total_spent.
+     - If actual > budget: status is "OVER by Rs. (actual − budget)", add 1 to over_count.
+       If (actual − budget) is more than biggest_over_amount, save this category
+       as biggest_over.
+     - Otherwise, if actual = budget, status is "Exactly on budget".
+     - Otherwise, status is "Under by Rs. (budget − actual)".
+   - Display the category, budget, amount used and status.
+10. money_used = total_spent + amount saved.
+11. Display total spent and total saved.
+    - If money_used > pocket money, display "You used Rs. X more than you had!"
+    - Otherwise, display "Left Over: Rs. (pocket money − money_used)".
+12. Find the rating:
+    - If over_count is 0 AND savings_goal_met, rating is "Money Smart Star!"
+    - Otherwise, if over_count is 1 or less, rating is "Good Planner!"
+    - Otherwise, rating is "Make a better plan next month."
+13. Display the rating, and the biggest overspend category (if any).
+14. Stop the program.
+
+
+Example
+
+Name: Aarav     Pocket Money: Rs. 500
+
+Category	%	Budget	Used	Status
+Savings	30	150	100	Saved Rs. 50 less
+Snacks	20	100	160	OVER by Rs. 60
+Books & Stationery	20	100	80	Under by Rs. 20
+Fun & Games	20	100	100	Exactly on budget
+Gifts & Sharing	10	50	30	Under by Rs. 20
+
+Total Spent = 160 + 80 + 100 + 30 = 370
+Total Saved = 100
+Money Used = 370 + 100 = 470 → Left Over = 500 − 470 = 30
+over_count = 1 → Rating: "Good Planner!"
+Watch out: You overspent the most on Snacks (Rs. 60 extra)

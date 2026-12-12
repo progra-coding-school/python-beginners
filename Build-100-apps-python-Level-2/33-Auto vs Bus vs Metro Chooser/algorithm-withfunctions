@@ -1,0 +1,57 @@
+Auto vs Bus vs Metro Chooser – Program 33
+Using Python Functions
+1. Algorithm
+Step 1: Start the program.
+
+Step 2: Store the settings in constants: MAX_DISTANCE = 50, MAX_PEOPLE = 6 and PEOPLE_PER_AUTO = 3.
+
+Step 3: Define a function get_modes():
+- Return a list of 3 dictionaries (Auto, Bus, Metro) with name, speed,
+  rush_speed, wait and walk.
+
+Step 4: Define the input functions (each repeats until the input is valid):
+- get_distance(): a number more than 0 and up to 50.
+- get_people(): a whole number from 1 to 6.
+- get_rush(): y or n.
+- get_budget(): a number more than 0.
+
+Step 5: Define a function auto_cost(distance, people):
+- autos = (people + 2) // 3.
+- Fare per auto = 30 if distance ≤ 2, otherwise 30 + (distance − 2) × 15.
+- Return fare per auto × autos.
+
+Step 6: Define a function bus_cost(distance, people):
+- Ticket = 10 (≤ 5 km), 20 (≤ 15 km) or 30. Return ticket × people.
+
+Step 7: Define a function metro_cost(distance, people):
+- Ticket = 10 (≤ 2 km), 20 (≤ 5 km), 30 (≤ 12 km), 40 (≤ 21 km) or 50.
+- Return ticket × people.
+
+Step 8: Define a function travel_time(mode, distance, is_rush):
+- Use rush_speed if it is rush hour, otherwise speed.
+- Return distance ÷ speed × 60 + wait + walk.
+
+Step 9: Define a function calculate_all(modes, distance, people, is_rush):
+- For each mode, call the matching cost function and travel_time().
+- Store the rounded cost and time in the mode's dictionary.
+
+Step 10: Define a function find_cheapest_and_fastest(modes):
+- Keep the mode with the lowest cost and the mode with the lowest time.
+- Return both.
+
+Step 11: Define a function find_recommended(modes, budget):
+- From the modes with cost ≤ budget, return the one with the lowest time.
+- If none fits, return None.
+
+Step 12: Define a function display_report(...):
+- Display the details, the comparison table, the cheapest, the fastest and the recommendation.
+
+Step 13: Call get_modes(), get the name and call the input functions.
+
+Step 14: Call calculate_all() to fill in the cost and time of each mode.
+
+Step 15: Call find_cheapest_and_fastest() and find_recommended().
+
+Step 16: Call display_report() to display the Travel Comparison.
+
+Step 17: Stop the program.

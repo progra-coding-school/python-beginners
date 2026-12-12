@@ -1,0 +1,27 @@
+## Algorithm – My Daily Diary (Saving to a File)
+
+1. Start.
+2. Bring in the datetime module. Set the file name to "my_diary.txt".
+3. Define read_entries():
+   - TRY to open the file for reading, read all its lines, close it, and give back the lines.
+   - If the file does not exist yet (FileNotFoundError): give back an empty list.
+4. Display the title. Set choice to empty.
+5. Repeat while the choice is NOT "5":
+   - Display the menu and get the choice.
+   - If "1" (Write):
+     - Get the entry and remove extra spaces.
+     - If it is empty: display "You did not write anything!"
+     - Otherwise: open the file in ADD mode ("a"), write today's date, " | ", the entry and a new line. Close the file. Display "Saved!"
+   - Otherwise, if "2" (Read):
+     - Get the entries. If there are none: display "Your diary is empty."
+     - Otherwise: display every entry.
+   - Otherwise, if "3" (Search):
+     - Get a word in small letters. Set found = 0.
+     - For each entry: if the word is in the entry (in small letters), display it and add 1 to found.
+     - Display how many entries were found.
+   - Otherwise, if "4" (Count): display the number of entries.
+   - Otherwise, if "5": display "Goodbye!"
+   - Otherwise: display "Invalid choice!"
+6. Stop.
+
+**Note for students:** Variables are forgotten when a program ends. A FILE is saved on the computer, so it is still there the next time. `open(name, "a")` opens a file to ADD at the end (and creates it if it is new). `open(name, "r")` opens it to READ. Always `close()` the file when you are done. The diary file is saved in the folder you run the program from.

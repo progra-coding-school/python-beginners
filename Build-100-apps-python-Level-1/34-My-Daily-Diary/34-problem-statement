@@ -1,0 +1,49 @@
+Problem Statement: My Daily Diary 📔
+
+1. Diya got a diary for her birthday. She loves writing in it, but she
+ always loses her pen, and her little cousin scribbled in it last week!
+
+2. She decides to keep a diary on the computer. But there's a problem:
+ in ALL our programs so far, everything is forgotten when the program
+ ends. The grocery list, the phone book, the scores... all gone!
+
+3. The answer is a FILE. A file is saved on the computer, so it is still
+ there tomorrow, next week and next year.
+   - open("my_diary.txt", "a") opens the file to ADD at the end. If the
+     file doesn't exist yet, Python creates it.
+   - open("my_diary.txt", "r") opens the file to READ.
+   - Always close() the file when you are done.
+
+4. Create a function read_entries() that reads all the lines of the
+ diary file. If the file doesn't exist yet, use try / except
+ FileNotFoundError and return an empty list.
+
+5. Create a menu that keeps coming back until the user chooses 5:
+     1. Write today's entry
+     2. Read all entries
+     3. Search my diary
+     4. Count my entries
+     5. Exit
+
+6. For each choice:
+   - Write:  Ask "Dear Diary, today... : ". If nothing was typed: "You did
+             not write anything!" Otherwise, save one line to the file:
+             today's date | the entry. Use datetime.date.today() for the
+             date. Then: "Saved! Your entry will still be here tomorrow."
+   - Read:   Show every entry, or "Your diary is empty. Write your first
+             entry!"
+   - Search: Show every entry that contains a word (ignore capitals),
+             and how many were found.
+   - Count:  "You have written ___ entries so far."
+   - Exit:   "Goodbye! See you tomorrow, Diary!"
+
+Your challenge: Build your own Daily Diary using Python! ✏️🚀
+
+Think about it:
+- Write an entry, close the program, and run it again. Is your entry
+  still there? Why is this different from the Grocery List?
+- What would happen if we used "w" instead of "a" when opening the file?
+  Try it carefully!
+- Open my_diary.txt in a text editor. What does it look like inside?
+- Which earlier program would be better if it saved to a file? (Hint:
+  Paati's Phone Book!)
